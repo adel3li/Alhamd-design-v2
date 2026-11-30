@@ -53,7 +53,7 @@
 
   body {
     font-family: var(--font-sans);
-    direction: rtl;
+    /* Direction comes from <html dir>, set by src/i18n from the chosen language. */
     background-color: var(--bg-ground);
     color: var(--text-primary);
     -webkit-font-smoothing: antialiased;
@@ -61,6 +61,17 @@
     overflow-x: hidden;
     transition: background-color 0.25s ease, color 0.25s ease;
   }
+}
+
+/* English UI: icons that point "forward" in Arabic (left) point right. */
+.dir-flip:dir(ltr) {
+  transform: scaleX(-1);
+}
+
+/* Arabic source text inside the English UI keeps Arabic shaping, alignment and line height. */
+html.lang-en [lang="ar"] {
+  direction: rtl;
+  unicode-bidi: isolate;
 }
 
 .font-serif {

@@ -1,4 +1,5 @@
 import React from 'react';
+import { useLang } from '../../i18n';
 
 interface ThreadProgressProps {
   currentStep: number; // 1-indexed
@@ -13,6 +14,7 @@ export const ThreadProgress: React.FC<ThreadProgressProps> = ({
   className = '',
   width = 140
 }) => {
+  const { dir } = useLang();
   // Clamp progress fraction between 0.15 and 1.0
   const progressRatio = Math.min(Math.max(currentStep / totalSteps, 0.15), 1.0);
   const percentage = progressRatio * 100;
@@ -21,7 +23,7 @@ export const ThreadProgress: React.FC<ThreadProgressProps> = ({
     <div
       className={`relative flex items-center justify-end ${className}`}
       style={{ width: typeof width === 'number' ? `${width}px` : width, height: '16px' }}
-      dir="rtl"
+      dir={dir}
       role="progressbar"
       aria-valuenow={currentStep}
       aria-valuemin={1}
@@ -35,7 +37,7 @@ export const ThreadProgress: React.FC<ThreadProgressProps> = ({
 
       {/* Active filling thread growing leftward from the right dot */}
       <div
-        className="absolute right-0 top-1/2 -translate-y-1/2 h-[2px] rounded-full transition-all duration-500 ease-out"
+        className="absolute start-0 top-1/2 -translate-y-1/2 h-[2px] rounded-full transition-all duration-500 ease-out"
         style={{ width: `${percentage}%`, backgroundColor: 'var(--accent-stroke)' }}
       />
 
@@ -48,7 +50,7 @@ export const ThreadProgress: React.FC<ThreadProgressProps> = ({
       {/* Leading indicator glow at the head of the growing thread */}
       <div
         className="absolute top-1/2 -translate-y-1/2 w-[5px] h-[5px] rounded-full transition-all duration-500"
-        style={{ right: `calc(${percentage}% - 2.5px)`, backgroundColor: 'var(--accent-stroke)' }}
+        style={{ insetInlineStart: `calc(${percentage}% - 2.5px)`, backgroundColor: 'var(--accent-stroke)' }}
       />
     </div>
   );

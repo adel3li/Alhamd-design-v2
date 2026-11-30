@@ -7,7 +7,8 @@ import { StarLattice } from '../common/StarLattice';
 import { CompletionParticles } from '../common/CompletionParticles';
 import { ShareCardModal } from '../common/ShareCardModal';
 import { SourcedDuaa } from '../common/SourcedDuaa';
-import { toArabicNumerals } from '../../lib/arabic';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatCountdown, formatNumber } from '../../i18n/format';
 import { trackEvent } from '../../lib/analytics';
 
 interface ReflectionModalProps {
@@ -18,10 +19,10 @@ interface ReflectionModalProps {
 }
 
 const TIMER_PRESETS = [
-  { label: 'دقيقة واحدة', shortLabel: '١ د', seconds: 60 },
-  { label: '٣ دقائق', shortLabel: '٣ د', seconds: 180 },
-  { label: '٥ دقائق', shortLabel: '٥ د', seconds: 300 },
-];
+  { labelKey: 'reflection.timerPresets.oneMinute', seconds: 60 },
+  { labelKey: 'reflection.timerPresets.threeMinutes', seconds: 180 },
+  { labelKey: 'reflection.timerPresets.fiveMinutes', seconds: 300 },
+] as const;
 
 export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   blessing,
@@ -29,6 +30,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   onComplete,
   triggerHaptic
 }) => {
+  const { t, dir } = useLang();
   // Steps: 0 to 4 are istishar steps, 5 is the journal step, 6 is completion overlay
   const [currentStepIdx, setCurrentStepIdx] = useState(0);
   const [sentenceIdx, setSentenceIdx] = useState(0);
@@ -58,14 +60,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
         .filter(Boolean)
     : [];
 
-  // Format MM:SS in Arabic numerals
-  const formatArabicTime = (totalSec: number) => {
-    const mins = Math.floor(totalSec / 60);
-    const secs = totalSec % 60;
-    const minStr = toArabicNumerals(mins);
-    const secStr = secs < 10 ? `٠${toArabicNumerals(secs)}` : toArabicNumerals(secs);
-    return `${minStr}:${secStr}`;
-  };
+  // M:SS in the UI language's digits
+  const formatArabicTime = (totalSec: number) => formatCountdown(totalSec);
 
   // Optional Tadabbur Countdown Interval
   useEffect(() => {
@@ -212,7 +208,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   // Serene Completion Overlay with Gentle Floating Particles
   if (showAcceptedOverlay) {
     return (
-      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#111126] text-center p-6 animate-fade-in overflow-hidden" dir="rtl">
+      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#111126] text-center p-6 animate-fade-in overflow-hidden" dir={dir}>
         <StarLattice opacity={0.04} />
         <CompletionParticles count={36} />
 
@@ -244,7 +240,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           transition={{ duration: 0.5, delay: 0.15 }}
           className="relative z-10 text-3xl font-serif font-bold text-[#EDEDF5] mb-2"
         >
-          تقبل الله منكم
+          {t('reflection.acceptedTitle')}
         </motion.h2>
         <motion.p
           initial={{ opacity: 0, y: 8 }}
@@ -252,7 +248,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           transition={{ duration: 0.5, delay: 0.3 }}
           className="relative z-10 text-sm text-[#AEAECB]"
         >
-          جعل الله هذا اليوم شاهدًا لك بالحمد والشكر.
+          {t('reflection.acceptedBody')}
         </motion.p>
       </div>
     );
@@ -261,7 +257,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   return (
     <div
       className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto ${getStepBgClass()}`}
-      dir="rtl"
+      dir={dir}
     >
       {/* Star lattice background */}
       <StarLattice opacity={currentStep?.type === 'deepen' ? 0.015 : 0.045} />
@@ -272,7 +268,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           <button
             onClick={onClose}
             className="w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-[#AEAECB] hover:text-white flex items-center justify-center transition-colors"
-            aria-label="إغلاق الاستشعار"
+            aria-label={t('reflection.close')}
           >
             <X size={20} />
           </button>
@@ -286,7 +282,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             />
           ) : (
             <span className="text-xs font-semibold text-[#C8A951] bg-[#C8A951]/10 px-3 py-1 rounded-full border border-[#C8A951]/30">
-              خاتمة الاستشعار
+              {t('reflection.closingChip')}
             </span>
           )}
 
@@ -299,11 +295,11 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                 setShowShareModal(true);
               }}
               className="h-10 px-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#C8A951]/50 text-[#E4C368] flex items-center gap-1.5 text-xs font-semibold transition-all cursor-pointer"
-              aria-label="مشاركة النعمة"
-              title="مشاركة نص النعمة أو إنشاء صورة مخصصة"
+              aria-label={t('home.shareBlessing')}
+              title={t('reflection.shareTitle')}
             >
               <Share2 size={15} />
-              <span>مشاركة</span>
+              <span>{t('common.share')}</span>
             </button>
 
             <button
@@ -317,14 +313,14 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                   ? 'bg-[#C8A951]/15 border-[#C8A951]/50 text-[#E4C368] shadow-[0_0_15px_rgba(200,169,81,0.2)]'
                   : 'bg-white/5 hover:bg-white/10 border-white/10 text-[#AEAECB] hover:text-white'
               }`}
-              aria-label="مؤقت خلوة التدبر الاختياري"
-              title="مؤقت الاسترخاء والتدبر"
+              aria-label={t('reflection.timerAria')}
+              title={t('reflection.timerTitle')}
             >
               <Timer size={16} className={isTimerRunning ? 'animate-pulse text-[#E4C368]' : ''} />
               <span className="hidden sm:inline">
                 {isTimerRunning || timerRemaining < timerDuration
                   ? formatArabicTime(timerRemaining)
-                  : 'مؤقت التدبر'}
+                  : t('reflection.timerButton')}
               </span>
               {(isTimerRunning || timerRemaining < timerDuration) && (
                 <span className="sm:hidden font-mono font-bold">
@@ -350,15 +346,15 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                   <div className="flex items-center gap-2">
                     <Sparkles size={14} className="text-[#E4C368]" />
                     <span className="text-xs font-semibold text-[#EDEDF5]">
-                      خلوة تدبر واسترخاء (اختياري)
+                      {t('reflection.timerPanelTitle')}
                     </span>
                   </div>
                   <span className="text-[11px] text-[#AEAECB]">
                     {timerCompleted
-                      ? 'اكتمل وقت الخلوة بسلام'
+                      ? t('reflection.timerDone')
                       : isTimerRunning
-                      ? 'تنفّس بعمق واستشعر النعمة...'
-                      : 'اختر مدة للتأمل الهادئ'}
+                      ? t('reflection.timerRunning')
+                      : t('reflection.timerIdle')}
                   </span>
                 </div>
 
@@ -378,7 +374,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                               : 'bg-[#15152A]/80 text-[#AEAECB] hover:text-white border border-[#2E2E4A]'
                           }`}
                         >
-                          {preset.label}
+                          {t(preset.labelKey)}
                         </button>
                       );
                     })}
@@ -430,7 +426,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                             className="text-[10px] font-medium"
                             style={{ color: 'var(--accent-text)' }}
                           >
-                            تمّ بحمد الله
+                            {t('reflection.timerFinishedBadge')}
                           </span>
                         )}
                       </div>
@@ -441,14 +437,14 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                       <button
                         onClick={toggleTimerRunning}
                         className="w-10 h-10 rounded-xl bg-[#6C63FF] hover:bg-[#594DFF] text-white flex items-center justify-center transition-transform active:scale-95 shadow-md shadow-[#6C63FF]/25 cursor-pointer"
-                        aria-label={isTimerRunning ? 'إيقاف مؤقت' : 'بدء المؤقت'}
+                        aria-label={isTimerRunning ? t('reflection.pauseTimer') : t('reflection.startTimer')}
                       >
                         {isTimerRunning ? <Pause size={18} /> : <Play size={18} />}
                       </button>
                       <button
                         onClick={resetRelaxTimer}
                         className="w-10 h-10 rounded-xl bg-[#15152A] hover:bg-[#2E2E4A] text-[#AEAECB] hover:text-white border border-[#2E2E4A] flex items-center justify-center transition-colors cursor-pointer"
-                        aria-label="إعادة ضبط المؤقت"
+                        aria-label={t('reflection.resetTimer')}
                       >
                         <RotateCcw size={16} />
                       </button>
@@ -467,16 +463,12 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           <div className="space-y-6 w-full animate-fade-in">
             {/* Step Type Chip */}
             <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold text-[#C8A951] bg-[#1E1E38]/80 border border-[#C8A951]/30 shadow-sm">
-              {currentStep.type === 'ground' && 'التهيئة والحضور'}
-              {currentStep.type === 'visualize' && 'تخيّل الغياب'}
-              {currentStep.type === 'deepen' && 'إدراك أثر النعمة'}
-              {currentStep.type === 'return' && 'العودة بالحمد'}
-              {currentStep.type === 'hamd' && 'الحمد والشكر'}
+              {t(`reflection.steps.${currentStep.type}`)}
             </span>
 
             {/* Step Sentence by Sentence Display */}
             <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+              <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
                 {sentences.slice(0, sentenceIdx + 1).join(' ')}
               </p>
             </div>
@@ -484,8 +476,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             {/* Special Hamd Step: Sacred Duaa Display */}
             {currentStep.type === 'hamd' && blessing.duaa && (
               <div className="mt-4 p-5 sm:p-6 rounded-2xl bg-[#1E1E38]/90 border border-[#C8A951]/30 animate-fade-in shadow-lg">
-                <span className="text-sm font-bold text-[#E4C368] block mb-2">دعاء اليوم:</span>
-                <p className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
+                <span className="text-sm font-bold text-[#E4C368] block mb-2">{t('reflection.duaaOfDay')}</span>
+                <p {...AR_TEXT} className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
                   «{blessing.duaa}»
                 </p>
               </div>
@@ -494,13 +486,13 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           </div>
         ) : (
           /* Step 6: Journal Step */
-          <div className="w-full space-y-6 animate-fade-in text-right">
+          <div className="w-full space-y-6 animate-fade-in text-start">
             <div className="text-center space-y-2">
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-                سجل الحمد
+                {t('reflection.journalTitle')}
               </h3>
-              <p className="text-sm sm:text-base text-[#AEAECB]">
-                {blessing.journalPrompt || 'دوّن ما فاض به قلبك من شكرٍ لله على هذه النعمة:'}
+              <p {...(blessing.journalPrompt ? AR_TEXT : {})} className="text-sm sm:text-base text-[#AEAECB]">
+                {blessing.journalPrompt || t('reflection.journalPromptDefault')}
               </p>
             </div>
 
@@ -509,7 +501,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
               <textarea
                 value={journalText}
                 onChange={e => setJournalText(e.target.value)}
-                placeholder="اكتب حمدك..."
+                placeholder={t('reflection.journalPlaceholder')}
+                dir="auto"
                 rows={3}
                 className="w-full p-4 rounded-2xl bg-[#1E1E38]/90 border border-[#2E2E4A] focus:border-[#C8A951] text-[#EDEDF5] placeholder-[#AEAECB]/50 text-base leading-[1.9] outline-none transition-colors resize-none"
               />
@@ -517,7 +510,10 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
 
             {/* Tap-to-count "الحمد لله" Dhikr Circle */}
             <div className="flex flex-col items-center justify-center pt-2">
-              <span className="text-xs font-medium text-[#AEAECB] mb-2.5">تسبيح ختامي</span>
+              <span className="text-xs font-medium text-[#AEAECB] mb-2.5">
+                {t('reflection.closingDhikr')}
+                {t('reflection.dhikrTransliteration') && ` · ${t('reflection.dhikrTransliteration')}`}
+              </span>
               <button
                 type="button"
                 onClick={handleDhikrTap}
@@ -556,6 +552,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                 </svg>
 
                 <span
+                  {...AR_TEXT}
                   className="relative z-10 font-serif text-base font-bold group-hover:scale-105 transition-transform"
                   style={{ color: 'var(--accent-text)' }}
                 >
@@ -565,7 +562,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                   className="relative z-10 text-lg font-bold mt-1 leading-none"
                   style={{ color: 'var(--text-primary)' }}
                 >
-                  {toArabicNumerals(dhikrCount)}
+                  {formatNumber(dhikrCount)}
                 </span>
               </button>
             </div>
@@ -585,7 +582,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                 : 'bg-[#1E1E38] text-[#AEAECB]/60 border border-[#2E2E4A] cursor-not-allowed opacity-70'
             }`}
           >
-            {currentStep?.type === 'hamd' ? 'الحمد لله' : 'التالي'}
+            {currentStep?.type === 'hamd' ? t('reflection.hamdButton') : t('common.next')}
           </button>
         ) : (
           <div className="space-y-3">
@@ -593,13 +590,13 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
               onClick={() => handleFinishJournal(true)}
               className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-all shadow-lg active:scale-[0.98]"
             >
-              {journalText.trim() ? 'حفظ في سجل الحمد' : 'إتمام'}
+              {journalText.trim() ? t('reflection.saveToJournal') : t('reflection.finish')}
             </button>
             <button
               onClick={() => handleFinishJournal(false)}
               className="w-full py-2.5 text-xs text-[#AEAECB] hover:text-white transition-colors text-center block"
             >
-              لاحقًا
+              {t('reflection.later')}
             </button>
           </div>
         )}

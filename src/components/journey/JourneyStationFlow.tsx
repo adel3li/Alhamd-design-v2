@@ -7,6 +7,9 @@ import { StarLattice } from '../common/StarLattice';
 import { ShareCardModal } from '../common/ShareCardModal';
 import { SourcedDuaa } from '../common/SourcedDuaa';
 import { toArabicNumerals } from '../../lib/arabic';
+import { Trans } from 'react-i18next';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatNumber } from '../../i18n/format';
 import { useDialog } from '../../lib/useDialog';
 
 interface JourneyStationFlowProps {
@@ -59,6 +62,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
   onDraftChange,
   triggerHaptic
 }) => {
+  const { t, dir } = useLang();
   const [phase, setPhase] = useState<SessionPhase>('istishar');
   const [currentStepIdx, setCurrentStepIdx] = useState(0);
   const [sentenceIdx, setSentenceIdx] = useState(0);
@@ -177,8 +181,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
           }}
           title={
             canNavigatePrev
-              ? `الانتقال إلى المحطة ${toArabicNumerals(stationNumber - 1)}${prevStationTitle ? `: ${prevStationTitle}` : ''}`
-              : 'أنت في المحطة الأولى من هذا المنزل'
+              ? `${t('journeyFlow.goToStation', { n: formatNumber(stationNumber - 1) })}${prevStationTitle ? `: ${prevStationTitle}` : ''}`
+              : t('journeyFlow.firstStation')
           }
           className={`min-h-[36px] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-medium transition-colors ${
             canNavigatePrev
@@ -186,18 +190,18 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               : 'bg-transparent text-[#AEAECB]/35 border border-transparent cursor-not-allowed'
           }`}
         >
-          <ChevronRight size={15} className="shrink-0" />
-          <span>المحطة السابقة</span>
+          <ChevronRight size={15} className="shrink-0 dir-flip" />
+          <span>{t('journey.prevStation')}</span>
         </button>
 
         {/* Current station position in the stage */}
         <div className="flex flex-col items-center text-center px-1 min-w-0">
-          <span className="text-[11px] font-semibold text-[#EDEDF5] truncate max-w-[150px] sm:max-w-[220px]">
+          <span {...AR_TEXT} className="text-[11px] font-semibold text-[#EDEDF5] truncate max-w-[150px] sm:max-w-[220px]">
             {stageTitle}
           </span>
           <span className="text-[10px] text-[#AEAECB] tabular-nums">
-            المحطة {toArabicNumerals(stationNumber)} من {toArabicNumerals(totalStationsInStage)}
-            {isStationCompleted ? ' · مكتملة' : ''}
+            {t('journey.stationOf', { n: formatNumber(stationNumber), total: formatNumber(totalStationsInStage) })}
+            {isStationCompleted ? t('journeyFlow.completedSuffix') : ''}
           </span>
         </div>
 
@@ -216,8 +220,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
           }}
           title={
             canNavigateNext
-              ? `الانتقال إلى المحطة ${toArabicNumerals(stationNumber + 1)}${nextStationTitle ? `: ${nextStationTitle}` : ''}`
-              : nextBlockedReason || 'التزم بترتيب المسار للانتقال للمحطة التالية'
+              ? `${t('journeyFlow.goToStation', { n: formatNumber(stationNumber + 1) })}${nextStationTitle ? `: ${nextStationTitle}` : ''}`
+              : nextBlockedReason || t('journeyFlow.orderNext')
           }
           className={`min-h-[36px] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-medium transition-colors ${
             canNavigateNext || canTriggerPaywallForNext
@@ -225,8 +229,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               : 'bg-transparent text-[#AEAECB]/35 border border-transparent cursor-not-allowed'
           }`}
         >
-          <span>المحطة التالية</span>
-          <ChevronLeft size={15} className="shrink-0" />
+          <span>{t('journey.nextStation')}</span>
+          <ChevronLeft size={15} className="shrink-0 dir-flip" />
         </button>
       </div>
 
@@ -248,9 +252,9 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
         tabIndex={-1}
         role="dialog"
         aria-modal="true"
-        aria-label={`المحطة ${toArabicNumerals(stationNumber)}: ${blessing.title}`}
+        aria-label={t('journey.stationTitled', { n: formatNumber(stationNumber), title: blessing.title })}
         className="fixed inset-0 z-50 flex flex-col items-center justify-between bg-[#15152A] text-center p-6 sm:p-8 transition-opacity duration-500 overflow-y-auto outline-none"
-        dir="rtl"
+        dir={dir}
       >
         <StarLattice opacity={0.03} />
 
@@ -264,11 +268,11 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
           </div>
 
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#EDEDF5]">
-            الحمد لله
+            {t('journeyFlow.alhamdulillah')}
           </h2>
 
           <p className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
-            أتممتَ تأمل «{blessing.title}». نسأل الله أن يجعلها نعمةً مشكورةً وأثرًا باقيًا في يومك.
+            <Trans i18nKey="journeyFlow.completedMessage" values={{ title: blessing.title }} components={{ ar: <span {...AR_TEXT} /> }} />
           </p>
           <div className="pt-2">
             <button
@@ -280,7 +284,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1E1E38] hover:bg-[#27274A] border border-[#2E2E4A] hover:border-[#E4C368]/50 text-xs sm:text-sm font-semibold text-[#E4C368] transition-colors cursor-pointer"
             >
               <Share2 size={15} />
-              <span>مشاركة النعمة أو حفظها كصورة</span>
+              <span>{t('journeyFlow.shareOrSave')}</span>
             </button>
           </div>
         </div>
@@ -299,8 +303,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               }}
               className="w-full py-3.5 px-6 rounded-2xl bg-[#1E1E38] hover:bg-[#27274A] border border-[#6C63FF]/50 text-[#EDEDF5] font-bold text-sm flex items-center justify-center gap-2 transition-colors cursor-pointer"
             >
-              <span>الانتقال إلى المحطة التالية ({toArabicNumerals(stationNumber + 1)})</span>
-              <ChevronLeft size={16} />
+              <span>{t('journeyFlow.goNext', { n: formatNumber(stationNumber + 1) })}</span>
+              <ChevronLeft size={16} className="dir-flip" />
             </button>
           )}
           <button
@@ -308,7 +312,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             onClick={handleFinishSession}
             className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-colors cursor-pointer"
           >
-            العودة إلى المسار
+            {t('journeyFlow.backToPath')}
           </button>
         </div>
 
@@ -329,9 +333,9 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
       tabIndex={-1}
       role="dialog"
       aria-modal="true"
-      aria-label={`المحطة ${toArabicNumerals(stationNumber)}: ${blessing.title}`}
+      aria-label={t('journey.stationTitled', { n: formatNumber(stationNumber), title: blessing.title })}
       className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto outline-none ${getStepBgClass()}`}
-      dir="rtl"
+      dir={dir}
     >
       <StarLattice opacity={currentStep?.type === 'deepen' ? 0.015 : 0.045} />
 
@@ -342,7 +346,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             type="button"
             onClick={onClose}
             className="w-10 h-10 rounded-full bg-white/5 hover:bg-white/10 text-[#AEAECB] hover:text-white flex items-center justify-center transition-colors cursor-pointer shrink-0"
-            aria-label="إغلاق المحطة"
+            aria-label={t('journeyFlow.closeStation')}
           >
             <X size={20} />
           </button>
@@ -355,7 +359,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             />
           ) : (
             <span className="text-xs font-semibold text-[#C8A951] bg-[#C8A951]/10 px-3.5 py-1.5 rounded-full border border-[#C8A951]/30">
-              {phase === 'dawwin' ? 'وقفة تأمل' : 'عمل اليوم'}
+              {phase === 'dawwin' ? t('journeyFlow.phaseReflection') : t('journeyFlow.phaseAction')}
             </span>
           )}
 
@@ -367,11 +371,11 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                 setShowShareModal(true);
               }}
               className="h-10 px-3.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 hover:border-[#C8A951]/50 text-[#E4C368] flex items-center gap-1.5 text-xs font-semibold transition-all cursor-pointer"
-              title="مشاركة نص النعمة أو حفظها كصورة"
-              aria-label="مشاركة"
+              title={t('journeyFlow.shareTitle')}
+              aria-label={t('common.share')}
             >
               <Share2 size={15} />
-              <span>مشاركة</span>
+              <span>{t('common.share')}</span>
             </button>
           </div>
         </div>
@@ -385,25 +389,21 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
           <div className="space-y-6 w-full animate-fade-in">
             <div className="space-y-2">
               <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold text-[#C8A951] bg-[#1E1E38]/80 border border-[#C8A951]/30 shadow-sm">
-                {currentStep.type === 'ground' && 'التهيئة والحضور'}
-                {currentStep.type === 'visualize' && 'تخيّل الغياب'}
-                {currentStep.type === 'deepen' && 'إدراك أثر النعمة'}
-                {currentStep.type === 'return' && 'العودة بالحمد'}
-                {currentStep.type === 'hamd' && 'الحمد والشكر'}
+                {t(`journeyFlow.steps.${currentStep.type}`)}
               </span>
-              <h2 className="text-sm font-medium text-[#AEAECB]">{blessing.title}</h2>
+              <h2 {...AR_TEXT} className="text-sm font-medium text-[#AEAECB]">{blessing.title}</h2>
             </div>
 
             {/* Sentence-by-sentence contemplation */}
             <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+              <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
                 {sentences.slice(0, sentenceIdx + 1).join(' ')}
               </p>
             </div>
 
             {/* Sacred Quran Ayah on ground step */}
             {currentStep.type === 'ground' && blessing.quran?.textUthmani && (
-              <div className="p-5 sm:p-6 rounded-2xl bg-[#1E1E38]/85 border border-[#C8A951]/30 space-y-2 shadow-lg">
+              <div {...AR_TEXT} className="p-5 sm:p-6 rounded-2xl bg-[#1E1E38]/85 border border-[#C8A951]/30 space-y-2 shadow-lg">
                 <p className="font-quran ayah-text text-xl sm:text-2xl leading-[2.15] text-[#E4C368]">
                   ﴿{blessing.quran.textUthmani}﴾
                 </p>
@@ -416,8 +416,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             {/* Sacred Duaa on hamd step */}
             {currentStep.type === 'hamd' && blessing.duaa && (
               <div className="mt-4 p-5 sm:p-6 rounded-2xl bg-[#1E1E38]/90 border border-[#C8A951]/30 space-y-2 shadow-lg">
-                <span className="text-sm font-bold text-[#E4C368] block">دعاء اليوم:</span>
-                <p className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
+                <span className="text-sm font-bold text-[#E4C368] block">{t('journeyFlow.duaaLabel')}</span>
+                <p {...AR_TEXT} className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
                   «{blessing.duaa}»
                 </p>
               </div>
@@ -427,15 +427,15 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
         )}
 
         {phase === 'dawwin' && (
-          <div className="w-full space-y-6 animate-fade-in text-right">
+          <div className="w-full space-y-6 animate-fade-in text-start">
             <div className="space-y-2 text-center">
               <div className="w-11 h-11 rounded-2xl bg-[#1E1E38] border border-[#6C63FF]/40 flex items-center justify-center text-[#6C63FF] mx-auto mb-2">
                 <BookOpen size={20} />
               </div>
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-                دوّن
+                {t('journeyFlow.write')}
               </h3>
-              <p className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
+              <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
                 {stationContent.journalPrompt.text}
               </p>
             </div>
@@ -448,14 +448,15 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                   onDraftChange?.(e.target.value);
                 }}
                 aria-label={stationContent.journalPrompt.text}
-                placeholder="اكتب موقفًا شعرت فيه بقيمة هذه النعمة… (اختياري)"
+                dir="auto"
+                placeholder={t('journeyFlow.writePlaceholder')}
                 rows={4}
                 className="w-full p-4 rounded-2xl bg-[#1E1E38]/90 border border-[#2E2E4A] focus:border-[#C8A951] text-[#EDEDF5] placeholder-[#AEAECB]/50 text-base leading-[1.9] outline-none transition-colors resize-none"
               />
               <div className="flex items-center gap-2 text-[11px] text-[#AEAECB] bg-[#1E1E38]/60 px-3 py-2 rounded-xl border border-[#2E2E4A]">
                 <ShieldCheck size={14} className="text-[#6C63FF] shrink-0" />
                 <span>
-                  تُحفظ تدويناتك التأملية محليًا على جهازك فقط ولا يتم إرسالها لأي جهة خارجية.
+                  {t('journeyFlow.privacyNote')}
                 </span>
               </div>
             </div>
@@ -469,19 +470,19 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                 <HandHeart size={22} />
               </div>
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-                عمل اليوم
+                {t('journeyFlow.actionTitle')}
               </h3>
               <p className="text-xs sm:text-sm text-[#AEAECB]">
-                أثرٌ عمليٌّ يسير يربط القلب بالعمل
+                {t('journeyFlow.actionSubtitle')}
               </p>
             </div>
 
             <div className="p-6 rounded-3xl bg-[#1E1E38] border border-[#6C63FF]/40 shadow-lg space-y-4">
-              <p className="text-lg sm:text-xl font-medium text-[#EDEDF5] leading-[1.95]">
+              <p {...AR_TEXT} className="text-lg sm:text-xl font-medium text-[#EDEDF5] leading-[1.95]">
                 «{stationContent.dailyAction.text}»
               </p>
               <div className="pt-2 border-t border-[#2E2E4A]/80 flex items-center justify-between text-[11px] text-[#AEAECB]">
-                <span>نعمة: {blessing.shortTitle}</span>
+                <span>{t('journeyFlow.blessingLabel')}<span {...AR_TEXT}>{blessing.shortTitle}</span></span>
               </div>
             </div>
           </div>
@@ -502,7 +503,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                   : 'bg-[#1E1E38] text-[#AEAECB]/60 border border-[#2E2E4A] cursor-not-allowed opacity-70'
               }`}
             >
-              {currentStep?.type === 'hamd' ? 'متابعة إلى وقفة التأمل' : 'التالي'}
+              {currentStep?.type === 'hamd' ? t('journeyFlow.continueToReflection') : t('common.next')}
             </button>
             {!canAdvance && (
               <button
@@ -513,7 +514,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                 }}
                 className="w-full py-1.5 text-[11px] text-[#AEAECB]/70 hover:text-[#EDEDF5] transition-colors cursor-pointer"
               >
-                إظهار النص كاملًا
+                {t('journeyFlow.showFull')}
               </button>
             )}
           </div>
@@ -526,7 +527,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               onClick={handleAdvanceFromDawwin}
               className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-colors shadow-lg shadow-[#6C63FF]/25 cursor-pointer"
             >
-              متابعة إلى عمل اليوم
+              {t('journeyFlow.continueToAction')}
             </button>
           </div>
         )}
@@ -537,7 +538,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             onClick={handleAdvanceFromAmal}
             className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-colors shadow-lg shadow-[#6C63FF]/25 cursor-pointer"
           >
-            نويتُ بإذن الله · إتمام المحطة
+            {t('journeyFlow.commit')}
           </button>
         )}
       </div>

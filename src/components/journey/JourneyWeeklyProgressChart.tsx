@@ -13,7 +13,8 @@ import { TrendingUp, Sparkles, CalendarCheck2, Compass } from 'lucide-react';
 import { JourneyState } from '../../types';
 import { getLocalDateString, makeStationId } from '../../lib/journeyStore';
 import { useLocalDay } from '../../lib/dates';
-import { toArabicNumerals } from '../../lib/arabic';
+import { useLang } from '../../i18n';
+import { formatNumber } from '../../i18n/format';
 
 interface JourneyWeeklyProgressChartProps {
   journeyState: JourneyState;
@@ -32,6 +33,7 @@ const ARABIC_WEEKDAYS = [
 export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProps> = ({
   journeyState
 }) => {
+  const { t, lang, dir } = useLang();
   const [chartView, setChartView] = useState<'combined' | 'daily'>('combined');
 
   // The seven-day window ends today and moves on at midnight.
@@ -86,7 +88,12 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
 
       data.push({
         dateIso: iso,
-        dayLabel: offset === 0 ? 'اليوم' : ARABIC_WEEKDAYS[d.getDay()],
+        dayLabel:
+          offset === 0
+            ? t('dates.todayFallback')
+            : lang === 'ar'
+            ? ARABIC_WEEKDAYS[d.getDay()]
+            : new Intl.DateTimeFormat('en-US', { weekday: 'short' }).format(d),
         dailyBlessings,
         cumulativeBlessings,
         paceTarget: journeyState.pace
@@ -115,27 +122,27 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
       totalCompletedStations,
       totalStationsInJourney
     };
-  }, [journeyState.completed, journeyState.stages, journeyState.pace, todayKey]);
+  }, [journeyState.completed, journeyState.stages, journeyState.pace, todayKey, lang, t]);
 
   // Encouraging, non-pressuring message based on weekly activity
   const motivationalMessage = useMemo(() => {
     if (weeklyStats.activeDaysThisWeek >= 5) {
-      return 'ما شاء الله، حضورٌ قلبيٌّ متصل مع تدبر النعم هذا الأسبوع.';
+      return t('journeyChart.msgHigh');
     }
     if (weeklyStats.activeDaysThisWeek >= 2) {
-      return 'خطواتٌ هادئة ومباركة على مسار التدبر؛ قليلٌ دائم خيرٌ من كثيرٍ منقطع.';
+      return t('journeyChart.msgMid');
     }
     if (weeklyStats.activeDaysThisWeek === 1) {
-      return 'بداية طيبة هذا الأسبوع؛ محطة واحدة في اليوم تفتح للقلب أبواب الشكر.';
+      return t('journeyChart.msgOne');
     }
-    return 'ابدأ محطتك اليوم لتضيء مسار تدبرك الأسبوعي خطوةً بخطوة.';
-  }, [weeklyStats.activeDaysThisWeek]);
+    return t('journeyChart.msgNone');
+  }, [weeklyStats.activeDaysThisWeek, t]);
 
   return (
     <section
-      aria-label="التقدم الأسبوعي في تدبر النعم"
+      aria-label={t('journeyChart.aria')}
       className="p-4 sm:p-5 rounded-3xl bg-[#1E1E38]/90 border border-[#2E2E4A] space-y-4"
-      dir="rtl"
+      dir={dir}
     >
       {/* Header & View Toggle */}
       <div className="flex items-center justify-between gap-2 flex-wrap">
@@ -143,12 +150,12 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
           <div className="w-8 h-8 rounded-xl bg-[#6C63FF]/15 border border-[#6C63FF]/35 flex items-center justify-center text-[#E4C368] shrink-0">
             <TrendingUp size={16} />
           </div>
-          <div className="text-right">
+          <div className="text-start">
             <h2 className="text-sm sm:text-base font-bold text-[#EDEDF5]">
-              أثر المداومة الأسبوعي
+              {t('journeyChart.title')}
             </h2>
             <p className="text-[11px] text-[#AEAECB]">
-              متابعة بصرية هادئة لتدبر النعم خلال آخر {toArabicNumerals(7)} أيام
+              {t('journeyChart.subtitle', { count: 7 })}
             </p>
           </div>
         </div>
@@ -164,7 +171,7 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
                 : 'text-[#AEAECB] hover:text-[#EDEDF5]'
             }`}
           >
-            التراكمي واليومي
+            {t('journeyChart.viewCombined')}
           </button>
           <button
             type="button"
@@ -175,45 +182,45 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
                 : 'text-[#AEAECB] hover:text-[#EDEDF5]'
             }`}
           >
-            الورد اليومي
+            {t('journeyChart.viewDaily')}
           </button>
         </div>
       </div>
 
       {/* Quick Weekly Metrics Strip */}
       <div className="grid grid-cols-3 gap-2.5">
-        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-right space-y-0.5">
+        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-start space-y-0.5">
           <div className="flex items-center gap-1.5 text-[11px] text-[#AEAECB]">
             <Sparkles size={13} className="text-[#E4C368] shrink-0" />
-            <span>نعم الأسبوع</span>
+            <span>{t('journeyChart.weekBlessings')}</span>
           </div>
           <div className="text-base sm:text-lg font-bold text-[#EDEDF5]">
-            {toArabicNumerals(weeklyStats.weekBlessingsTotal)}
+            {formatNumber(weeklyStats.weekBlessingsTotal)}
           </div>
         </div>
 
-        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-right space-y-0.5">
+        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-start space-y-0.5">
           <div className="flex items-center gap-1.5 text-[11px] text-[#AEAECB]">
             <CalendarCheck2 size={13} className="text-[#6C63FF] shrink-0" />
-            <span>أيام الحضور</span>
+            <span>{t('journeyChart.activeDays')}</span>
           </div>
           <div className="text-base sm:text-lg font-bold text-[#EDEDF5]">
-            {toArabicNumerals(weeklyStats.activeDaysThisWeek)}{' '}
+            {formatNumber(weeklyStats.activeDaysThisWeek)}{' '}
             <span className="text-[11px] font-normal text-[#AEAECB]">
-              / {toArabicNumerals(7)}
+              / {formatNumber(7)}
             </span>
           </div>
         </div>
 
-        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-right space-y-0.5">
+        <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-[#2E2E4A] text-start space-y-0.5">
           <div className="flex items-center gap-1.5 text-[11px] text-[#AEAECB]">
             <Compass size={13} className="text-[#E4C368] shrink-0" />
-            <span>محطات الرحلة</span>
+            <span>{t('journeyChart.journeyStations')}</span>
           </div>
           <div className="text-base sm:text-lg font-bold text-[#EDEDF5]">
-            {toArabicNumerals(weeklyStats.totalCompletedStations)}{' '}
+            {formatNumber(weeklyStats.totalCompletedStations)}{' '}
             <span className="text-[11px] font-normal text-[#AEAECB]">
-              / {toArabicNumerals(weeklyStats.totalStationsInJourney)}
+              / {formatNumber(weeklyStats.totalStationsInJourney)}
             </span>
           </div>
         </div>
@@ -253,7 +260,7 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
 
             <YAxis
               allowDecimals={false}
-              tickFormatter={(val) => toArabicNumerals(val)}
+              tickFormatter={(val) => formatNumber(val)}
               tick={{ fill: '#AEAECB', fontSize: 11 }}
               axisLine={false}
               tickLine={false}
@@ -270,30 +277,30 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
                 };
                 return (
                   <div
-                    dir="rtl"
+                    dir={dir}
                     className="rounded-2xl px-3.5 py-2.5 bg-[#15152A] border border-[#2E2E4A] text-xs shadow-xl space-y-1.5"
                   >
                     <div className="font-bold text-[#EDEDF5] border-b border-[#2E2E4A] pb-1">
                       {label}
                     </div>
                     <div className="flex items-center justify-between gap-4">
-                      <span className="text-[#AEAECB]">نعم متدبَّرة في اليوم:</span>
+                      <span className="text-[#AEAECB]">{t('journeyChart.tooltipDaily')}</span>
                       <span className="font-bold text-[#6C63FF]">
-                        {toArabicNumerals(row?.dailyBlessings ?? 0)}
+                        {formatNumber(row?.dailyBlessings ?? 0)}
                       </span>
                     </div>
                     {chartView === 'combined' && (
                       <div className="flex items-center justify-between gap-4">
-                        <span className="text-[#AEAECB]">التقدم التراكمي:</span>
+                        <span className="text-[#AEAECB]">{t('journeyChart.tooltipCumulative')}</span>
                         <span className="font-bold text-[#E4C368]">
-                          {toArabicNumerals(row?.cumulativeBlessings ?? 0)}
+                          {formatNumber(row?.cumulativeBlessings ?? 0)}
                         </span>
                       </div>
                     )}
                     <div className="flex items-center justify-between gap-4">
-                      <span className="text-[#AEAECB]">الوتيرة اليومية:</span>
+                      <span className="text-[#AEAECB]">{t('journeyChart.tooltipPace')}</span>
                       <span className="text-[#C7C4D8]">
-                        {toArabicNumerals(row?.paceTarget ?? 1)} محطة
+                        {t('journeyChart.paceStations', { count: row?.paceTarget ?? 1 })}
                       </span>
                     </div>
                   </div>
@@ -305,7 +312,7 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
               <Area
                 type="monotone"
                 dataKey="cumulativeBlessings"
-                name="التقدم التراكمي"
+                name={t('journeyChart.seriesCumulative')}
                 stroke="#E4C368"
                 strokeWidth={2.2}
                 fillOpacity={1}
@@ -315,7 +322,7 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
 
             <Bar
               dataKey="dailyBlessings"
-              name="نعم اليوم"
+              name={t('journeyChart.seriesDaily')}
               barSize={chartView === 'daily' ? 24 : 16}
               radius={[6, 6, 0, 0]}
               fill="url(#journeyDailyBarGrad)"
@@ -330,12 +337,12 @@ export const JourneyWeeklyProgressChart: React.FC<JourneyWeeklyProgressChartProp
         <div className="flex items-center gap-3 shrink-0 text-[11px] text-[#AEAECB]">
           <span className="inline-flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-sm bg-[#6C63FF]" />
-            <span>نعم اليوم</span>
+            <span>{t('journeyChart.seriesDaily')}</span>
           </span>
           {chartView === 'combined' && (
             <span className="inline-flex items-center gap-1.5">
               <span className="w-2.5 h-2.5 rounded-full bg-[#E4C368]" />
-              <span>التقدم التراكمي</span>
+              <span>{t('journeyChart.seriesCumulative')}</span>
             </span>
           )}
         </div>

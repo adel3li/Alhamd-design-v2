@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { X, ChevronLeft, Check } from 'lucide-react';
-import { toArabicNumerals } from '../../lib/arabic';
+import { useLang } from '../../i18n';
 
 interface SpotlightTourProps {
   onComplete: () => void;
@@ -15,27 +15,28 @@ interface TourStep {
 export const SpotlightTour: React.FC<SpotlightTourProps> = ({ onComplete }) => {
   const [currentStep, setCurrentStep] = useState(0);
   const [targetRect, setTargetRect] = useState<DOMRect | null>(null);
+  const { t, dir } = useLang();
 
   const steps: TourStep[] = [
     {
       targetId: 'card-today-blessing',
-      title: 'نعمة اليوم',
-      description: 'نعمة متجددة يومياً بالتزامن مع جميع المستخدمين حول العالم، مصحوبة بآيتها وحديثها وتدبرها.'
+      title: t('tour.steps.blessing.title'),
+      description: t('tour.steps.blessing.body')
     },
     {
       targetId: 'btn-start-reflection',
-      title: 'استشعار النعمة',
-      description: 'رحلة تفكّر هادئة من ٥ خطوات تنتقل بك من المعرفة إلى الشعور الصادق بالحمد.'
+      title: t('tour.steps.reflect.title'),
+      description: t('tour.steps.reflect.body')
     },
     {
       targetId: 'card-daily-inspiration',
-      title: 'حديث اليوم',
-      description: 'قبس نبوي شريف يُعينك على التفكر والذكر، مع إمكانية مشاركته كبطاقة أنيقة.'
+      title: t('tour.steps.inspiration.title'),
+      description: t('tour.steps.inspiration.body')
     },
     {
       targetId: 'tab-btn-tasbih',
-      title: 'المسبحة وسجل الحمد',
-      description: 'مسبحة إلكترونية هادئة في الشريط السفلي مع تسجيل تأملاتك اليومية المحفوظة بأمان على جهازك وحدك.'
+      title: t('tour.steps.tasbih.title'),
+      description: t('tour.steps.tasbih.body')
     }
   ];
 
@@ -63,7 +64,7 @@ export const SpotlightTour: React.FC<SpotlightTourProps> = ({ onComplete }) => {
   };
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden select-none pointer-events-auto" dir="rtl">
+    <div className="fixed inset-0 z-50 overflow-hidden select-none pointer-events-auto" dir={dir}>
       {/* Dark overlay backdrop */}
       <div className="absolute inset-0 bg-black/75 backdrop-blur-[2px] transition-all duration-300" />
 
@@ -82,16 +83,16 @@ export const SpotlightTour: React.FC<SpotlightTourProps> = ({ onComplete }) => {
 
       {/* Floating explanation card */}
       <div className="absolute bottom-16 inset-x-4 max-w-sm mx-auto z-10 animate-fade-in">
-        <div className="bg-[#1E1E38] border border-[#C8A951]/40 rounded-3xl p-5 shadow-2xl space-y-3 text-right">
+        <div className="bg-[#1E1E38] border border-[#C8A951]/40 rounded-3xl p-5 shadow-2xl space-y-3 text-start">
           {/* Header */}
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold text-[#E4C368] bg-[#E4C368]/10 px-2.5 py-1 rounded-full border border-[#E4C368]/30">
-              خطوة {toArabicNumerals(currentStep + 1)} من {toArabicNumerals(steps.length)}
+              {t('tour.stepOf', { current: currentStep + 1, total: steps.length })}
             </span>
             <button
               onClick={onComplete}
               className="w-7 h-7 rounded-full bg-white/5 hover:bg-white/10 text-[#AEAECB] hover:text-white flex items-center justify-center transition-colors"
-              aria-label="تخطي الجولة"
+              aria-label={t('tour.skipTour')}
             >
               <X size={14} />
             </button>
@@ -110,15 +111,15 @@ export const SpotlightTour: React.FC<SpotlightTourProps> = ({ onComplete }) => {
               onClick={onComplete}
               className="text-xs text-[#AEAECB] hover:text-white py-2 px-3"
             >
-              تخطي الجولة
+              {t('tour.skipTour')}
             </button>
 
             <button
               onClick={handleNext}
               className="flex items-center gap-1.5 py-2.5 px-5 rounded-xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-xs shadow-md transition-all active:scale-95"
             >
-              <span>{currentStep === steps.length - 1 ? 'فهمت' : 'التالي'}</span>
-              <ChevronLeft size={14} />
+              <span>{currentStep === steps.length - 1 ? t('tour.gotIt') : t('common.next')}</span>
+              <ChevronLeft size={14} className="dir-flip" />
             </button>
           </div>
         </div>

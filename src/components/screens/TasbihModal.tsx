@@ -1,7 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { X, RotateCcw, Sparkles, Shield } from 'lucide-react';
 import { GlassCard } from '../common/GlassCard';
-import { toArabicNumerals } from '../../lib/arabic';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatNumber } from '../../i18n/format';
 import { dailyDhikrs } from '../../data/dhikr';
 import { HisnScreen } from './HisnScreen';
 import { HisnCategoryId } from '../../data/hisnAlMuslim';
@@ -41,6 +42,7 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
   initialSubView = 'counter',
   initialHisnCategory
 }) => {
+  const { t, dir } = useLang();
   const [sessionCount, setSessionCount] = useState(0);
   const [selectedDhikr, setSelectedDhikr] = useState(DHIKR_PRESETS[0]);
   const [subView, setSubView] = useState<TasbihSubView>(initialSubView);
@@ -77,6 +79,7 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
         {DHIKR_PRESETS.map((d) => (
           <button
             key={d}
+            {...AR_TEXT}
             onClick={() => setSelectedDhikr(d)}
             className={`px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap transition-all cursor-pointer ${
               selectedDhikr === d
@@ -100,7 +103,7 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
 
       {/* Selected Dhikr Display */}
       <div className="text-center my-2 min-h-[44px] flex items-center justify-center">
-        <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#EDEDF5] tracking-wide">
+        <h3 {...AR_TEXT} className="text-xl sm:text-2xl font-serif font-bold text-[#EDEDF5] tracking-wide">
           {selectedDhikr}
         </h3>
       </div>
@@ -115,8 +118,8 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             backgroundColor: 'var(--bg-raised)',
             boxShadow: 'var(--raised-shadow)',
           }}
-          className="relative w-48 h-48 sm:w-56 sm:h-56 rounded-full active:scale-95 flex flex-col items-center justify-center transition-all cursor-pointer select-none group"
-          aria-label="اضغط للتسبيح"
+          className="relative w-48 h-48 sm:w-56 sm:h-56 max-w-[80vw] max-h-[80vw] rounded-full active:scale-95 flex flex-col items-center justify-center transition-all cursor-pointer select-none group"
+          aria-label={t('tasbih.tapAria')}
         >
           {/* SVG Progress Ring (0 = empty, 100 = complete, 101 = starts again) */}
           <svg className="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 200 200">
@@ -150,13 +153,13 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             className="relative z-10 text-5xl sm:text-6xl font-bold tracking-wider group-active:scale-105 transition-transform"
             style={{ color: 'var(--text-primary)' }}
           >
-            {toArabicNumerals(sessionCount)}
+            {formatNumber(sessionCount)}
           </span>
           <span
             className="relative z-10 text-xs mt-2 font-semibold"
             style={{ color: 'var(--accent-text)' }}
           >
-            اضغط للذكر
+            {t('tasbih.tapHint')}
           </span>
         </button>
       </div>
@@ -165,28 +168,28 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
       <div className="w-full space-y-4 pt-2">
         <div className="flex items-center justify-around text-center py-3 px-4 rounded-2xl bg-[#1E1E38]/80 border border-[#2E2E4A]">
           <div>
-            <span className="text-xs text-[#AEAECB] block">في هذه الجلسة</span>
-            <span className="text-base font-bold text-[#EDEDF5]">{toArabicNumerals(sessionCount)}</span>
+            <span className="text-xs text-[#AEAECB] block">{t('tasbih.session')}</span>
+            <span className="text-base font-bold text-[#EDEDF5]">{formatNumber(sessionCount)}</span>
           </div>
           <div className="w-[1px] h-8 bg-[#2E2E4A]" />
           <div>
-            <span className="text-xs text-[#AEAECB] block">إجمالي الذكر</span>
-            <span className="text-base font-bold text-[#E4C368]">{toArabicNumerals(tasbihCount)}</span>
+            <span className="text-xs text-[#AEAECB] block">{t('tasbih.total')}</span>
+            <span className="text-base font-bold text-[#E4C368]">{formatNumber(tasbihCount)}</span>
           </div>
         </div>
 
         {/* Daily Dhikr with Virtue */}
         {todayDhikr && (
-          <GlassCard padding="p-4" className="text-right space-y-1">
+          <GlassCard padding="p-4" className="text-start space-y-1">
             <div className="flex items-center gap-1.5 text-xs text-[#C8A951] font-semibold mb-1">
               <Sparkles size={14} />
-              <span>فضل الذكر</span>
+              <span>{t('tasbih.virtue')}</span>
             </div>
-            <p className="font-serif text-xs sm:text-sm text-[#EDEDF5]">
+            <p {...AR_TEXT} className="font-serif text-xs sm:text-sm text-[#EDEDF5]">
               {todayDhikr.text}
             </p>
             {todayDhikr.virtue && (
-              <p className="text-[11px] text-[#AEAECB] leading-relaxed">
+              <p {...AR_TEXT} className="text-[11px] text-[#AEAECB] leading-relaxed">
                 {todayDhikr.virtue}
               </p>
             )}
@@ -199,13 +202,13 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
   const innerContent = (
     <>
       {/* Top Header */}
-      <div className="w-full flex items-center justify-between pb-4 border-b border-[#2E2E4A]/80">
+      <div className="w-full flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#2E2E4A]/80">
         {inline ? (
-          <div className="text-right space-y-0.5">
+          <div className="text-start space-y-0.5">
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-              المسبحة وحصن المسلم
+              {t('tasbih.pageTitle')}
             </h1>
-            <p className="text-xs sm:text-sm text-[#AEAECB]">
+            <p {...AR_TEXT} className="text-xs sm:text-sm text-[#AEAECB]">
               أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ
             </p>
           </div>
@@ -214,13 +217,13 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             <button
               onClick={onClose}
               className="w-9 h-9 rounded-full bg-[#1E1E38] text-[#AEAECB] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
-              aria-label="إغلاق"
+              aria-label={t('common.close')}
             >
               <X size={18} />
             </button>
 
             <h2 className="text-base sm:text-lg font-serif font-bold text-[#EDEDF5]">
-              المسبحة
+              {t('tasbih.modalTitle')}
             </h2>
           </>
         )}
@@ -229,11 +232,11 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
           <button
             onClick={handleResetSession}
             className="h-9 px-3 rounded-full bg-[#1E1E38] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center gap-1.5 text-xs font-medium transition-colors cursor-pointer"
-            title="تصفير الجلسة"
-            aria-label="تصفير الجلسة"
+            title={t('tasbih.resetSession')}
+            aria-label={t('tasbih.resetSession')}
           >
             <RotateCcw size={15} />
-            {inline && <span>تصفير الجلسة</span>}
+            {inline && <span>{t('tasbih.resetSession')}</span>}
           </button>
         )}
       </div>
@@ -260,7 +263,7 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             }`}
           >
             <TasbihIcon size={17} strokeWidth={subView === 'counter' ? 2.2 : 1.7} />
-            <span>عداد التسبيح</span>
+            <span>{t('tasbih.counterTab')}</span>
           </button>
 
           <button
@@ -276,7 +279,7 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             }`}
           >
             <Shield size={16} strokeWidth={subView === 'hisn' ? 2.2 : 1.8} />
-            <span>حصن المسلم</span>
+            <span>{t('tasbih.hisnTab')}</span>
           </button>
         </div>
       )}
@@ -298,14 +301,14 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
 
   if (inline) {
     return (
-      <div className="w-full pb-28 pt-4 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto flex flex-col items-center animate-fade-in" dir="rtl">
+      <div className="w-full pb-28 pt-4 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto flex flex-col items-center animate-fade-in" dir={dir}>
         {innerContent}
       </div>
     );
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fade-in" dir="rtl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-md animate-fade-in" dir={dir}>
       <div className="relative w-full max-w-md bg-[#15152A] border border-[#2E2E4A] rounded-3xl p-6 shadow-2xl flex flex-col items-center max-h-[92vh] overflow-y-auto">
         {innerContent}
       </div>

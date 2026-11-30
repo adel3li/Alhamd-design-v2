@@ -6,6 +6,8 @@ import { getFormattedHijriDate } from '../../lib/hijri';
 import { toArabicNumerals } from '../../lib/arabic';
 import { ShareCardModal } from '../common/ShareCardModal';
 import { HisnCategoryId } from '../../data/hisnAlMuslim';
+import { useLang, AR_TEXT } from '../../i18n';
+import { categoryName } from '../../i18n/categories';
 
 interface HomeScreenProps {
   blessing: Blessing;
@@ -32,6 +34,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     type: 'ayah'
   });
 
+  const { t, dir } = useLang();
   const hijriToday = getFormattedHijriDate();
 
   // Scholar name display rule from A4: only show if not generic starting with مستفاد / مأثور / إشارة
@@ -39,7 +42,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
     !['مستفاد', 'مأثور', 'إشارة'].some(prefix => blessing.scholarQuote.scholar.startsWith(prefix));
 
   const handleCopyBlessingText = async () => {
-    const formatted = `«${blessing.title}»\n${blessing.openingLine}\n\n﴿${blessing.quran.textUthmani}﴾ [سورة ${blessing.quran.surahName} : ${toArabicNumerals(blessing.quran.ayahNumber)}]\n\n— تطبيق «الحمد»`;
+    const formatted = `«${blessing.title}»\n${blessing.openingLine}\n\n﴿${blessing.quran.textUthmani}﴾ [سورة ${blessing.quran.surahName} : ${toArabicNumerals(blessing.quran.ayahNumber)}]\n\n${t('app.shareSignature')}`;
     try {
       await navigator.clipboard.writeText(formatted);
       setCopiedBlessing(true);
@@ -48,7 +51,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   };
 
   const handleCopyInspirationText = async () => {
-    const formatted = `${inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}\n(${inspiration.source})\n— تطبيق «الحمد»`;
+    const formatted = `${inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}\n(${inspiration.source})\n${t('app.shareSignature')}`;
     try {
       await navigator.clipboard.writeText(formatted);
       setCopiedInspiration(true);
@@ -57,10 +60,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   };
 
   return (
-    <div className="w-full pb-28 pt-2 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-6 animate-fade-in" dir="rtl">
+    <div className="w-full pb-28 pt-2 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-6 animate-fade-in" dir={dir}>
       {/* 1. Header Greeting + Hijri Date */}
       <div className="flex flex-col items-start space-y-1 px-1">
-        <span className="text-sm font-medium text-[#AEAECB]">السلام عليكم</span>
+        <span className="text-sm font-medium text-[#AEAECB]">{t('home.greeting')}</span>
         <h2 className="text-xl sm:text-2xl font-bold font-ibm text-[#EDEDF5]">
           {hijriToday}
         </h2>
@@ -88,10 +91,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <div className="flex items-center gap-2.5 min-w-0 flex-1">
             <span className="w-2 h-2 rounded-full bg-[#E4C368] shadow-[0_0_6px_rgba(228,195,104,0.8)] shrink-0" />
             <span className="text-xs sm:text-sm font-semibold text-[#E4C368] shrink-0">
-              {inspiration.type === 'hadith' ? 'حديث اليوم' : 'آية اليوم'}
+              {inspiration.type === 'hadith' ? t('home.hadithOfDay') : t('home.ayahOfDay')}
             </span>
             {!showInspiration && (
-              <span className="text-xs sm:text-sm text-[#AEAECB] truncate font-serif opacity-85">
+              <span {...AR_TEXT} className="text-xs sm:text-sm text-[#AEAECB] truncate font-serif opacity-85">
                 — {inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}
               </span>
             )}
@@ -105,8 +108,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 handleCopyInspirationText();
               }}
               className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-              title="نسخ النص"
-              aria-label="نسخ نص حديث اليوم"
+              title={t('home.copyText')}
+              aria-label={t('home.copyInspiration')}
             >
               {copiedInspiration ? <Check size={14} className="text-[#E4C368]" /> : <Copy size={14} />}
             </button>
@@ -117,8 +120,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 setShareModalData({ open: true, type: 'ayah' });
               }}
               className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-              title="مشاركة كبطاقة"
-              aria-label="مشاركة حديث اليوم"
+              title={t('home.shareAsCard')}
+              aria-label={t('home.shareInspiration')}
             >
               <Share2 size={15} />
             </button>
@@ -133,7 +136,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
         {/* Expanded Content */}
         {showInspiration && (
-          <div className="mt-4 pt-3 border-t border-[#2E2E4A]/60 animate-fade-in">
+          <div {...AR_TEXT} className="mt-4 pt-3 border-t border-[#2E2E4A]/60 animate-fade-in">
             <p className={`text-lg sm:text-xl md:text-2xl leading-[2.1] text-center px-2 font-medium ${inspiration.type === 'quran' ? 'font-quran ayah-text text-[#E4C368]' : 'font-serif text-[#EDEDF5]'}`}>
               {inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}
             </p>
@@ -154,7 +157,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           style={{ background: 'linear-gradient(to right, transparent, var(--border-hairline), transparent)' }}
         />
         <span className="relative z-10 px-4 py-1 rounded-full text-xs font-medium text-[#AEAECB] bg-[#1E1E38] border border-[#2E2E4A]">
-          نعمة اليوم
+          {t('home.blessingOfDay')}
         </span>
       </div>
 
@@ -182,7 +185,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 backgroundColor: 'var(--bg-raised)'
               }}
             >
-              {blessing.categoryLabel}
+              {categoryName(blessing.categoryLabel)}
             </span>
 
             {/* Quick Copy & Share Icon-Only Buttons */}
@@ -190,8 +193,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <button
                 onClick={handleCopyBlessingText}
                 className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                title="نسخ نص النعمة"
-                aria-label="نسخ نص النعمة"
+                title={t('home.copyBlessing')}
+                aria-label={t('home.copyBlessing')}
               >
                 {copiedBlessing ? <Check size={15} className="text-[#E4C368]" /> : <Copy size={15} />}
               </button>
@@ -199,8 +202,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <button
                 onClick={() => setShareModalData({ open: true, type: 'ayah' })}
                 className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                title="مشاركة النعمة"
-                aria-label="مشاركة النعمة"
+                title={t('home.shareBlessing')}
+                aria-label={t('home.shareBlessing')}
               >
                 <Share2 size={15} />
               </button>
@@ -208,17 +211,18 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
 
           {/* Blessing Title */}
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
+          <h1 {...AR_TEXT} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
             {blessing.title}
           </h1>
 
           {/* Opening Line */}
-          <p className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
+          <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
             {blessing.openingLine}
           </p>
 
           {/* Sacred Quran Ayah Block (Sunken surface, Amiri Quran font, Gold in Layl / Ink #2A1F19 in Nahar) */}
           <div
+            {...AR_TEXT}
             className="w-full rounded-2xl p-5 sm:p-6 mb-6 border"
             style={{
               backgroundColor: 'var(--bg-sunken)',
@@ -246,21 +250,21 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             >
               <div className="flex items-center gap-2">
                 <Sparkles size={18} className="text-[#C8A951]" />
-                <span>تدبّر النعمة</span>
+                <span>{t('home.tadabburToggle')}</span>
               </div>
               {showTadabbur ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
             </button>
 
             {showTadabbur && (
-              <div className="mt-4 space-y-5 text-right animate-fade-in bg-black/20 p-5 sm:p-6 rounded-2xl border border-[#2E2E4A]/60">
+              <div className="mt-4 space-y-5 text-start animate-fade-in bg-black/20 p-5 sm:p-6 rounded-2xl border border-[#2E2E4A]/60">
                 {/* Hadith */}
                 {blessing.hadith && blessing.hadith.text && (
                   <div className="space-y-2">
-                    <span className="text-sm font-bold text-[#C8A951] block">الحديث الشريف:</span>
-                    <p className="font-serif text-xl sm:text-2xl text-[#EDEDF5] leading-[1.95]">
+                    <span className="text-sm font-bold text-[#C8A951] block">{t('home.hadithLabel')}</span>
+                    <p {...AR_TEXT} className="font-serif text-xl sm:text-2xl text-[#EDEDF5] leading-[1.95]">
                       «{blessing.hadith.text}»
                     </p>
-                    <span className="text-xs sm:text-sm text-[#AEAECB] block pt-0.5">
+                    <span {...AR_TEXT} className="text-xs sm:text-sm text-[#AEAECB] block pt-0.5">
                       {blessing.hadith.source} {blessing.hadith.grade ? `(${blessing.hadith.grade})` : ''}
                     </span>
                   </div>
@@ -269,8 +273,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 {/* Tadabbur Text */}
                 {blessing.tadabbur && (
                   <div className={`space-y-2 ${blessing.hadith?.text ? 'border-t border-[#2E2E4A]/50 pt-4' : ''}`}>
-                    <span className="text-sm font-bold text-[#C8A951] block">وقفات في أثر النعمة:</span>
-                    <p className="text-base sm:text-lg text-[#C7C4D8] leading-[1.95]">
+                    <span className="text-sm font-bold text-[#C8A951] block">{t('home.tadabburLabel')}</span>
+                    <p {...AR_TEXT} className="text-base sm:text-lg text-[#C7C4D8] leading-[1.95]">
                       {blessing.tadabbur}
                     </p>
                   </div>
@@ -278,7 +282,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
                 {/* Scholar Quote */}
                 {blessing.scholarQuote && blessing.scholarQuote.text && (
-                  <div className="space-y-2 border-t border-[#2E2E4A]/50 pt-4">
+                  <div {...AR_TEXT} className="space-y-2 border-t border-[#2E2E4A]/50 pt-4">
                     <p className="font-serif text-lg sm:text-xl text-[#C7C4D8] italic leading-[1.95]">
                       "{blessing.scholarQuote.text}"
                     </p>
@@ -296,11 +300,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     type="button"
                     onClick={() => setShareModalData({ open: true, type: 'tadabbur' })}
                     className="h-9 px-3.5 rounded-xl bg-[#15152A]/90 hover:bg-[#25232E] border border-[#2E2E4A] hover:border-[#E4C368]/50 text-[#E4C368] flex items-center gap-1.5 text-xs font-semibold transition-colors cursor-pointer"
-                    title="مشاركة التدبّر"
-                    aria-label="مشاركة"
+                    title={t('home.shareTadabbur')}
+                    aria-label={t('common.share')}
                   >
                     <Share2 size={14} />
-                    <span>مشاركة</span>
+                    <span>{t('common.share')}</span>
                   </button>
                 </div>
               </div>
@@ -312,14 +316,14 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <div className="w-full flex flex-col items-center gap-2">
               <div className="w-full flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-[#E4C368] font-semibold text-base">
                 <CheckCircle2 size={20} className="text-[#E4C368]" />
-                <span>حمدتَ اللهَ اليوم على هذه النعمة</span>
+                <span>{t('home.doneToday')}</span>
               </div>
               <button
                 onClick={onStartReflection}
                 className="flex items-center gap-1.5 text-sm font-medium text-[#AEAECB] hover:text-[#EDEDF5] py-2 transition-colors cursor-pointer"
               >
                 <RotateCcw size={15} />
-                <span>أعد الاستشعار</span>
+                <span>{t('home.reflectAgain')}</span>
               </button>
             </div>
           ) : (
@@ -328,7 +332,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               onClick={onStartReflection}
               className="w-full py-4 px-8 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] active:scale-[0.98] text-white font-bold text-lg shadow-lg shadow-[#6C63FF]/25 transition-all duration-200 cursor-pointer"
             >
-              استشعر النعمة
+              {t('home.startReflection')}
             </button>
           )}
         </GlassCard>

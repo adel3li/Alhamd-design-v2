@@ -24,7 +24,9 @@ import {
   HisnDhikrItem,
   getDailyHisnTip
 } from '../../data/hisnAlMuslim';
-import { toArabicNumerals } from '../../lib/arabic';
+import i18n from 'i18next';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatNumber, formatPercent } from '../../i18n/format';
 import { useLocalDay } from '../../lib/dates';
 
 interface HisnScreenProps {
@@ -41,32 +43,15 @@ const getRecommendedCategoryForCurrentTime = (): {
   reason: string;
 } => {
   const hour = new Date().getHours();
-  if (hour >= 4 && hour < 12) {
-    return {
-      categoryId: 'morning',
-      label: 'أذكار الصباح',
-      reason: 'وقتها المستحب الآن في الصباح'
-    };
-  }
-  if (hour >= 15 && hour < 21) {
-    return {
-      categoryId: 'evening',
-      label: 'أذكار المساء',
-      reason: 'وقتها المستحب الآن في المساء'
-    };
-  }
-  if (hour >= 21 || hour < 4) {
-    return {
-      categoryId: 'sleep',
-      label: 'أذكار النوم والاستيقاظ',
-      reason: 'ختام يومك بذكر الله قبل المنام'
-    };
-  }
-  return {
-    categoryId: 'prayer',
-    label: 'أذكار بعد الصلاة',
-    reason: 'أذكار دُبُر الصلوات المكتوبة'
-  };
+  const pick = (categoryId: 'morning' | 'evening' | 'sleep' | 'prayer') => ({
+    categoryId,
+    label: i18n.t(`hisn.recommended.${categoryId}.label`),
+    reason: i18n.t(`hisn.recommended.${categoryId}.reason`)
+  });
+  if (hour >= 4 && hour < 12) return pick('morning');
+  if (hour >= 15 && hour < 21) return pick('evening');
+  if (hour >= 21 || hour < 4) return pick('sleep');
+  return pick('prayer');
 };
 
 export const HisnCategoryIcon: React.FC<{ categoryId: HisnCategoryId; size?: number; className?: string }> = ({
@@ -98,6 +83,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
   onCloseExternalDrawer,
   embedded = false
 }) => {
+  const { t, dir } = useLang();
   const recommended = useMemo(() => getRecommendedCategoryForCurrentTime(), []);
   const { tip: dailyTip } = useMemo(() => getDailyHisnTip(), []);
   const [selectedCategory, setSelectedCategory] = useState<HisnCategoryId>(
@@ -224,7 +210,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
 
   const handleCopyDhikr = async (item: HisnDhikrItem, e: React.MouseEvent) => {
     e.stopPropagation();
-    const formatted = `${item.title}\n${item.isQuran ? `﴿${item.text}﴾` : `«${item.text}»`}\n(${item.source})\n— حصن المسلم · تطبيق «الحمد»`;
+    const formatted = `${item.title}\n${item.isQuran ? `﴿${item.text}﴾` : `«${item.text}»`}\n(${item.source})\n${t('hisn.copySignature')}`;
     try {
       await navigator.clipboard.writeText(formatted);
       setCopiedId(item.id);
@@ -272,21 +258,9 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
       title: string;
       timeRange: string;
     }> = [
-      {
-        id: 'morning',
-        title: 'أذكار الصباح',
-        timeRange: 'من الفجر إلى الضحى'
-      },
-      {
-        id: 'evening',
-        title: 'أذكار المساء',
-        timeRange: 'من العصر إلى المساء'
-      },
-      {
-        id: 'prayer',
-        title: 'أذكار الصلاة',
-        timeRange: 'دُبُر كل صلاة مكتوبة'
-      }
+      { id: 'morning', title: t('hisn.wirds.morning.title'), timeRange: t('hisn.wirds.morning.timeRange') },
+      { id: 'evening', title: t('hisn.wirds.evening.title'), timeRange: t('hisn.wirds.evening.timeRange') },
+      { id: 'prayer', title: t('hisn.wirds.prayer.title'), timeRange: t('hisn.wirds.prayer.timeRange') }
     ];
 
     return definitions.map(def => {
@@ -307,7 +281,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
         isRecommendedNow: recommended.categoryId === def.id
       };
     });
-  }, [categoryStats, counts, recommended.categoryId]);
+  }, [categoryStats, counts, recommended.categoryId, t]);
 
   const overallDailyWirdStats = useMemo(() => {
     const totalItems = dailyTimeWirds.reduce((acc, w) => acc + w.total, 0);
@@ -355,19 +329,19 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           ? 'w-full space-y-5 animate-fade-in'
           : 'w-full pb-28 pt-4 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-5 animate-fade-in'
       }
-      dir="rtl"
+      dir={dir}
     >
       {/* Top Header with Side Menu Button */}
-      <div className="flex items-start justify-between gap-3">
-        <div className="text-right space-y-1">
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="text-start space-y-1 min-w-0">
           <div className="flex items-center gap-2">
             <Shield size={22} className="text-[#E4C368]" />
             <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-              حصن المسلم
+              {t('hisn.title')}
             </h1>
           </div>
           <p className="text-xs sm:text-sm text-[#AEAECB]">
-            أذكار اليوم والليلة المختارة لتحصين القلب ودوام الذكر.
+            {t('hisn.subtitle')}
           </p>
         </div>
 
@@ -379,11 +353,11 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
             setIsSideMenuOpen(true);
           }}
           className="h-10 px-3.5 rounded-2xl bg-[#1E1E38] hover:bg-[#25232E] border border-[#C8A951]/40 text-[#E4C368] flex items-center gap-2 text-xs font-semibold shadow-sm transition-all cursor-pointer active:scale-95 shrink-0"
-          title="فتح القائمة الجانبية للأذكار"
-          aria-label="فتح القائمة الجانبية للأذكار"
+          title={t('hisn.openMenu')}
+          aria-label={t('hisn.openMenu')}
         >
-          <PanelRightOpen size={17} />
-          <span>فهرس الأذكار</span>
+          <PanelRightOpen size={17} className="dir-flip" />
+          <span>{t('hisn.menuButton')}</span>
         </button>
       </div>
 
@@ -396,9 +370,9 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
             </span>
             <div>
               <span className="text-[11px] font-bold text-[#E4C368] block">
-                نصيحة اليوم في فضل الذكر والتدبر
+                {t('hisn.tipLabel')}
               </span>
-              <h2 className="text-sm font-serif font-bold text-[#EDEDF5]">
+              <h2 {...AR_TEXT} className="text-sm font-serif font-bold text-[#EDEDF5]">
                 {dailyTip.title}
               </h2>
             </div>
@@ -407,7 +381,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           <button
             type="button"
             onClick={async () => {
-              const formatted = `نصيحة اليوم: ${dailyTip.title}\n${dailyTip.content}\n${dailyTip.evidence} (${dailyTip.source})\n— حصن المسلم · تطبيق «الحمد»`;
+              const formatted = `${t('hisn.tipCopyPrefix')}${dailyTip.title}\n${dailyTip.content}\n${dailyTip.evidence} (${dailyTip.source})\n${t('hisn.copySignature')}`;
               try {
                 await navigator.clipboard.writeText(formatted);
                 setCopiedDailyTip(true);
@@ -416,8 +390,8 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
               } catch {}
             }}
             className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer shrink-0"
-            title="نسخ نصيحة اليوم"
-            aria-label="نسخ نصيحة اليوم"
+            title={t('hisn.copyTip')}
+            aria-label={t('hisn.copyTip')}
           >
             {copiedDailyTip ? (
               <Check size={14} className="text-[#E4C368]" />
@@ -427,11 +401,12 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           </button>
         </div>
 
-        <p className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed">
+        <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed">
           {dailyTip.content}
         </p>
 
         <div
+          {...AR_TEXT}
           className="pt-2 border-t flex items-center justify-between gap-2 text-xs"
           style={{ borderColor: 'var(--border-hairline)' }}
         >
@@ -452,16 +427,16 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
         <div className="flex items-center justify-between gap-2">
           <div>
             <h2 className="text-base sm:text-lg font-serif font-bold text-[#EDEDF5]">
-              الأوراد اليومية حسب الوقت
+              {t('hisn.dailyWirdsTitle')}
             </h2>
             <p className="text-xs text-[#AEAECB]">
-              تتبّع تقدّمك اليومي في أذكار الصباح والمساء والصلاة
+              {t('hisn.dailyWirdsSubtitle')}
             </p>
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#15152A] border border-[#C8A951]/40 text-[#E4C368]">
-              إنجاز اليوم: {toArabicNumerals(overallDailyWirdStats.percentage)}٪
+              {t('hisn.todayProgress', { percent: formatPercent(overallDailyWirdStats.percentage) })}
             </span>
           </div>
         </div>
@@ -503,7 +478,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
               >
                 {/* Top Row: Icon + Title + Circular Progress Ring */}
                 <div className="flex items-start justify-between gap-2">
-                  <div className="space-y-1 text-right">
+                  <div className="space-y-1 text-start">
                     <div className="flex items-center gap-1.5">
                       <span className="text-[#E4C368]">
                         <HisnCategoryIcon categoryId={wird.id} size={16} />
@@ -517,7 +492,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                     </span>
                     {wird.isRecommendedNow && !isComplete && (
                       <span className="inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#C8A951]/15 text-[#E4C368] border border-[#C8A951]/30">
-                        وقته الآن
+                        {t('hisn.timeNow')}
                       </span>
                     )}
                   </div>
@@ -556,7 +531,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                           className="text-[11px] font-bold"
                           style={{ color: 'var(--text-primary)' }}
                         >
-                          {toArabicNumerals(wird.percentage)}٪
+                          {formatPercent(wird.percentage)}
                         </span>
                       )}
                     </div>
@@ -582,7 +557,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                               ? 'var(--cta-bg)'
                               : 'var(--border-hairline)'
                           }}
-                          title={`${d.title}: ${toArabicNumerals(dCount)}/${toArabicNumerals(d.count)}`}
+                          title={`${d.title}: ${formatNumber(dCount)}/${formatNumber(d.count)}`}
                         />
                       );
                     })}
@@ -591,7 +566,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                   {/* Count summary + Quick Status */}
                   <div className="flex items-center justify-between text-[11px]">
                     <span className="text-[#AEAECB]">
-                      {toArabicNumerals(wird.completed)} من {toArabicNumerals(wird.total)} أذكار
+                      {t('hisn.wirdItems', { completed: wird.completed, count: wird.total })}
                     </span>
                     <span
                       className="font-semibold"
@@ -600,8 +575,8 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                       }}
                     >
                       {isComplete
-                        ? 'مكتمل ✓'
-                        : `${toArabicNumerals(wird.completedReps)}/${toArabicNumerals(wird.totalReps)} تكرار`}
+                        ? t('hisn.complete')
+                        : t('hisn.wirdReps', { completed: wird.completedReps, count: wird.totalReps })}
                     </span>
                   </div>
                 </div>
@@ -613,7 +588,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
         {/* Pinned Favorites Quick Filter Button */}
         <div className="flex items-center justify-between pt-2 border-t border-[#2E2E4A]/70">
           <span className="text-xs text-[#AEAECB]">
-            اختر الورد أعلاه لعرض أذكاره بالأسفل أو تصفّح أذكارك المثبّتة:
+            {t('hisn.chooseHint')}
           </span>
           <button
             type="button"
@@ -628,7 +603,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
             }`}
           >
             <Bookmark size={13} className={showFavoritesOnly ? 'fill-current' : ''} />
-            <span>المثبّتة ({toArabicNumerals(favoriteIds.length)})</span>
+            <span>{t('hisn.pinned', { count: favoriteIds.length })}</span>
           </button>
         </div>
       </GlassCard>
@@ -639,16 +614,16 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           type="text"
           value={searchQuery}
           onChange={e => setSearchQuery(e.target.value)}
-          placeholder="ابحث في أذكار حصن المسلم..."
+          placeholder={t('hisn.searchPlaceholder')}
           className="w-full pl-9 pr-10 py-2.5 rounded-2xl bg-[#1E1E38]/90 border border-[#2E2E4A] focus:border-[#C8A951] text-[#EDEDF5] placeholder-[#AEAECB]/50 text-xs sm:text-sm outline-none transition-colors"
         />
-        <Search size={16} className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#AEAECB]/60" />
+        <Search size={16} className="absolute start-3.5 top-1/2 -translate-y-1/2 text-[#AEAECB]/60" />
         {searchQuery && (
           <button
             type="button"
             onClick={() => setSearchQuery('')}
-            className="absolute left-3 top-1/2 -translate-y-1/2 text-[#AEAECB] hover:text-[#EDEDF5] cursor-pointer"
-            aria-label="مسح البحث"
+            className="absolute end-3 top-1/2 -translate-y-1/2 text-[#AEAECB] hover:text-[#EDEDF5] cursor-pointer"
+            aria-label={t('hisn.clearSearch')}
           >
             <X size={15} />
           </button>
@@ -679,7 +654,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                 }`}
               >
                 <HisnCategoryIcon categoryId={cat.id} size={14} />
-                <span>{cat.badge}</span>
+                <span>{t(`hisn.categories.${cat.id}.badge`)}</span>
                 {isAllDone && (
                   <Check size={13} className={isSelected ? 'text-[#15152A]' : 'text-[#E4C368]'} />
                 )}
@@ -694,22 +669,22 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
         <div className="flex items-center justify-between px-1">
           <div>
             <h2 className="text-base sm:text-lg font-serif font-bold text-[#EDEDF5]">
-              {activeCategoryMeta.title}
+              {t(`hisn.categories.${activeCategoryMeta.id}.title`)}
             </h2>
-            <p className="text-xs text-[#AEAECB]">{activeCategoryMeta.subtitle}</p>
+            <p className="text-xs text-[#AEAECB]">{t(`hisn.categories.${activeCategoryMeta.id}.subtitle`)}</p>
           </div>
 
           <div className="flex items-center gap-2">
             <span className="text-xs font-semibold text-[#E4C368] bg-[#1E1E38] border border-[#2E2E4A] px-2.5 py-1 rounded-full">
-              {toArabicNumerals(currentCatStat.completed)} / {toArabicNumerals(currentCatStat.total)} مكتمل
+              {t('hisn.categoryProgress', { completed: currentCatStat.completed, total: currentCatStat.total })}
             </span>
             {currentCatStat.completed > 0 && (
               <button
                 type="button"
                 onClick={handleResetCategory}
                 className="w-8 h-8 rounded-full bg-[#1E1E38] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-                title="إعادة ضبط عدادات هذا القسم"
-                aria-label="إعادة ضبط عدادات هذا القسم"
+                title={t('hisn.resetCategory')}
+                aria-label={t('hisn.resetCategory')}
               >
                 <RotateCcw size={14} />
               </button>
@@ -724,12 +699,12 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           <GlassCard padding="p-8" className="text-center space-y-2">
             <Shield size={32} className="text-[#C8A951]/60 mx-auto" />
             <p className="text-sm font-bold text-[#EDEDF5]">
-              لا توجد أذكار مطابقة
+              {t('hisn.noResults')}
             </p>
             <p className="text-xs text-[#AEAECB]">
               {showFavoritesOnly
-                ? 'اضغط على أيقونة الحفظ بجانب أي ذكر لإضافته إلى الوصول السريع.'
-                : 'جرّب البحث بكلمة أخرى أو اختر قسمًا من فهرس الأذكار.'}
+                ? t('hisn.noPinnedHint')
+                : t('hisn.noResultsHint')}
             </p>
           </GlassCard>
         ) : (
@@ -751,6 +726,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-2">
                     <span
+                      {...AR_TEXT}
                       className="px-3 py-1 rounded-full text-xs font-semibold border"
                       style={{
                         borderColor: isDone ? 'var(--accent-stroke)' : 'var(--border-hairline)',
@@ -769,8 +745,8 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                         type="button"
                         onClick={e => handleResetDhikr(item.id, e)}
                         className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-                        title="تصفير العداد"
-                        aria-label="تصفير العداد"
+                        title={t('hisn.resetCounter')}
+                        aria-label={t('hisn.resetCounter')}
                       >
                         <RotateCcw size={13} />
                       </button>
@@ -784,8 +760,8 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                           ? 'bg-[#C8A951]/15 border-[#C8A951]/50 text-[#E4C368]'
                           : 'bg-[#15152A]/80 hover:bg-[#25232E] border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5]'
                       }`}
-                      title={isPinned ? 'إزالة من الوصول السريع' : 'تثبيت في الوصول السريع'}
-                      aria-label={isPinned ? 'إزالة من الوصول السريع' : 'تثبيت في الوصول السريع'}
+                      title={isPinned ? t('hisn.unpin') : t('hisn.pin')}
+                      aria-label={isPinned ? t('hisn.unpin') : t('hisn.pin')}
                     >
                       <Bookmark size={14} className={isPinned ? 'fill-current' : ''} />
                     </button>
@@ -794,8 +770,8 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                       type="button"
                       onClick={e => handleCopyDhikr(item, e)}
                       className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-                      title="نسخ الذكر"
-                      aria-label="نسخ الذكر"
+                      title={t('hisn.copyDhikr')}
+                      aria-label={t('hisn.copyDhikr')}
                     >
                       {copiedId === item.id ? (
                         <Check size={14} className="text-[#E4C368]" />
@@ -808,6 +784,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
 
                 {/* Sacred Vocalized Text */}
                 <div
+                  {...AR_TEXT}
                   className="rounded-2xl p-4 sm:p-5 border text-center"
                   style={{
                     backgroundColor: 'var(--bg-sunken)',
@@ -829,14 +806,14 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                 {/* Virtue & Source */}
                 {item.virtue && (
                   <p className="text-xs text-[#AEAECB] leading-relaxed px-1">
-                    <span className="font-semibold text-[#C8A951]">الفضل: </span>
-                    {item.virtue}
+                    <span className="font-semibold text-[#C8A951]">{t('hisn.virtue')}</span>
+                    <span {...AR_TEXT}>{item.virtue}</span>
                   </p>
                 )}
 
                 {/* Bottom Interactive Counter Bar */}
                 <div className="pt-1 flex items-center justify-between gap-3">
-                  <span className="text-[11px] text-[#AEAECB] font-medium">
+                  <span {...AR_TEXT} className="text-[11px] text-[#AEAECB] font-medium">
                     {item.source}
                   </span>
 
@@ -855,7 +832,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                     {/* Subtle progress fill */}
                     {!isDone && currentCount > 0 && (
                       <div
-                        className="absolute inset-y-0 right-0 bg-white/20 transition-all duration-200 pointer-events-none"
+                        className="absolute inset-y-0 start-0 bg-white/20 transition-all duration-200 pointer-events-none"
                         style={{ width: `${progressPct}%` }}
                       />
                     )}
@@ -863,13 +840,13 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                       {isDone ? (
                         <>
                           <Check size={15} />
-                          <span>تمّ ({toArabicNumerals(item.count)})</span>
+                          <span>{t('hisn.doneCount', { count: item.count })}</span>
                         </>
                       ) : (
                         <>
-                          <span>تكرار:</span>
+                          <span>{t('hisn.repeat')}</span>
                           <span className="text-sm">
-                            {toArabicNumerals(currentCount)} / {toArabicNumerals(item.count)}
+                            {formatNumber(currentCount)} / {formatNumber(item.count)}
                           </span>
                         </>
                       )}
@@ -885,7 +862,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
       {/* Slide-Over Side Menu Drawer (القائمة الجانبية لحصن المسلم والوصول السريع) */}
       <AnimatePresence>
         {isSideMenuOpen && (
-          <div className="fixed inset-0 z-50 flex justify-start" dir="rtl">
+          <div className="fixed inset-0 z-50 flex justify-start" dir={dir}>
             {/* Backdrop */}
             <motion.div
               initial={{ opacity: 0 }}
@@ -898,11 +875,11 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
 
             {/* Drawer Panel from Right */}
             <motion.aside
-              initial={{ x: '100%' }}
+              initial={{ x: dir === 'rtl' ? '100%' : '-100%' }}
               animate={{ x: 0 }}
-              exit={{ x: '100%' }}
+              exit={{ x: dir === 'rtl' ? '100%' : '-100%' }}
               transition={{ type: 'spring', damping: 28, stiffness: 280 }}
-              className="relative z-10 w-80 max-w-[86vw] h-full bg-[#15152A] border-l border-[#2E2E4A] p-5 flex flex-col justify-between overflow-y-auto shadow-2xl"
+              className="relative z-10 w-80 max-w-[86vw] h-full bg-[#15152A] border-e border-[#2E2E4A] p-5 flex flex-col justify-between overflow-y-auto shadow-2xl"
             >
               <div className="space-y-5">
                 {/* Drawer Header */}
@@ -910,14 +887,14 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                   <div className="flex items-center gap-2">
                     <Shield size={20} className="text-[#E4C368]" />
                     <h3 className="text-lg font-serif font-bold text-[#EDEDF5]">
-                      فهرس حصن المسلم
+                      {t('hisn.drawerTitle')}
                     </h3>
                   </div>
                   <button
                     type="button"
                     onClick={handleCloseDrawer}
                     className="w-8 h-8 rounded-full bg-[#1E1E38] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center cursor-pointer"
-                    aria-label="إغلاق القائمة الجانبية"
+                    aria-label={t('hisn.closeMenu')}
                   >
                     <X size={16} />
                   </button>
@@ -926,7 +903,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                 {/* Quick Access Pinned Section */}
                 <div className="space-y-2">
                   <span className="text-[11px] font-bold text-[#AEAECB] block px-1">
-                    الوصول السريع
+                    {t('hisn.quickAccess')}
                   </span>
                   <button
                     type="button"
@@ -936,7 +913,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                       setSearchQuery('');
                       handleCloseDrawer();
                     }}
-                    className={`w-full p-3 rounded-2xl border flex items-center justify-between text-right transition-all cursor-pointer ${
+                    className={`w-full p-3 rounded-2xl border flex items-center justify-between text-start transition-all cursor-pointer ${
                       showFavoritesOnly
                         ? 'bg-[#6C63FF]/15 border-[#6C63FF] text-[#EDEDF5]'
                         : 'bg-[#1E1E38]/90 border-[#2E2E4A] text-[#C7C4D8] hover:border-[#C8A951]/40'
@@ -946,15 +923,15 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                       <Bookmark size={16} className="text-[#E4C368]" />
                       <div>
                         <span className="text-xs font-bold text-[#EDEDF5] block">
-                          الأذكار المثبّتة
+                          {t('hisn.pinnedAdhkar')}
                         </span>
                         <span className="text-[11px] text-[#AEAECB]">
-                          أذكارك المختارة للوصول الفوري
+                          {t('hisn.pinnedAdhkarHint')}
                         </span>
                       </div>
                     </div>
                     <span className="text-xs font-bold text-[#E4C368]">
-                      {toArabicNumerals(favoriteIds.length)}
+                      {formatNumber(favoriteIds.length)}
                     </span>
                   </button>
                 </div>
@@ -962,7 +939,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                 {/* All Categories List */}
                 <div className="space-y-2">
                   <span className="text-[11px] font-bold text-[#AEAECB] block px-1">
-                    أبواب حصن المسلم اليومية
+                    {t('hisn.sections')}
                   </span>
                   <div className="space-y-2">
                     {HISN_CATEGORIES.map(cat => {
@@ -981,7 +958,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                             setSelectedCategory(cat.id);
                             handleCloseDrawer();
                           }}
-                          className={`w-full p-3.5 rounded-2xl border flex items-center justify-between text-right transition-all cursor-pointer ${
+                          className={`w-full p-3.5 rounded-2xl border flex items-center justify-between text-start transition-all cursor-pointer ${
                             isCurrent
                               ? 'bg-[#25232E] border-[#C8A951] shadow-sm'
                               : 'bg-[#1E1E38]/80 border-[#2E2E4A] hover:border-[#C8A951]/40'
@@ -999,10 +976,10 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                             </div>
                             <div>
                               <span className="text-xs sm:text-sm font-bold text-[#EDEDF5] block">
-                                {cat.title}
+                                {t(`hisn.categories.${cat.id}.title`)}
                               </span>
                               <span className="text-[11px] text-[#AEAECB]">
-                                {cat.subtitle}
+                                {t(`hisn.categories.${cat.id}.subtitle`)}
                               </span>
                             </div>
                           </div>
@@ -1014,7 +991,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                                 : 'text-[#AEAECB]'
                             }`}
                           >
-                            {toArabicNumerals(stat.completed)}/{toArabicNumerals(stat.total)}
+                            {formatNumber(stat.completed)}/{formatNumber(stat.total)}
                           </span>
                         </button>
                       );
@@ -1025,7 +1002,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
 
               {/* Drawer Footer Note */}
               <div className="pt-4 border-t border-[#2E2E4A] text-center">
-                <p className="text-[11px] text-[#AEAECB]">
+                <p {...AR_TEXT} className="text-[11px] text-[#AEAECB]">
                   ﴿أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ﴾
                 </p>
               </div>

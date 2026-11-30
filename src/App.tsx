@@ -19,6 +19,7 @@ import { SpotlightTour } from './components/common/SpotlightTour';
 import { CompletionParticles } from './components/common/CompletionParticles';
 import { getDeveloperPremiumSync, PAYWALL_ENABLED } from './lib/entitlements';
 import { PremiumPaywallScreen } from './components/screens/PremiumPaywallScreen';
+import { useLang } from './i18n';
 
 const MainAppContent: React.FC = () => {
   const {
@@ -53,6 +54,7 @@ const MainAppContent: React.FC = () => {
     setAnalyticsConsent,
     triggerHaptic
   } = useStore();
+  const { dir } = useLang();
 
   const [activeTab, setActiveTab] = useState<TabId>('home');
   const [tasbihSubView, setTasbihSubView] = useState<TasbihSubView>('counter');
@@ -79,7 +81,7 @@ const MainAppContent: React.FC = () => {
   // If user hasn't completed onboarding yet, render full Onboarding screen
   if (!onboardingCompleted) {
     return (
-      <div className={theme === 'light' ? 'theme-light bg-[#F4EDE3] text-[#2A1F19]' : 'theme-dark bg-[#15152A] text-[#EDEDF5]'}>
+      <div className={theme === 'light' ? 'theme-light bg-[#F4EDE3] text-[#2A1F19]' : 'theme-dark bg-[#15152A] text-[#EDEDF5]'} dir={dir}>
         <OnboardingScreen
           onComplete={completeOnboarding}
           notificationsEnabled={notificationsEnabled}
@@ -119,7 +121,7 @@ const MainAppContent: React.FC = () => {
     : 'theme-dark bg-[#15152A] text-[#EDEDF5]';
 
   return (
-    <div className={`min-h-screen ${themeClass} ${textScaleClass} font-sans flex flex-col selection:bg-[#C8A951]/30 transition-colors duration-200`} dir="rtl">
+    <div className={`min-h-screen ${themeClass} ${textScaleClass} font-sans flex flex-col selection:bg-[#C8A951]/30 transition-colors duration-200`} dir={dir}>
       {showCelebrationParticles && <CompletionParticles />}
 
       {/* Desktop Header Navigation (≥900px) */}

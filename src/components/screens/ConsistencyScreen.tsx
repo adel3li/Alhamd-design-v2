@@ -3,7 +3,8 @@ import { ChevronRight, ChevronLeft, Bell, CalendarDays, CheckCircle2, RotateCcw 
 import { GlassCard } from '../common/GlassCard';
 import { ReflectionCategoryCharts } from '../common/ReflectionCategoryCharts';
 import { generateMonthCalendar, HijriCalendarDay } from '../../lib/hijri';
-import { formatArabicTime } from '../../lib/arabic';
+import { useLang } from '../../i18n';
+import { formatClockTime } from '../../i18n/format';
 import { useLocalDay } from '../../lib/dates';
 
 interface ConsistencyScreenProps {
@@ -21,6 +22,7 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
   onToggleNotifications,
   onChangeNotificationTime
 }) => {
+  const { t, dir, lang } = useLang();
   const [monthOffset, setMonthOffset] = useState(0);
   const [selectedDay, setSelectedDay] = useState<HijriCalendarDay | null>(null);
   const [isTimePickerOpen, setIsTimePickerOpen] = useState(false);
@@ -30,11 +32,11 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
   const calendarData = useMemo(() => {
     return generateMonthCalendar(new Date(), monthOffset);
     // `today` is a dependency so the calendar and its today marker roll over at midnight.
-  }, [monthOffset, today]);
+  }, [monthOffset, today, lang]);
 
   // Weekday letters from Saturday to Friday: س ح ن ث ر خ ج (as in ref-04-calendar.png)
-  const weekdayLetters = ['س', 'ح', 'ن', 'ث', 'ر', 'خ', 'ج'];
-  const weekdayFullNames = ['السبت', 'الأحد', 'الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'];
+  const weekdayLetters = t('dates.weekdaysShortSatFirst', { returnObjects: true }) as string[];
+  const weekdayFullNames = t('dates.weekdaysSatFirst', { returnObjects: true }) as string[];
 
   const activeDayToReview = useMemo(() => {
     if (selectedDay && calendarData.days.some(d => d.isoDate === selectedDay.isoDate)) {
@@ -44,14 +46,14 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
   }, [selectedDay, calendarData.days]);
 
   return (
-    <div className="w-full pb-28 pt-4 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-6 animate-fade-in" dir="rtl">
+    <div className="w-full pb-28 pt-4 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-6 animate-fade-in" dir={dir}>
       {/* Title & Subtitle (Matches ref-04-calendar.png) */}
-      <div className="text-right space-y-1">
+      <div className="text-start space-y-1">
         <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
-          المداومة
+          {t('consistency.title')}
         </h1>
         <p className="text-xs sm:text-sm text-[#AEAECB]">
-          وردٌ هادئ تحاسب به نفسك — لا سباق، ولا مقارنة بأحد.
+          {t('consistency.subtitle')}
         </p>
       </div>
 
@@ -66,10 +68,10 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
             <CalendarDays size={18} className="text-[#C8A951]" />
             <div>
               <h2 className="text-sm sm:text-base font-bold text-[#EDEDF5]">
-                التقويم الهجري للتدبر
+                {t('consistency.calendarTitle')}
               </h2>
               <p className="text-[11px] text-[#AEAECB]">
-                أيام تدبّرك في الشهر الهجري — بلا عدّاد ولا أيّامٍ «فائتة»
+                {t('consistency.calendarSubtitle')}
               </p>
             </div>
           </div>
@@ -82,10 +84,10 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
                 setSelectedDay(null);
               }}
               className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[#15152A]/90 hover:bg-[#25232E] border border-[#2E2E4A] text-[#E4C368] transition-colors cursor-pointer"
-              title="العودة للشهر الحالي"
+              title={t('consistency.backToCurrentTitle')}
             >
               <RotateCcw size={13} />
-              <span>الشهر الحالي</span>
+              <span>{t('consistency.currentMonth')}</span>
             </button>
           )}
         </div>
@@ -99,9 +101,9 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
               setSelectedDay(null);
             }}
             className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] flex items-center justify-center text-[#EDEDF5] transition-colors cursor-pointer"
-            aria-label="الشهر الهجري السابق"
+            aria-label={t('consistency.previousMonth')}
           >
-            <ChevronRight size={18} />
+            <ChevronRight size={18} className="dir-flip" />
           </button>
 
           <div className="text-center">
@@ -117,9 +119,9 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
               setSelectedDay(null);
             }}
             className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] flex items-center justify-center text-[#EDEDF5] transition-colors cursor-pointer"
-            aria-label="الشهر الهجري القادم"
+            aria-label={t('consistency.nextMonth')}
           >
-            <ChevronLeft size={18} />
+            <ChevronLeft size={18} className="dir-flip" />
           </button>
         </div>
 
@@ -154,7 +156,7 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
                     ? 'bg-[#252547]/90 ring-1 ring-[#C8A951]/60'
                     : 'hover:bg-[#15152A]/60'
                 }`}
-                aria-label={`${day.hijriFullLabel} - ${isCompleted ? 'تم التدبر' : 'لم يتم التدبر'}`}
+                aria-label={`${day.hijriFullLabel} - ${isCompleted ? t('consistency.reflected') : t('consistency.notReflected')}`}
               >
                 {/* Day Number Circle */}
                 <div
@@ -188,11 +190,11 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
         <div className="flex flex-wrap items-center justify-center gap-4 pt-1 text-[11px] text-[#AEAECB]">
           <div className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-[#E4C368] shadow-[0_0_6px_rgba(228,195,104,0.9)] inline-block" />
-            <span>يوم تم فيه التدبر</span>
+            <span>{t('consistency.legendReflected')}</span>
           </div>
           <div className="flex items-center gap-1.5">
             <span className="w-2.5 h-2.5 rounded-full border-2 border-[#6C63FF] bg-[#6C63FF]/20 inline-block" />
-            <span>اليوم الحالي</span>
+            <span>{t('consistency.legendToday')}</span>
           </div>
         </div>
 
@@ -206,24 +208,24 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
         >
           {/* Selected Day Status */}
           {activeDayToReview && (
-            <div className="flex items-center justify-between border-b pb-3" style={{ borderColor: 'var(--border-hairline)' }}>
-              <div className="text-right">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-3" style={{ borderColor: 'var(--border-hairline)' }}>
+              <div className="text-start">
                 <div className="text-xs sm:text-sm font-bold text-[#EDEDF5]">
-                  {weekdayFullNames[activeDayToReview.weekdayIndex]}، {activeDayToReview.hijriFullLabel}
+                  {t('consistency.dayHeader', { weekday: weekdayFullNames[activeDayToReview.weekdayIndex], date: activeDayToReview.hijriFullLabel })}
                 </div>
                 <div className="text-[11px] text-[#AEAECB]">
-                  الموافق {activeDayToReview.gregorianLabel}
+                  {t('consistency.gregorian', { date: activeDayToReview.gregorianLabel })}
                 </div>
               </div>
 
               {completedDays.includes(activeDayToReview.isoDate) ? (
                 <div className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#C8A951]/15 border border-[#C8A951]/35 text-[#E4C368] text-xs font-bold">
                   <CheckCircle2 size={14} />
-                  <span>تم التدبر</span>
+                  <span>{t('consistency.reflected')}</span>
                 </div>
               ) : (
                 <div className="px-2.5 py-1 rounded-lg bg-[#15152A]/80 border border-[#2E2E4A] text-[#AEAECB] text-xs">
-                  {activeDayToReview.isFuture ? 'يوم قادم' : 'لم يُسجَّل تدبر'}
+                  {activeDayToReview.isFuture ? t('consistency.futureDay') : t('consistency.noReflection')}
                 </div>
               )}
             </div>
@@ -241,11 +243,11 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
           className={`relative inline-flex h-7 w-13 shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out p-0.5 ${
             notificationsEnabled ? 'bg-[#6C63FF]' : 'bg-[#2E2E4A]'
           }`}
-          aria-label="تبديل التذكير اليومي"
+          aria-label={t('consistency.reminderToggle')}
         >
           <span
             className={`pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out ${
-              notificationsEnabled ? '-translate-x-6' : 'translate-x-0'
+              notificationsEnabled ? 'rtl:-translate-x-6 ltr:translate-x-6' : 'translate-x-0'
             }`}
           />
         </button>
@@ -255,12 +257,12 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
           onClick={() => setIsTimePickerOpen(true)}
           className="flex items-center gap-3 cursor-pointer select-none"
         >
-          <div className="text-right">
+          <div className="text-start">
             <span className="text-sm font-bold text-[#EDEDF5] block">
-              التذكير اليومي
+              {t('consistency.reminderTitle')}
             </span>
             <span className="text-xs text-[#AEAECB]">
-              {formatArabicTime(notificationTime)}
+              {formatClockTime(notificationTime)}
             </span>
           </div>
 
@@ -272,10 +274,10 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
 
       {/* Simple Time Picker Modal */}
       {isTimePickerOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-fade-in" dir="rtl">
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm animate-fade-in" dir={dir}>
           <div className="w-full max-w-xs bg-[#1E1E38] border border-[#2E2E4A] rounded-2xl p-5 shadow-2xl space-y-4">
             <h3 className="text-base font-bold text-[#EDEDF5] text-center">
-              وقت التذكير اليومي
+              {t('consistency.timePickerTitle')}
             </h3>
             <input
               type="time"
@@ -287,7 +289,7 @@ export const ConsistencyScreen: React.FC<ConsistencyScreenProps> = ({
               onClick={() => setIsTimePickerOpen(false)}
               className="w-full py-3 rounded-xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-sm transition-colors"
             >
-              تم
+              {t('consistency.done')}
             </button>
           </div>
         </div>

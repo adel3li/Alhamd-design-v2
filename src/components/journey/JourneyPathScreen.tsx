@@ -40,6 +40,9 @@ import { useDialog } from '../../lib/useDialog';
 import { useLocalDay } from '../../lib/dates';
 import { trackJourneyEvent } from '../../lib/analytics';
 import { toArabicNumerals } from '../../lib/arabic';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatNumber } from '../../i18n/format';
+import { categoryName } from '../../i18n/categories';
 import { GlassCard } from '../common/GlassCard';
 import { ShareCardModal } from '../common/ShareCardModal';
 import { JourneyOnboarding } from './JourneyOnboarding';
@@ -186,6 +189,7 @@ const CurvedPathConnector: React.FC<CurvedPathConnectorProps> = ({
 };
 
 export const JourneyPathScreen: React.FC = () => {
+  const { t, dir } = useLang();
   const {
     journeyState: state,
     completeJourneyOnboardingState,
@@ -511,13 +515,13 @@ export const JourneyPathScreen: React.FC = () => {
     let nextBlockedReason = '';
     if (hasNextInStage && !canNavigateNext) {
       if (!isCurrentStationCompleted) {
-        nextBlockedReason = 'أكمل هذه المحطة أولًا للانتقال إلى المحطة التالية بالترتيب';
+        nextBlockedReason = t('journey.blockedNotCompleted');
       } else if (isNextBlockedByFree) {
-        nextBlockedReason = 'المحطة التالية متاحة ضمن رحلتك الخاصة';
+        nextBlockedReason = t('journey.blockedPremium');
       } else if (dailyPaceReached && !isNextCompleted) {
-        nextBlockedReason = 'أتممت محطة اليوم، نلتقي غدًا بإذن الله';
+        nextBlockedReason = t('journey.blockedDailyPace');
       } else {
-        nextBlockedReason = 'التزم بترتيب المسار للانتقال إلى المحطة التالية';
+        nextBlockedReason = t('journey.blockedOrder');
       }
     }
 
@@ -615,14 +619,14 @@ export const JourneyPathScreen: React.FC = () => {
   };
 
   const themeLabelsMap: Record<string, string> = {
-    din: 'العبادات',
-    afiyah: 'البدن',
-    nasl: 'الأهل والمودة',
-    rizq: 'الرزق والسكينة'
+    din: t('journey.themes.din'),
+    afiyah: t('journey.themes.afiyah'),
+    nasl: t('journey.themes.nasl'),
+    rizq: t('journey.themes.rizq')
   };
   const activeThemesSummary = state.focusThemes
-    .map((t) => themeLabelsMap[t] || t)
-    .join('، ');
+    .map((theme) => themeLabelsMap[theme] || theme)
+    .join(t('journey.listSeparator'));
 
   // The last revealed stage is the one the user is on: either still in progress,
   // or finished and waiting for its end-of-stage review. Falling back to the
@@ -636,20 +640,20 @@ export const JourneyPathScreen: React.FC = () => {
   return (
     <div
       className="w-full pb-20 pt-2 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-3.5 animate-fade-in"
-      dir="rtl"
+      dir={dir}
     >
       {/* Compact Top Bar: Location + View Switcher (المسار / الإحصائيات) + Customize Button */}
       <div className="flex items-center justify-between gap-2 flex-wrap bg-[#1E1E38]/90 border border-[#2E2E4A] rounded-2xl px-3.5 py-2.5">
         <div className="flex items-center gap-2 min-w-0">
           <span className="text-xs sm:text-sm font-bold text-[#EDEDF5] truncate">
-            المحطة {toArabicNumerals(currentPointer.stationNumber)} من {toArabicNumerals(currentPointer.stage.stationBlessingIds.length)} · {currentPointer.stage.title}
+            {t('journey.stationOf', { n: formatNumber(currentPointer.stationNumber), total: formatNumber(currentPointer.stage.stationBlessingIds.length) })} · <span {...AR_TEXT}>{currentPointer.stage.title}</span>
           </span>
           <span className="hidden sm:inline text-[11px] text-[#AEAECB]">
             ({activeThemesSummary})
           </span>
         </div>
 
-        <div className="flex items-center gap-1.5 shrink-0">
+        <div className="flex flex-wrap items-center gap-1.5">
           {/* Segmented View Toggle: المسار vs الإحصائيات (eliminates vertical chart scrolling) */}
           <div className="flex items-center bg-[#15152A] p-0.5 rounded-xl border border-[#2E2E4A]">
             <button
@@ -661,7 +665,7 @@ export const JourneyPathScreen: React.FC = () => {
                   : 'text-[#AEAECB] hover:text-[#EDEDF5]'
               }`}
             >
-              مسار الرحلة
+              {t('journey.tabPath')}
             </button>
             <button
               type="button"
@@ -672,7 +676,7 @@ export const JourneyPathScreen: React.FC = () => {
                   : 'text-[#AEAECB] hover:text-[#EDEDF5]'
               }`}
             >
-              الإحصائيات
+              {t('journey.tabStats')}
             </button>
           </div>
 
@@ -680,11 +684,11 @@ export const JourneyPathScreen: React.FC = () => {
             type="button"
             onClick={() => setShowOnboarding(true)}
             className="h-7 px-2.5 rounded-xl bg-[#15152A] hover:bg-[#25232E] border border-[#2E2E4A] text-[#C7C4D8] hover:text-[#EDEDF5] flex items-center gap-1 text-[11px] font-medium transition-colors cursor-pointer shrink-0"
-            title="تخصيص محاور الاهتمام ووتيرة التقدم اليومية"
-            aria-label="تخصيص الرحلة"
+            title={t('journey.customizeTitle')}
+            aria-label={t('journey.customizeAria')}
           >
             <SlidersHorizontal size={12} className="text-[#6C63FF]" />
-            <span>تخصيص</span>
+            <span>{t('journey.customize')}</span>
           </button>
         </div>
       </div>
@@ -705,7 +709,7 @@ export const JourneyPathScreen: React.FC = () => {
                     : 'bg-[#1E1E38]/70 border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5]'
                 }`}
               >
-                {toArabicNumerals(idx + 1)}. {stg.title}
+                {formatNumber(idx + 1)}. <span {...AR_TEXT}>{stg.title}</span>
               </button>
             );
           })}
@@ -716,9 +720,8 @@ export const JourneyPathScreen: React.FC = () => {
       {journeyTab === 'path' && displayedStage && (() => {
         const stage = displayedStage;
         const stageContent = getStageContent(stage.id, stage.theme);
-        const intentionText =
-          stageContent?.intention.text ||
-          'في هذا المنزل نتأمل نِعَم الله التي تحيط بنا في كل حين.';
+        const intentionFromContent = stageContent?.intention.text;
+        const intentionText = intentionFromContent || t('journey.intentionFallback');
 
         const completedInStage = stage.stationBlessingIds.filter((_, idx) =>
           Boolean(state.completed[makeStationId(stage.id, idx)])
@@ -734,21 +737,21 @@ export const JourneyPathScreen: React.FC = () => {
           <GlassCard padding="p-4 sm:p-5" className="space-y-3">
             {/* Compact Stage Header + Quick Open Current Station CTA */}
             <header className="pb-3 border-b border-[#2E2E4A]/80 flex items-center justify-between gap-3 flex-wrap">
-              <div className="text-right min-w-0 flex-1">
+              <div className="text-start min-w-0 flex-1">
                 <div className="flex items-center gap-2 text-[11px] text-[#AEAECB]">
-                  <span className="font-semibold text-[#E4C368]">{stage.title}</span>
+                  <span {...AR_TEXT} className="font-semibold text-[#E4C368]">{stage.title}</span>
                   <span aria-hidden="true">·</span>
                   <span>
-                    {toArabicNumerals(completedInStage)} / {toArabicNumerals(stage.stationBlessingIds.length)} مكتملة
+                    {t('journey.completedCount', { done: formatNumber(completedInStage), total: formatNumber(stage.stationBlessingIds.length) })}
                   </span>
                   {dailyPaceReached && !freeTasteLimitReached && (
                     <>
                       <span aria-hidden="true">·</span>
-                      <span className="text-[#C7C4D8]">أتممت ورد اليوم</span>
+                      <span className="text-[#C7C4D8]">{t('journey.dailyDone')}</span>
                     </>
                   )}
                 </div>
-                <p className="text-xs text-[#C7C4D8] truncate mt-0.5">
+                <p {...(intentionFromContent ? AR_TEXT : {})} className="text-xs text-[#C7C4D8] truncate mt-0.5">
                   {intentionText}
                 </p>
               </div>
@@ -760,7 +763,7 @@ export const JourneyPathScreen: React.FC = () => {
                 }
                 className="px-3.5 py-2 rounded-xl bg-[#6C63FF] hover:bg-[#594DFF] text-white text-xs font-bold shadow-sm transition-colors cursor-pointer shrink-0"
               >
-                فتح المحطة الحالية
+                {t('journey.openCurrent')}
               </button>
             </header>
 
@@ -785,9 +788,9 @@ export const JourneyPathScreen: React.FC = () => {
               >
                 <div className="flex items-center justify-center gap-1.5 text-xs font-bold">
                   {muhasabaSaved && <Check size={13} className="text-[#EDEDF5]" />}
-                  <span>وقفة محاسبة · {stage.title}</span>
+                  <span>{t('journey.muhasaba')} · <span {...AR_TEXT}>{stage.title}</span></span>
                   <span className="text-[10px] font-normal text-[#AEAECB]">
-                    ({muhasabaSaved ? 'مكتملة' : all7Completed ? 'ابدأ الآن' : 'بعد السبع'})
+                    ({muhasabaSaved ? t('journey.statusCompleted') : all7Completed ? t('journey.muhasabaStartNow') : t('journey.muhasabaAfterSeven')})
                   </span>
                 </div>
               </button>
@@ -854,7 +857,7 @@ export const JourneyPathScreen: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => handleSelectStation(stage, stationIdx)}
-                        aria-label={`المحطة ${toArabicNumerals(stationNumber)}: ${blessing?.shortTitle || ''}`}
+                        aria-label={t('journey.stationTitled', { n: formatNumber(stationNumber), title: blessing?.shortTitle || '' })}
                         className={`group relative flex items-center gap-3 px-3.5 py-2 rounded-2xl border transition-all select-none cursor-pointer active:scale-95 ${
                           isCompleted
                             ? 'bg-[#232342]/90 border-[#6C63FF]/55 text-[#EDEDF5] hover:border-[#6C63FF]'
@@ -876,21 +879,25 @@ export const JourneyPathScreen: React.FC = () => {
                           {isCompleted ? (
                             <Check size={16} className="text-[#E4C368]" strokeWidth={2.4} />
                           ) : (
-                            toArabicNumerals(stationNumber)
+                            formatNumber(stationNumber)
                           )}
                         </div>
 
                         {/* Inline Title & Status */}
-                        <div className="text-right min-w-[130px] sm:min-w-[155px]">
+                        <div className="text-start min-w-[130px] sm:min-w-[155px]">
                           <div className="text-xs sm:text-sm font-bold text-[#EDEDF5] leading-tight">
-                            {blessing?.shortTitle || blessing?.title || `المحطة ${toArabicNumerals(stationNumber)}`}
+                            {blessing?.shortTitle || blessing?.title ? (
+                              <span {...AR_TEXT}>{blessing?.shortTitle || blessing?.title}</span>
+                            ) : (
+                              t('journey.stationN', { n: formatNumber(stationNumber) })
+                            )}
                           </div>
                           <div className="text-[10px] text-[#AEAECB] mt-0.5">
                             {isCompleted
-                              ? 'مكتملة · عرض النعمة'
+                              ? t('journey.rowCompleted')
                               : isCurrentActive
-                              ? 'المحطة الحالية · ابدأ التدبر'
-                              : 'محطة قادمة · معاينة'}
+                              ? t('journey.rowCurrent')
+                              : t('journey.rowUpcoming')}
                           </div>
                         </div>
                       </button>
@@ -1032,7 +1039,7 @@ export const JourneyPathScreen: React.FC = () => {
 
         const handleCopyPopupBlessingText = async () => {
           if (!blessing) return;
-          const formatted = `«${blessing.title}»\n${blessing.openingLine}\n\n﴿${blessing.quran.textUthmani}﴾ [سورة ${blessing.quran.surahName} : ${toArabicNumerals(blessing.quran.ayahNumber)}]\n\n— تطبيق «الحمد»`;
+          const formatted = `«${blessing.title}»\n${blessing.openingLine}\n\n﴿${blessing.quran.textUthmani}﴾ [سورة ${blessing.quran.surahName} : ${toArabicNumerals(blessing.quran.ayahNumber)}]\n\n${t('app.shareSignature')}`;
           try {
             await navigator.clipboard.writeText(formatted);
             setCopiedPopupBlessing(true);
@@ -1048,9 +1055,9 @@ export const JourneyPathScreen: React.FC = () => {
             tabIndex={-1}
             role="dialog"
             aria-modal="true"
-            aria-label={`تفاصيل المحطة ${toArabicNumerals(inspectedStation.stationIndex + 1)}: ${blessing?.title || ''}`}
+            aria-label={t('journey.detailsAria', { n: formatNumber(inspectedStation.stationIndex + 1), title: blessing?.title || '' })}
             className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-5 bg-black/75 backdrop-blur-sm animate-fade-in overflow-y-auto outline-none"
-            dir="rtl"
+            dir={dir}
             onClick={() => setInspectedStation(null)}
           >
             <div
@@ -1067,7 +1074,7 @@ export const JourneyPathScreen: React.FC = () => {
                   <div className="w-full flex items-center justify-between gap-2 pb-3 mb-4 border-b border-[#2E2E4A]/80">
                     <div className="flex items-center gap-2 min-w-0">
                       <span className="text-xs font-semibold text-[#AEAECB] truncate">
-                        {inspectedStation.stageTitle} · المحطة {toArabicNumerals(inspectedStation.stationIndex + 1)} من {toArabicNumerals(totalStationsInInspectedStage)}
+                        <span {...AR_TEXT}>{inspectedStation.stageTitle}</span> · {t('journey.stationOf', { n: formatNumber(inspectedStation.stationIndex + 1), total: formatNumber(totalStationsInInspectedStage) })}
                       </span>
                       <span aria-hidden="true" className="text-[#AEAECB]/40">·</span>
                       <span
@@ -1080,10 +1087,10 @@ export const JourneyPathScreen: React.FC = () => {
                         }`}
                       >
                         {stationState === 'completed'
-                          ? 'مكتملة'
+                          ? t('journey.statusCompleted')
                           : stationState === 'current'
-                          ? 'المحطة الحالية'
-                          : 'محطة قادمة'}
+                          ? t('journey.statusCurrent')
+                          : t('journey.statusUpcoming')}
                       </span>
                     </div>
 
@@ -1095,15 +1102,15 @@ export const JourneyPathScreen: React.FC = () => {
                           canBrowsePrevInModal &&
                           handleNavigateInspected(inspectedStation.stationIndex - 1)
                         }
-                        title="المحطة السابقة"
-                        aria-label="المحطة السابقة"
+                        title={t('journey.prevStation')}
+                        aria-label={t('journey.prevStation')}
                         className={`w-8 h-8 rounded-full border flex items-center justify-center transition-colors ${
                           canBrowsePrevInModal
                             ? 'bg-[#15152A]/80 hover:bg-[#25232E] border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] cursor-pointer'
                             : 'bg-[#15152A]/30 border-[#2E2E4A]/40 text-[#AEAECB]/30 cursor-not-allowed'
                         }`}
                       >
-                        <ChevronRight size={15} />
+                        <ChevronRight size={15} className="dir-flip" />
                       </button>
 
                       <button
@@ -1113,21 +1120,21 @@ export const JourneyPathScreen: React.FC = () => {
                           canBrowseNextInModal &&
                           handleNavigateInspected(inspectedStation.stationIndex + 1)
                         }
-                        title="المحطة التالية"
-                        aria-label="المحطة التالية"
+                        title={t('journey.nextStation')}
+                        aria-label={t('journey.nextStation')}
                         className={`w-8 h-8 rounded-full border flex items-center justify-center transition-colors ${
                           canBrowseNextInModal
                             ? 'bg-[#15152A]/80 hover:bg-[#25232E] border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] cursor-pointer'
                             : 'bg-[#15152A]/30 border-[#2E2E4A]/40 text-[#AEAECB]/30 cursor-not-allowed'
                         }`}
                       >
-                        <ChevronLeft size={15} />
+                        <ChevronLeft size={15} className="dir-flip" />
                       </button>
 
                       <button
                         type="button"
                         onClick={() => setInspectedStation(null)}
-                        aria-label="إغلاق نافذة تفاصيل المحطة"
+                        aria-label={t('journey.closeDetails')}
                         className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] flex items-center justify-center text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
                       >
                         <X size={15} />
@@ -1145,7 +1152,7 @@ export const JourneyPathScreen: React.FC = () => {
                         backgroundColor: 'var(--bg-raised)'
                       }}
                     >
-                      {blessing.categoryLabel}
+                      {categoryName(blessing.categoryLabel)}
                     </span>
 
                     <div className="flex items-center gap-1.5">
@@ -1153,8 +1160,8 @@ export const JourneyPathScreen: React.FC = () => {
                         type="button"
                         onClick={handleCopyPopupBlessingText}
                         className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                        title="نسخ نص النعمة"
-                        aria-label="نسخ نص النعمة"
+                        title={t('home.copyBlessing')}
+                        aria-label={t('home.copyBlessing')}
                       >
                         {copiedPopupBlessing ? (
                           <Check size={14} className="text-[#E4C368]" />
@@ -1167,8 +1174,8 @@ export const JourneyPathScreen: React.FC = () => {
                         type="button"
                         onClick={() => setPopupShareModalData({ open: true, type: 'ayah' })}
                         className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                        title="مشاركة النعمة"
-                        aria-label="مشاركة النعمة"
+                        title={t('home.shareBlessing')}
+                        aria-label={t('home.shareBlessing')}
                       >
                         <Share2 size={14} />
                       </button>
@@ -1176,17 +1183,18 @@ export const JourneyPathScreen: React.FC = () => {
                   </div>
 
                   {/* Blessing Title */}
-                  <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-2 leading-[1.4]">
+                  <h2 {...AR_TEXT} className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-2 leading-[1.4]">
                     {blessing.title}
                   </h2>
 
                   {/* Opening Line */}
-                  <p className="text-xs sm:text-sm text-[#C7C4D8] leading-[1.8] max-w-md mx-auto mb-4">
+                  <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-[1.8] max-w-md mx-auto mb-4">
                     {blessing.openingLine}
                   </p>
 
                   {/* Sacred Quran Ayah Block */}
                   <div
+                    {...AR_TEXT}
                     className="w-full rounded-2xl p-4 sm:p-5 mb-4 border"
                     style={{
                       backgroundColor: 'var(--bg-sunken)',
@@ -1215,21 +1223,21 @@ export const JourneyPathScreen: React.FC = () => {
                     >
                       <div className="flex items-center gap-2">
                         <Sparkles size={16} className="text-[#C8A951]" />
-                        <span>تدبّر النعمة</span>
+                        <span>{t('home.tadabburToggle')}</span>
                       </div>
                       {showPopupTadabbur ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
                     </button>
 
                     {showPopupTadabbur && (
-                      <div className="mt-3 space-y-4 text-right animate-fade-in bg-black/20 p-4 sm:p-5 rounded-2xl border border-[#2E2E4A]/60">
+                      <div className="mt-3 space-y-4 text-start animate-fade-in bg-black/20 p-4 sm:p-5 rounded-2xl border border-[#2E2E4A]/60">
                         {/* Hadith */}
                         {blessing.hadith && blessing.hadith.text && (
                           <div className="space-y-1.5">
-                            <span className="text-xs sm:text-sm font-bold text-[#C8A951] block">الحديث الشريف:</span>
-                            <p className="font-serif text-base sm:text-lg text-[#EDEDF5] leading-[1.85]">
+                            <span className="text-xs sm:text-sm font-bold text-[#C8A951] block">{t('home.hadithLabel')}</span>
+                            <p {...AR_TEXT} className="font-serif text-base sm:text-lg text-[#EDEDF5] leading-[1.85]">
                               «{blessing.hadith.text}»
                             </p>
-                            <span className="text-xs text-[#AEAECB] block">
+                            <span {...AR_TEXT} className="text-xs text-[#AEAECB] block">
                               {blessing.hadith.source} {blessing.hadith.grade ? `(${blessing.hadith.grade})` : ''}
                             </span>
                           </div>
@@ -1238,8 +1246,8 @@ export const JourneyPathScreen: React.FC = () => {
                         {/* Tadabbur Text */}
                         {blessing.tadabbur && (
                           <div className={`space-y-1.5 ${blessing.hadith?.text ? 'border-t border-[#2E2E4A]/50 pt-3' : ''}`}>
-                            <span className="text-xs sm:text-sm font-bold text-[#C8A951] block">وقفات في أثر النعمة:</span>
-                            <p className="text-sm sm:text-base text-[#C7C4D8] leading-[1.85]">
+                            <span className="text-xs sm:text-sm font-bold text-[#C8A951] block">{t('home.tadabburLabel')}</span>
+                            <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.85]">
                               {blessing.tadabbur}
                             </p>
                           </div>
@@ -1247,7 +1255,7 @@ export const JourneyPathScreen: React.FC = () => {
 
                         {/* Scholar Quote */}
                         {blessing.scholarQuote && blessing.scholarQuote.text && (
-                          <div className="space-y-1.5 border-t border-[#2E2E4A]/50 pt-3">
+                          <div {...AR_TEXT} className="space-y-1.5 border-t border-[#2E2E4A]/50 pt-3">
                             <p className="font-serif text-sm sm:text-base text-[#C7C4D8] italic leading-[1.85]">
                               "{blessing.scholarQuote.text}"
                             </p>
@@ -1266,11 +1274,11 @@ export const JourneyPathScreen: React.FC = () => {
                             type="button"
                             onClick={() => setPopupShareModalData({ open: true, type: 'tadabbur' })}
                             className="h-8 px-3 rounded-xl bg-[#15152A]/90 hover:bg-[#25232E] border border-[#2E2E4A] hover:border-[#E4C368]/50 text-[#E4C368] flex items-center gap-1.5 text-xs font-semibold transition-colors cursor-pointer"
-                            title="مشاركة التدبّر"
-                            aria-label="مشاركة"
+                            title={t('home.shareTadabbur')}
+                            aria-label={t('common.share')}
                           >
                             <Share2 size={13} />
-                            <span>مشاركة</span>
+                            <span>{t('common.share')}</span>
                           </button>
                         </div>
                       </div>
@@ -1279,12 +1287,12 @@ export const JourneyPathScreen: React.FC = () => {
 
                   {/* Saved Local Journal (for completed stations) */}
                   {savedJournal && (
-                    <div className="w-full p-3.5 mb-4 rounded-2xl bg-[#15152A] border border-[#6C63FF]/35 space-y-1 text-right">
+                    <div className="w-full p-3.5 mb-4 rounded-2xl bg-[#15152A] border border-[#6C63FF]/35 space-y-1 text-start">
                       <div className="flex items-center gap-1.5 text-xs font-bold text-[#C7C4D8]">
                         <BookOpen size={13} className="text-[#6C63FF]" />
-                        <span>تدوينتك المحفوظة على جهازك</span>
+                        <span>{t('journey.savedNote')}</span>
                       </div>
-                      <p className="text-xs text-[#EDEDF5] leading-relaxed">
+                      <p dir="auto" className="text-xs text-[#EDEDF5] leading-relaxed">
                         «{savedJournal}»
                       </p>
                       {/* Removes the note kept with this station. The copy made in «سجل الحمد»
@@ -1296,7 +1304,7 @@ export const JourneyPathScreen: React.FC = () => {
                             onClick={() => setConfirmDeleteNote(false)}
                             className="text-[11px] text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
                           >
-                            تراجع
+                            {t('journey.undo')}
                           </button>
                         )}
                         <button
@@ -1313,7 +1321,7 @@ export const JourneyPathScreen: React.FC = () => {
                           className="flex items-center gap-1 text-[11px] text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
                         >
                           <Trash2 size={12} />
-                          <span>{confirmDeleteNote ? 'تأكيد حذف التدوينة' : 'حذف التدوينة'}</span>
+                          <span>{confirmDeleteNote ? t('journey.confirmDeleteNote') : t('journey.deleteNote')}</span>
                         </button>
                       </div>
                     </div>
@@ -1324,7 +1332,7 @@ export const JourneyPathScreen: React.FC = () => {
                     <div className="w-full flex flex-col items-center gap-1.5">
                       <div className="w-full flex items-center justify-center gap-2 py-3 px-5 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-[#E4C368] font-semibold text-sm sm:text-base">
                         <CheckCircle2 size={18} className="text-[#E4C368]" />
-                        <span>حمدتَ اللهَ في هذه المحطة</span>
+                        <span>{t('journey.praisedHere')}</span>
                       </div>
                       <button
                         type="button"
@@ -1336,14 +1344,14 @@ export const JourneyPathScreen: React.FC = () => {
                         className="flex items-center gap-1.5 text-xs sm:text-sm font-medium text-[#AEAECB] hover:text-[#EDEDF5] py-1.5 transition-colors cursor-pointer"
                       >
                         <RotateCcw size={14} />
-                        <span>ابدأ التدبر من جديد</span>
+                        <span>{t('journey.reflectAgain')}</span>
                       </button>
                     </div>
                   ) : stationState === 'current' ? (
                     <div className="w-full space-y-2.5">
                       {dailyPaceReached && !isInspectBlockedByFree && (
                         <div className="p-2.5 rounded-xl bg-[#15152A]/90 border border-[#2E2E4A] text-xs text-[#C7C4D8] leading-relaxed text-center">
-                          أتممت محطة اليوم، يمكنك أخذ قسط من السكينة للغد أو بدء التدبر في هذه المحطة الآن بهدوء.
+                          {t('journey.dailyPaceNote')}
                         </div>
                       )}
                       <button
@@ -1359,13 +1367,13 @@ export const JourneyPathScreen: React.FC = () => {
                         }}
                         className="w-full py-3.5 px-8 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] active:scale-[0.98] text-white font-bold text-base sm:text-lg shadow-lg shadow-[#6C63FF]/25 transition-all duration-200 cursor-pointer"
                       >
-                        ابدأ التدبر
+                        {t('journey.startReflection')}
                       </button>
                     </div>
                   ) : (
                     <div className="w-full space-y-2.5">
                       <div className="p-3 rounded-2xl bg-[#15152A]/90 border border-dashed border-[#2E2E4A] text-xs text-[#AEAECB] leading-relaxed text-center">
-                        هذه محطة قادمة في المسار. تُفتح المحطات بالتدريج وبالترتيب بعد إتمام المحطات السابقة حفاظاً على سكينة الرحلة.
+                        {t('journey.upcomingNote')}
                       </div>
                       {!premiumStatus && inspectedStation.stationIndex >= FREE_STATION_LIMIT ? (
                         <button
@@ -1377,7 +1385,7 @@ export const JourneyPathScreen: React.FC = () => {
                           }}
                           className="w-full py-3.5 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white text-sm sm:text-base font-bold transition-colors cursor-pointer"
                         >
-                          متاح في رحلتي الخاصة
+                          {t('journey.premiumOnly')}
                         </button>
                       ) : (
                         <button
@@ -1394,7 +1402,7 @@ export const JourneyPathScreen: React.FC = () => {
                           }}
                           className="w-full py-3.5 px-6 rounded-2xl bg-[#232342] hover:bg-[#2C2C52] border border-[#6C63FF]/40 text-[#EDEDF5] text-sm sm:text-base font-bold transition-colors cursor-pointer"
                         >
-                          الانتقال إلى المحطة الحالية
+                          {t('journey.goToCurrent')}
                         </button>
                       )}
                     </div>

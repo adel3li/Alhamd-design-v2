@@ -1,6 +1,6 @@
 import React from 'react';
 import { Home, Compass, BookOpen, Calendar } from 'lucide-react';
-import { APP_STRINGS } from '../../constants/strings';
+import { useLang } from '../../i18n';
 
 export type TabId = 'home' | 'journey' | 'journal' | 'consistency' | 'tasbih' | 'settings';
 
@@ -46,19 +46,20 @@ export const BottomTabBar: React.FC<BottomTabBarProps> = ({
   onChangeTab,
   className = ''
 }) => {
+  const { t, dir } = useLang();
   const tabs = [
-    { id: 'home' as TabId, label: APP_STRINGS.tabs.home, icon: Home },
-    { id: 'journey' as TabId, label: APP_STRINGS.tabs.journey, icon: Compass },
-    { id: 'journal' as TabId, label: APP_STRINGS.tabs.journal, icon: BookOpen },
-    { id: 'consistency' as TabId, label: APP_STRINGS.tabs.consistency, icon: Calendar },
-    { id: 'tasbih' as TabId, label: APP_STRINGS.tabs.tasbih, icon: TasbihIcon }
+    { id: 'home' as TabId, label: t('nav.home'), icon: Home },
+    { id: 'journey' as TabId, label: t('nav.journey'), icon: Compass },
+    { id: 'journal' as TabId, label: t('nav.journalTab'), icon: BookOpen },
+    { id: 'consistency' as TabId, label: t('nav.consistency'), icon: Calendar },
+    { id: 'tasbih' as TabId, label: t('nav.tasbih'), icon: TasbihIcon }
   ];
 
   return (
     <nav
       className={`fixed bottom-0 inset-x-0 z-30 bg-[#15152A]/92 dark:bg-[#15152A]/92 backdrop-blur-xl border-t border-[#2E2E4A] px-2 py-1.5 transition-colors ${className}`}
-      dir="rtl"
-      aria-label="شريط التنقل السفلي"
+      dir={dir}
+      aria-label={t('nav.bottomBar')}
     >
       <div className="max-w-md mx-auto flex items-center justify-around">
         {tabs.map((tab) => {
@@ -70,7 +71,7 @@ export const BottomTabBar: React.FC<BottomTabBarProps> = ({
               key={tab.id}
               id={`tab-btn-${tab.id}`}
               onClick={() => onChangeTab(tab.id)}
-              className="relative flex flex-col items-center justify-center flex-1 min-h-[52px] py-1 transition-all group cursor-pointer"
+              className="relative flex flex-col items-center justify-center flex-1 min-w-0 min-h-[52px] py-1 transition-all group cursor-pointer"
               aria-selected={isActive}
             >
               {/* Active Tab Accent Bar above the icon (as in ref-01) */}
@@ -87,7 +88,7 @@ export const BottomTabBar: React.FC<BottomTabBarProps> = ({
               />
 
               <span
-                className={`text-[11px] font-medium tracking-wide mt-1 transition-colors duration-200 ${
+                className={`max-w-full truncate text-[11px] font-medium rtl:tracking-wide mt-1 transition-colors duration-200 ${
                   isActive ? 'text-[#E4C368]' : 'text-[#AEAECB] group-hover:text-white'
                 }`}
               >

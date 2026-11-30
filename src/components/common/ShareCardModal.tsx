@@ -3,6 +3,7 @@ import { X, Download, Copy, Check, Share2, MessageCircle, Send, Image as ImageIc
 import { Blessing } from '../../types';
 import { useStore } from '../../lib/store';
 import { toArabicNumerals } from '../../lib/arabic';
+import { useLang, AR_TEXT } from '../../i18n';
 
 interface ShareCardModalProps {
   blessing: Blessing;
@@ -16,6 +17,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
   onClose
 }) => {
   const { theme, triggerHaptic } = useStore();
+  const { t, dir } = useLang();
   const [activeTab, setActiveTab] = useState<'image' | 'text'>('image');
   const [cardTheme, setCardTheme] = useState<'dark' | 'light' | 'royal'>(theme === 'light' ? 'light' : 'dark');
   const [contentMode, setContentMode] = useState<'ayah' | 'tadabbur' | 'full'>(type === 'ayah' ? 'ayah' : 'tadabbur');
@@ -426,7 +428,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
   return (
     <div
       className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fade-in"
-      dir="rtl"
+      dir={dir}
       onClick={onClose}
     >
       <div
@@ -437,17 +439,17 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
         <div className="flex items-center justify-between pb-3.5 border-b border-[#2E2E4A]/80">
           <div>
             <h2 className="text-base sm:text-lg font-serif font-bold text-[#EDEDF5]">
-              مشاركة النعمة والاحتفاظ بها
+              {t('share.title')}
             </h2>
             <p className="text-[11px] text-[#AEAECB]">
-              انسخ نص النعمة بتنسيق جميل أو أنشئ صورة مخصصة للاحتفاظ بها
+              {t('share.subtitle')}
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
             className="w-9 h-9 rounded-full bg-[#1E1E38] text-[#AEAECB] hover:text-white flex items-center justify-center transition-colors cursor-pointer"
-            aria-label="إغلاق نافذة المشاركة"
+            aria-label={t('share.close')}
           >
             <X size={18} />
           </button>
@@ -468,7 +470,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
             }`}
           >
             <ImageIcon size={15} />
-            <span>إنشاء صورة مخصصة</span>
+            <span>{t('share.imageTab')}</span>
           </button>
           <button
             type="button"
@@ -483,7 +485,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
             }`}
           >
             <FileText size={15} />
-            <span>نسخ النص المنسّق</span>
+            <span>{t('share.textTab')}</span>
           </button>
         </div>
 
@@ -498,7 +500,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                 contentMode === 'ayah' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
               }`}
             >
-              مع الآية
+              {t('share.withAyah')}
             </button>
             <button
               type="button"
@@ -507,7 +509,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                 contentMode === 'tadabbur' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
               }`}
             >
-              مع التدبّر
+              {t('share.withTadabbur')}
             </button>
             <button
               type="button"
@@ -516,7 +518,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                 contentMode === 'full' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
               }`}
             >
-              شاملة مع الدعاء
+              {t('share.full')}
             </button>
           </div>
 
@@ -531,7 +533,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     aspect === '4:5' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
                   }`}
                 >
-                  بطاقة (٤:٥)
+                  {t('share.aspectCard')}
                 </button>
                 <button
                   type="button"
@@ -540,7 +542,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     aspect === '9:16' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
                   }`}
                 >
-                  قصة (٩:١٦)
+                  {t('share.aspectStory')}
                 </button>
               </div>
 
@@ -553,7 +555,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     cardTheme === 'dark' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
                   }`}
                 >
-                  ليل
+                  {t('share.themeNight')}
                 </button>
                 <button
                   type="button"
@@ -562,7 +564,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     cardTheme === 'royal' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
                   }`}
                 >
-                  ملكي
+                  {t('share.themeRoyal')}
                 </button>
                 <button
                   type="button"
@@ -571,7 +573,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     cardTheme === 'light' ? 'bg-[#6C63FF] text-white shadow-sm' : 'text-[#AEAECB] hover:text-white'
                   }`}
                 >
-                  نهار
+                  {t('share.themeDay')}
                 </button>
               </div>
             </>
@@ -583,6 +585,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
           <div className="my-4 flex flex-col items-center">
             <div
               ref={cardRef}
+              {...AR_TEXT}
               style={{
                 backgroundColor: isLight ? '#F4EDE3' : isRoyal ? '#0F1026' : '#15152A',
                 borderColor: isLight ? '#DCCFBE' : isRoyal ? 'rgba(228,195,104,0.4)' : '#2E2E4A'
@@ -690,17 +693,17 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
             {generatedPreviewUrl && imageSaved && (
               <div className="mt-2.5 flex items-center gap-1.5 text-xs text-[#E4C368] font-medium">
                 <Sparkles size={14} />
-                <span>تم إنشاء الصورة المخصصة وتنزيلها على جهازك للاحتفاظ بها</span>
+                <span>{t('share.imageSavedNote')}</span>
               </div>
             )}
           </div>
         ) : (
           <div className="my-4 space-y-2.5">
             <div className="flex items-center justify-between text-xs text-[#AEAECB] px-1">
-              <span>معاينة النص المنسّق الجاهز للنسخ:</span>
-              <span className="text-[11px] text-[#E4C368]">تنسيق عربي مزخرف</span>
+              <span>{t('share.textPreview')}</span>
+              <span className="text-[11px] text-[#E4C368]">{t('share.textStyle')}</span>
             </div>
-            <pre className="w-full p-4 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-xs sm:text-sm text-[#EDEDF5] font-sans whitespace-pre-wrap leading-relaxed max-h-[280px] overflow-y-auto text-right select-all">
+            <pre {...AR_TEXT} className="w-full p-4 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-xs sm:text-sm text-[#EDEDF5] font-sans whitespace-pre-wrap leading-relaxed max-h-[280px] overflow-y-auto text-right select-all">
               {textToCopy}
             </pre>
           </div>
@@ -718,12 +721,12 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
               {imageSaved ? (
                 <>
                   <Check size={16} className="text-[#E4C368]" />
-                  <span>تم حفظ الصورة المخصصة</span>
+                  <span>{t('share.imageSaved')}</span>
                 </>
               ) : (
                 <>
                   <Download size={16} />
-                  <span>{downloading ? 'جارِ إنشاء الصورة...' : 'إنشاء صورة مخصصة وحفظها'}</span>
+                  <span>{downloading ? t('share.generating') : t('share.saveImage')}</span>
                 </>
               )}
             </button>
@@ -736,12 +739,12 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
               {copied ? (
                 <>
                   <Check size={16} className="text-[#E4C368]" />
-                  <span className="text-[#E4C368]">تم نسخ النص بالتنسيق الجميل</span>
+                  <span className="text-[#E4C368]">{t('share.textCopied')}</span>
                 </>
               ) : (
                 <>
                   <Copy size={16} className="text-[#E4C368]" />
-                  <span>نسخ نص النعمة بتنسيق جميل</span>
+                  <span>{t('share.copyText')}</span>
                 </>
               )}
             </button>
@@ -754,41 +757,41 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
             className="w-full flex items-center justify-center gap-2 py-3 px-5 rounded-2xl bg-[#1E1E38] hover:bg-[#252545] border border-[#2E2E4A] text-[#C7C4D8] hover:text-white font-semibold text-xs sm:text-sm transition-all cursor-pointer disabled:opacity-60"
           >
             <Share2 size={15} />
-            <span>{sharingNative ? 'جارِ تجهيز البطاقة...' : 'مشاركة مباشرة عبر التطبيقات'}</span>
+            <span>{sharingNative ? t('share.preparing') : t('share.shareNative')}</span>
           </button>
 
           {/* Quick Social Platforms Strip */}
           <div className="pt-2 border-t border-[#2E2E4A]/70 flex items-center justify-between gap-2 flex-wrap">
-            <span className="text-[11px] text-[#AEAECB]">إرسال سريع للنص المنسّق:</span>
+            <span className="text-[11px] text-[#AEAECB]">{t('share.quickSend')}</span>
             <div className="flex items-center gap-2">
               <button
                 type="button"
                 onClick={() => handlePlatformShare('whatsapp')}
                 className="px-3 py-1.5 rounded-xl bg-[#1E1E38] hover:bg-[#25232E] border border-[#2E2E4A] text-xs font-medium text-[#EDEDF5] flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="مشاركة عبر واتساب"
+                title={t('share.whatsappTitle')}
               >
                 <MessageCircle size={14} className="text-emerald-500" />
-                <span>واتساب</span>
+                <span>{t('share.whatsapp')}</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => handlePlatformShare('telegram')}
                 className="px-3 py-1.5 rounded-xl bg-[#1E1E38] hover:bg-[#25232E] border border-[#2E2E4A] text-xs font-medium text-[#EDEDF5] flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="مشاركة عبر تيليجرام"
+                title={t('share.telegramTitle')}
               >
                 <Send size={13} className="text-sky-500" />
-                <span>تيليجرام</span>
+                <span>{t('share.telegram')}</span>
               </button>
 
               <button
                 type="button"
                 onClick={() => handlePlatformShare('x')}
                 className="px-3 py-1.5 rounded-xl bg-[#1E1E38] hover:bg-[#25232E] border border-[#2E2E4A] text-xs font-medium text-[#EDEDF5] flex items-center gap-1.5 transition-colors cursor-pointer"
-                title="مشاركة عبر منصة X"
+                title={t('share.xTitle')}
               >
                 <span className="font-bold text-xs">𝕏</span>
-                <span>منصة X</span>
+                <span>{t('share.x')}</span>
               </button>
             </div>
           </div>
