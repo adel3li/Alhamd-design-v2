@@ -11,17 +11,7 @@ import { toArabicNumerals } from '../../lib/arabic';
 import { trackEvent } from '../../lib/analytics';
 import { useStore } from '../../lib/store';
 import { ExhibitPiece } from '../exhibit/ExhibitPiece';
-import { ExhibitState } from '../exhibit/room';
-
-// «المعرض»: each step happens in the blessing's room. The piece goes in «تخيّل الغياب» and comes back in «العودة بالحمد».
-const STEP_ROOM: Record<string, ExhibitState> = {
-  ground: 'present', visualize: 'gone', deepen: 'gone', return: 'return', hamd: 'return',
-};
-const ROOM_PAGE = { dark: '#0A0A18', light: '#F4EDE3' } as const;
-const ROOM_CTA = {
-  dark: { bg: '#EDEDF5', fg: '#111126' },
-  light: { bg: '#B9573B', fg: '#FFFFFF' },
-} as const;
+import { STEP_ROOM, ROOM_UI } from '../exhibit/room';
 
 interface ReflectionModalProps {
   blessing: Blessing;
@@ -230,7 +220,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   // Serene Completion Overlay with Gentle Floating Particles
   if (showAcceptedOverlay) {
     return (
-      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center text-center p-6 animate-fade-in overflow-hidden" dir="rtl" style={{ background: ROOM_PAGE[roomTheme] }}>
+      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center text-center p-6 animate-fade-in overflow-hidden" dir="rtl" style={{ background: ROOM_UI[roomTheme].page }}>
         <CompletionParticles count={36} />
 
         {/* The piece, back on its plinth in warm light */}
@@ -265,7 +255,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   return (
     <div
       className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto ${inRoom ? '' : getStepBgClass()}`}
-      style={inRoom ? { background: ROOM_PAGE[roomTheme] } : undefined}
+      style={inRoom ? { background: ROOM_UI[roomTheme].page } : undefined}
       dir="rtl"
     >
       {inRoom ? (
@@ -484,7 +474,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
         {!isJournalStep && currentStep ? (
           <div className="space-y-4 w-full animate-fade-in">
             {/* Step label, as on the room's wall */}
-            <span className="inline-block text-sm font-semibold" style={{ color: roomTheme === 'light' ? '#9E4A30' : '#E4C368' }}>
+            <span className="inline-block text-sm font-semibold" style={{ color: ROOM_UI[roomTheme].label }}>
               {currentStep.type === 'ground' && 'التهيئة والحضور'}
               {currentStep.type === 'visualize' && 'تخيّل الغياب'}
               {currentStep.type === 'deepen' && 'إدراك أثر النعمة'}
@@ -494,7 +484,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
 
             {/* Step Sentence by Sentence Display */}
             <div className="min-h-[150px] flex flex-col items-center justify-start">
-              <p className="text-[25px] sm:text-3xl font-serif leading-[1.8] font-medium transition-all duration-500" style={{ color: roomTheme === 'light' ? '#2A1F19' : '#EDEDF5' }}>
+              <p className="text-[25px] sm:text-3xl font-serif leading-[1.8] font-medium transition-all duration-500" style={{ color: ROOM_UI[roomTheme].text }}>
                 {sentences.slice(0, sentenceIdx + 1).join(' ')}
               </p>
             </div>
@@ -600,7 +590,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             className={`w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-all duration-300 ${
               canAdvance ? 'active:scale-[0.98] cursor-pointer' : 'cursor-not-allowed opacity-45'
             }`}
-            style={{ background: ROOM_CTA[roomTheme].bg, color: ROOM_CTA[roomTheme].fg }}
+            style={{ background: ROOM_UI[roomTheme].ctaBg, color: ROOM_UI[roomTheme].ctaFg }}
           >
             {currentStep?.type === 'hamd' ? 'الحمد لله' : 'التالي'}
           </button>
@@ -609,7 +599,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             <button
               onClick={() => handleFinishJournal(true)}
               className="w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-all active:scale-[0.98] cursor-pointer"
-              style={{ background: ROOM_CTA[roomTheme].bg, color: ROOM_CTA[roomTheme].fg }}
+              style={{ background: ROOM_UI[roomTheme].ctaBg, color: ROOM_UI[roomTheme].ctaFg }}
             >
               {journalText.trim() ? 'حفظ في سجل الحمد' : 'إتمام'}
             </button>

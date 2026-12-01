@@ -51,3 +51,13 @@ export const buildRoom = (theme: ExhibitTheme, state: ExhibitState, piece: strin
     + filled
     + '</svg>';
 };
+
+/** Which room each reflection step happens in: the piece goes in «تخيّل الغياب» and comes back in «العودة بالحمد». */
+export const STEP_ROOM: Record<string, ExhibitState> = {
+  ground: 'present', visualize: 'gone', deepen: 'gone', return: 'return', hamd: 'return',
+};
+/** Screen colours around the room, per theme (inline on purpose: see the theming note in CLAUDE.md). */
+export const ROOM_UI = {
+  dark: { page: '#0A0A18', ctaBg: '#EDEDF5', ctaFg: '#111126', label: '#E4C368', text: '#EDEDF5' },
+  light: { page: '#F4EDE3', ctaBg: '#B9573B', ctaFg: '#FFFFFF', label: '#9E4A30', text: '#2A1F19' },
+} as const;
