@@ -8,6 +8,9 @@ import { ShareCardModal } from '../common/ShareCardModal';
 import { SourcedDuaa } from '../common/SourcedDuaa';
 import { toArabicNumerals } from '../../lib/arabic';
 import { useDialog } from '../../lib/useDialog';
+import { useStore } from '../../lib/store';
+import { ExhibitPiece } from '../exhibit/ExhibitPiece';
+import { STEP_ROOM, ROOM_UI } from '../exhibit/room';
 
 interface JourneyStationFlowProps {
   blessing: Blessing;
@@ -70,6 +73,10 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
 
   // Focus stays inside the session, Escape closes it, and the page behind does not scroll.
   const dialogRef = useDialog<HTMLDivElement>({ onClose, active: !showShareModal, focusKey: phase });
+
+  const { theme: storeTheme } = useStore();
+  const roomTheme: 'dark' | 'light' = storeTheme === 'light' ? 'light' : 'dark';
+  const ui = ROOM_UI[roomTheme];
 
   const steps = blessing.istisharSteps || [];
   const currentStep: IstisharStep | undefined = steps[currentStepIdx];
@@ -330,10 +337,21 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
       role="dialog"
       aria-modal="true"
       aria-label={`المحطة ${toArabicNumerals(stationNumber)}: ${blessing.title}`}
-      className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto outline-none ${getStepBgClass()}`}
+      className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto outline-none`}
+      style={{ background: ui.page }}
       dir="rtl"
     >
-      <StarLattice opacity={currentStep?.type === 'deepen' ? 0.015 : 0.045} />
+      {/* «المعرض»: the station happens in the blessing's room; in the writing and action phases the piece stays, smaller. */}
+      <div className={`absolute inset-x-0 pointer-events-none ${phase === 'istishar' ? 'top-0 h-[min(50vh,430px)]' : 'top-[132px] h-[150px]'}`} aria-hidden="true">
+        <ExhibitPiece
+          key={phase === 'istishar' ? STEP_ROOM[currentStep?.type ?? 'ground'] ?? 'present' : phase}
+          blessingId={blessing.id}
+          theme={roomTheme}
+          state={phase === 'istishar' ? STEP_ROOM[currentStep?.type ?? 'ground'] ?? 'present' : 'return'}
+          band={phase !== 'istishar'}
+          className="w-full h-full [&>svg]:block animate-fade-in"
+        />
+      </div>
 
       {/* Top Header & Intra-Stage Station Navigation */}
       <div className="relative z-20 w-full max-w-lg md:max-w-xl mx-auto space-y-2">
@@ -380,11 +398,11 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
       </div>
 
       {/* Main Content */}
-      <div className="relative z-10 w-full max-w-md md:max-w-lg mx-auto my-auto flex flex-col items-center text-center px-4 py-6">
+      <div className={`relative z-10 w-full max-w-md md:max-w-lg mx-auto mb-auto flex flex-col items-center text-center px-4 py-4 ${phase === 'istishar' ? 'mt-[min(36vh,310px)]' : 'mt-[200px]'}`}>
         {phase === 'istishar' && currentStep && (
           <div className="space-y-6 w-full animate-fade-in">
             <div className="space-y-2">
-              <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold text-[#C8A951] bg-[#1E1E38]/80 border border-[#C8A951]/30 shadow-sm">
+              <span className="inline-block text-sm font-semibold" style={{ color: ui.label }}>
                 {currentStep.type === 'ground' && 'التهيئة والحضور'}
                 {currentStep.type === 'visualize' && 'تخيّل الغياب'}
                 {currentStep.type === 'deepen' && 'إدراك أثر النعمة'}
@@ -396,7 +414,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
 
             {/* Sentence-by-sentence contemplation */}
             <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+              <p className="text-[25px] sm:text-3xl font-serif leading-[1.8] font-medium transition-all duration-500" style={{ color: ui.text }}>
                 {sentences.slice(0, sentenceIdx + 1).join(' ')}
               </p>
             </div>
@@ -496,11 +514,10 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               type="button"
               onClick={handleAdvanceIstishar}
               disabled={!canAdvance}
-              className={`w-full py-4 px-6 rounded-2xl font-bold text-base transition-all duration-300 ${
-                canAdvance
-                  ? 'bg-[#6C63FF] hover:bg-[#594DFF] text-white shadow-lg shadow-[#6C63FF]/25 cursor-pointer'
-                  : 'bg-[#1E1E38] text-[#AEAECB]/60 border border-[#2E2E4A] cursor-not-allowed opacity-70'
+              className={`w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-all duration-300 ${
+                canAdvance ? 'active:scale-[0.98] cursor-pointer' : 'cursor-not-allowed opacity-45'
               }`}
+              style={{ background: ui.ctaBg, color: ui.ctaFg }}
             >
               {currentStep?.type === 'hamd' ? 'متابعة إلى وقفة التأمل' : 'التالي'}
             </button>
@@ -524,7 +541,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             <button
               type="button"
               onClick={handleAdvanceFromDawwin}
-              className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-colors shadow-lg shadow-[#6C63FF]/25 cursor-pointer"
+              className="w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-colors cursor-pointer"
+              style={{ background: ui.ctaBg, color: ui.ctaFg }}
             >
               متابعة إلى عمل اليوم
             </button>
@@ -535,7 +553,8 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
           <button
             type="button"
             onClick={handleAdvanceFromAmal}
-            className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-colors shadow-lg shadow-[#6C63FF]/25 cursor-pointer"
+            className="w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-colors cursor-pointer"
+              style={{ background: ui.ctaBg, color: ui.ctaFg }}
           >
             نويتُ بإذن الله · إتمام المحطة
           </button>

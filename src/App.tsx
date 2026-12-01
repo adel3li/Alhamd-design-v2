@@ -4,6 +4,7 @@ import { TopBar } from './components/layout/TopBar';
 import { BottomTabBar, TabId } from './components/layout/BottomTabBar';
 import { DesktopNavBar } from './components/layout/DesktopNavBar';
 import { HomeScreen } from './components/screens/HomeScreen';
+import { ExhibitPreviewSwitcher, useExhibitPreviewBlessing } from './components/exhibit/ExhibitPreviewSwitcher';
 import { JourneyPathScreen } from './components/journey/JourneyPathScreen';
 import { JournalScreen } from './components/screens/JournalScreen';
 import { ConsistencyScreen } from './components/screens/ConsistencyScreen';
@@ -53,6 +54,10 @@ const MainAppContent: React.FC = () => {
     setAnalyticsConsent,
     triggerHaptic
   } = useStore();
+
+  // Preview builds only (?piece=…): show another blessing to try «المعرض». Display only.
+  const exhibitPreview = useExhibitPreviewBlessing();
+  const homeBlessing = exhibitPreview.blessing ?? todayBlessing;
 
   const [activeTab, setActiveTab] = useState<TabId>('home');
   const [tasbihSubView, setTasbihSubView] = useState<TasbihSubView>('counter');
@@ -144,7 +149,8 @@ const MainAppContent: React.FC = () => {
       <main className="flex-1 w-full flex flex-col items-center">
         {activeTab === 'home' && (
           <HomeScreen
-            blessing={todayBlessing}
+            blessing={homeBlessing}
+            previewSwitcher={exhibitPreview.enabled ? <ExhibitPreviewSwitcher current={homeBlessing.id} onPick={exhibitPreview.pick} /> : undefined}
             inspiration={todayInspiration}
             isCompletedToday={isCompletedToday}
             tasbihCount={tasbihCount}
@@ -226,7 +232,7 @@ const MainAppContent: React.FC = () => {
       {/* 5-Step Reflection Modal */}
       {isReflecting && (
         <ReflectionModal
-          blessing={todayBlessing}
+          blessing={homeBlessing}
           onClose={() => setIsReflecting(false)}
           onComplete={handleReflectionComplete}
           triggerHaptic={triggerHaptic}
