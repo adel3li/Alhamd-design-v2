@@ -1,4 +1,5 @@
 import React from 'react';
+import { useLang } from '../../i18n';
 
 interface BrandMarkProps {
   size?: number; // approx font size in px (e.g. 24, 28, 36)
@@ -11,6 +12,7 @@ export const BrandMark: React.FC<BrandMarkProps> = ({
   showThread = true,
   className = ''
 }) => {
+  const { t, dir } = useLang();
   // Exact design system proportions vs font size S:
   // thread thickness: 0.02 * S (min 1.5px)
   // dot diameter: 0.075 * S (min 4px) on the RIGHT end
@@ -20,12 +22,12 @@ export const BrandMark: React.FC<BrandMarkProps> = ({
   const gap = Math.max(4, size * 0.2);
 
   return (
-    <div className={`inline-flex flex-col items-center select-none ${className}`} dir="rtl">
+    <div className={`inline-flex flex-col items-center select-none ${className}`} dir={dir}>
       <span
         style={{ fontSize: `${size}px`, lineHeight: 1, color: 'var(--text-primary)' }}
         className="font-serif font-bold tracking-tight"
       >
-        الحمد
+        {t('app.name')}
       </span>
       {showThread && (
         <div

@@ -1,0 +1,1498 @@
+{
+ "schemaVersion": 1,
+ "section": "adhkar",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "notes": "Hisn al-Muslim, the daily dhikr list and the Home inspirations. Arabic stays in src/data/. The adhkar themselves are Saheeh International (Qur'an) or a published hadith translation, cut verbatim; titles, category text and virtue lines written as our own summaries are AI translation.",
+ "hisn": {
+  "categories": {
+   "morning": {
+    "title": {
+     "kind": "ours",
+     "text": "Morning adhkar",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "Protection and tranquillity from dawn until mid-morning",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "Morning",
+     "translation": "AI"
+    }
+   },
+   "evening": {
+    "title": {
+     "kind": "ours",
+     "text": "Evening adhkar",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "Comfort and protection from the afternoon into the evening",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "Evening",
+     "translation": "AI"
+    }
+   },
+   "prayer": {
+    "title": {
+     "kind": "ours",
+     "text": "Adhkar after prayer",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "What is said after the obligatory prayers",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "After prayer",
+     "translation": "AI"
+    }
+   },
+   "sleep": {
+    "title": {
+     "kind": "ours",
+     "text": "Adhkar for sleeping and waking",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "Closing the day with praise and opening it with thanks",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "Sleep and waking",
+     "translation": "AI"
+    }
+   },
+   "home": {
+    "title": {
+     "kind": "ours",
+     "text": "Adhkar for home and going out",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "Trusting Allah when going out and coming in",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "Home",
+     "translation": "AI"
+    }
+   },
+   "dua": {
+    "title": {
+     "kind": "ours",
+     "text": "Adhkar for distress and comprehensive duas",
+     "translation": "AI"
+    },
+    "subtitle": {
+     "kind": "ours",
+     "text": "Keys to relief and to turning to Allah",
+     "translation": "AI"
+    },
+    "badge": {
+     "kind": "ours",
+     "text": "Comprehensive duas",
+     "translation": "AI"
+    }
+   }
+  },
+  "items": {
+   "morning-ayat-kursi": {
+    "title": {
+     "kind": "ours",
+     "text": "Ayat al-Kursi",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "quran",
+     "text": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+     "ref": "Al-Baqara 2:255",
+     "partOfVerse": false,
+     "translation": "Saheeh International",
+     "cite": [
+      1
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "",
+     "translation": null,
+     "note": "This virtue is narrated by an-Nasa'i in al-Sunan al-Kubra and by al-Hakim, which have no published English on sunnah.com. Not AI-translated.",
+     "cite": [
+      2
+     ]
+    }
+   },
+   "morning-sayyid-istighfar": {
+    "title": {
+     "kind": "ours",
+     "text": "The master of seeking forgiveness",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "O Allah, You are my Lord, there is no god but You. You have created me and I am Your slave and I am keeping my promise and covenant to You as much as I can. I seek refuge with You from the evil of what I do. I acknowledge Your blessing and I acknowledge my sin, so forgive me, for there is none who can forgive sin except You.",
+     "source": "Sunan an-Nasa'i 5522",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      3
+     ],
+     "note": "Sahih al-Bukhari 6306 gives this dua in transliteration only; the English is from Sunan an-Nasa'i 5522, the same dua narrated by Shaddad bin Aws."
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "If somebody recites it during the day with firm faith in it, and dies on the same day before the evening, he will be from the people of Paradise",
+     "source": "Sahih al-Bukhari 6306",
+     "translation": "Muhsin Khan",
+     "cite": [
+      4
+     ]
+    }
+   },
+   "morning-asbahna-mulk": {
+    "title": {
+     "kind": "ours",
+     "text": "We have entered the morning, and the dominion belongs to Allah",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "we have come to the morning, and in the morning the dominion belongs to Allah.",
+     "source": "Sunan Abi Dawud 5071",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      5
+     ],
+     "note": "The published English gives the full wording only for the evening version (see the evening adhkar). The morning version is the same, with morning in place of evening and day in place of night."
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "A declaration of Allah's oneness and praise, and asking Him for the good of the day and blessing in it.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "morning-niamah-shukr": {
+    "title": {
+     "kind": "ours",
+     "text": "Thanking Allah for His blessings in the morning",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "O Allah! whatever favour has come to me, it comes from Thee alone Who has no partner; to Thee praise is due and thanksgiving",
+     "source": "Sunan Abi Dawud 5073",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      6
+     ],
+     "note": "The published English does not render the words «or to any of Your creation» (أو بأحد من خلقك)."
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "he will have expressed full thanksgiving for the day",
+     "source": "Sunan Abi Dawud 5073",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      6
+     ]
+    }
+   },
+   "morning-bismillah-la-yadurr": {
+    "title": {
+     "kind": "ours",
+     "text": "Protection from harm",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "In the name of Allah, when Whose name is mentioned nothing on Earth or in Heaven can cause harm, and He is the Hearer, the Knower",
+     "source": "Sunan Abi Dawud 5088",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      7
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "he will not suffer sudden affliction till the morning, and if anyone says this in the morning, he will not suffer sudden affliction till the evening",
+     "source": "Sunan Abi Dawud 5088",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      7
+     ]
+    }
+   },
+   "morning-radhitu-billah": {
+    "title": {
+     "kind": "ours",
+     "text": "Being pleased with Allah as Lord",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "I am pleased with Allah as (my) Lord, with Islam as (my) religion, and with Muhammad (ﷺ) as (my) Prophet",
+     "source": "Jami' at-Tirmidhi 3389",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      8
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "it is a duty upon Allah to please him",
+     "source": "Jami' at-Tirmidhi 3389",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      8
+     ]
+    }
+   },
+   "evening-amsayna-mulk": {
+    "title": {
+     "kind": "ours",
+     "text": "We have entered the evening, and the dominion belongs to Allah",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "we have come to the evening, and in the evening the dominion belongs to Allah … Praise be to Allah; there is no god but Allah alone who has no partner … to him belongs the dominion, to him praise is due, and He is omnipotent. O Allah! I ask thee for the good of what this night contains, and the good of what comes after it; and I seek refuge in Thee from the evil of what this night contains, and from the evil of what comes after it.",
+     "source": "Sunan Abi Dawud 5071",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      5
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Entrusting your affairs to Allah at the close of the day, and asking Him for the good of the night.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "evening-niamah-shukr": {
+    "title": {
+     "kind": "ours",
+     "text": "Thanking Allah for His blessings in the evening",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "",
+     "translation": null,
+     "note": "The published English (Sunan Abi Dawud 5073) gives only the morning wording, and says the same is said in the evening. There is no separate published English for the evening wording. Not AI-translated."
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "if anyone says the same in the evening, he will have expressed full thanksgiving for the night",
+     "source": "Sunan Abi Dawud 5073",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      6
+     ]
+    }
+   },
+   "evening-kalimat-tammah": {
+    "title": {
+     "kind": "ours",
+     "text": "Seeking refuge in Allah's perfect words",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "I seek refuge in the Perfect Word of Allah from the evil of what He created",
+     "source": "Sahih Muslim 6879",
+     "translation": "Abdul Hamid Siddiqui",
+     "cite": [
+      9
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "it would not have done any harm to you.",
+     "source": "Sahih Muslim 6879",
+     "translation": "Abdul Hamid Siddiqui",
+     "cite": [
+      9
+     ]
+    }
+   },
+   "evening-afiyah": {
+    "title": {
+     "kind": "ours",
+     "text": "Asking for pardon and well-being",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "O Allah, I ask You for forgiveness and well-being in this world and in the Hereafter. O Allah, I ask You for forgiveness and well-being in my religious and my worldly affairs. O Allah, conceal my faults, calm my fears",
+     "source": "Sunan Ibn Majah 3871",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      10
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "never failed to utter these supplications in the evening and in the morning",
+     "source": "Sunan Abi Dawud 5074",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      11
+     ]
+    }
+   },
+   "evening-ya-hayyu-qayyum": {
+    "title": {
+     "kind": "ours",
+     "text": "Calling on Allah's mercy for help",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "",
+     "translation": null,
+     "note": "This full wording is narrated by al-Hakim and by an-Nasa'i in al-Sunan al-Kubra, which have no published English on sunnah.com. Not AI-translated.",
+     "cite": [
+      12
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "The Prophet ﷺ advised Fatimah, may Allah be pleased with her, to say it morning and evening.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "prayer-istighfar-salam": {
+    "title": {
+     "kind": "ours",
+     "text": "Seeking forgiveness and peace after the salam",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "He begged forgiveness three times and said: O Allah! Thou art Peace, and peace comes from Thee; Blessed art Thou, O Possessor of Glory and Honour",
+     "source": "Sahih Muslim 591",
+     "translation": "Abdul Hamid Siddiqui",
+     "cite": [
+      13
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "The first thing the Prophet ﷺ used to say when he finished his prayer.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "prayer-aenni-ala-dhikrik": {
+    "title": {
+     "kind": "ours",
+     "text": "Help in remembering and thanking Allah",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "O Allah, help me in remembering You, in giving You thanks, and worshipping You well",
+     "source": "Sunan Abi Dawud 1522",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      14
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "Never leave to recite this supplication after every (prescribed) prayer",
+     "source": "Sunan Abi Dawud 1522",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      14
+     ]
+    }
+   },
+   "prayer-tahlil": {
+    "title": {
+     "kind": "ours",
+     "text": "Declaring Allah's oneness after prayer",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "There is no Deity but Allah, Alone, no Partner to Him. His is the Kingdom and all praise, and Omnipotent is he. O Allah! Nobody can hold back what you gave, nobody can give what You held back, and no struggler's effort can benefit against You",
+     "source": "Sahih al-Bukhari 844",
+     "translation": "Muhsin Khan",
+     "cite": [
+      15
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Affirming that Allah alone is God, and that He alone gives and withholds.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "prayer-tasbih-tahmid-takbir": {
+    "title": {
+     "kind": "ours",
+     "text": "Glorifying, praising and magnifying Allah",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "Say \"Subhana l-lah\", \"Al hamdu li l-lah\" and \"Allahu Akbar\"",
+     "source": "Sahih al-Bukhari 843",
+     "translation": "Muhsin Khan",
+     "cite": [
+      16
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "If anyone extols Allah after every prayer thirty-three times, and praises Allah thirty-three times, and declares His Greatness thirty-three times, ninety-nine times in all, and says to complete a hundred:\" There is no god but Allah, having no partner with Him, to Him belongs sovereignty and to Him is praise due, and He is Potent over everything,\" his sins will be forgiven even If these are as abundant as the foam of the sea.",
+     "source": "Sahih Muslim 597a",
+     "translation": "Abdul Hamid Siddiqui",
+     "cite": [
+      17
+     ]
+    }
+   },
+   "sleep-bismika-rabbi": {
+    "title": {
+     "kind": "ours",
+     "text": "On lying down to sleep",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "In Your Name, my Lord, I lay my side down, and in Your Name I raise it. And if You take my soul, then have mercy upon it, and if You release it, then protect it with that which You protect Your righteous worshipers",
+     "source": "Jami' at-Tirmidhi 3401",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      18
+     ],
+     "note": "The app cites al-Bukhari and Muslim; the English is from Jami' at-Tirmidhi 3401, the same dua narrated by Abu Hurairah."
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Entrusting your soul to Allah's keeping as you sleep.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "sleep-alhamdulillah-kafani": {
+    "title": {
+     "kind": "ours",
+     "text": "Praising Allah for sufficiency and shelter",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "Praise is due to Allah Who fed us, provided us drink, sufficed us and provided us with shelter, for many a people there is none to suffice and none to provide shelter.",
+     "source": "Sahih Muslim 2715",
+     "translation": "Abdul Hamid Siddiqui",
+     "cite": [
+      19
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Feeling the blessing of shelter and sufficiency before sleep.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "sleep-waking-up": {
+    "title": {
+     "kind": "ours",
+     "text": "On waking up",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection",
+     "source": "Sahih al-Bukhari 6324",
+     "translation": "Muhsin Khan",
+     "cite": [
+      20
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Opening the day by praising Allah for the blessing of life and renewed breath.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "home-leaving": {
+    "title": {
+     "kind": "ours",
+     "text": "On leaving home",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "In the name of Allah, I trust in Allah; there is no might and no power but in Allah",
+     "source": "Sunan Abi Dawud 5095",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      21
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "the following will be said to him at that time: \"You are guided, defended and protected.\" The devils will go far from him",
+     "source": "Sunan Abi Dawud 5095",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      21
+     ]
+    }
+   },
+   "home-entering": {
+    "title": {
+     "kind": "ours",
+     "text": "On entering home",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "in the name of Allah we have entered, and in the name of Allah we have gone out, and in Allah our Lord do we trust",
+     "source": "Sunan Abi Dawud 5096",
+     "translation": "Ahmad Hasan",
+     "cite": [
+      22
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "Blessing comes into the home, and its people are protected by the remembrance of Allah.",
+     "translation": "AI",
+     "note": "Our summary of the virtue; AI translation."
+    }
+   },
+   "dua-yunus": {
+    "title": {
+     "kind": "ours",
+     "text": "The dua of Dhun-Nun in distress",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "quran",
+     "text": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+     "ref": "Al-Anbiyaa 21:87",
+     "partOfVerse": true,
+     "translation": "Saheeh International",
+     "cite": [
+      23
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "no Muslim man supplicates with it for anything, ever, except Allah responds to him.",
+     "source": "Jami' at-Tirmidhi 3505",
+     "translation": "sunnah.com (translator to confirm)",
+     "cite": [
+      24
+     ]
+    }
+   },
+   "dua-hamm-huzn": {
+    "title": {
+     "kind": "ours",
+     "text": "Dua for relief from worry and grief",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "hadith",
+     "text": "",
+     "translation": null,
+     "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+     "cite": [
+      25
+     ]
+    },
+    "virtue": {
+     "kind": "hadith",
+     "text": "",
+     "translation": null,
+     "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+     "cite": [
+      25
+     ]
+    }
+   },
+   "dua-rabbana-atina": {
+    "title": {
+     "kind": "ours",
+     "text": "Among the most comprehensive duas of the Qur'an",
+     "translation": "AI"
+    },
+    "text": {
+     "kind": "quran",
+     "text": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.",
+     "ref": "Al-Baqara 2:201",
+     "partOfVerse": true,
+     "translation": "Saheeh International",
+     "cite": [
+      26
+     ]
+    },
+    "virtue": {
+     "kind": "ours",
+     "text": "It was the dua the Prophet ﷺ made most often, and it gathers the good of this world and the Hereafter.",
+     "translation": "AI",
+     "note": "Our summary; that it was his most frequent dua is reported in Sahih al-Bukhari 6389. AI translation."
+    }
+   }
+  }
+ },
+ "dhikr": [
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "Hallowed be Allah, and all praise is due to Him",
+    "source": "Sahih Muslim 2691",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     27
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "Whoever says, 'Subhan Allah wa bihamdihi,' one hundred times a day, will be forgiven all his sins even if they were as much as the foam of the sea.",
+    "source": "Sahih al-Bukhari 6405",
+    "translation": "Muhsin Khan",
+    "cite": [
+     28
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "ours",
+    "text": "O Allah, send blessings and peace upon our Prophet Muhammad.",
+    "translation": "AI",
+    "note": "A common formula of blessings on the Prophet ﷺ; AI translation."
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "He who blesses me once, Allah would bless him ten times.",
+    "source": "Sahih Muslim 408",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     29
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "There is no might or power except by Allah",
+    "source": "Jami' at-Tirmidhi 3601",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     30
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "it is a treasure from the treasures of Paradise",
+    "source": "Jami' at-Tirmidhi 3601",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     30
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "I seek the forgiveness of Allah and return to Him",
+    "source": "Sahih Muslim 484d",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     31
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "Glad tidings to those who find a lot of seeking forgiveness in the record of their deeds",
+    "source": "Sunan Ibn Majah 3818",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     32
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "Glory is to Allah, the Magnificent, and with His Praise",
+    "source": "Jami' at-Tirmidhi 3465",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     33
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "a date-palm tree is planted for him in Paradise",
+    "source": "Jami' at-Tirmidhi 3465",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     33
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "quran",
+    "text": "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
+    "ref": "Al-Anbiyaa 21:87",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "no Muslim man supplicates with it for anything, ever, except Allah responds to him.",
+    "source": "Jami' at-Tirmidhi 3505",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     24
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "O Living, O Self-Sustaining Sustainer! In Your Mercy do I seek relief",
+    "source": "Jami' at-Tirmidhi 3524",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     34
+    ]
+   },
+   "virtue": {
+    "kind": "ours",
+    "text": "The dua of the one in distress.",
+    "translation": "AI",
+    "note": "Our summary; AI translation."
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "All praise is due to Allah",
+    "source": "Jami' at-Tirmidhi 3383",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     35
+    ]
+   },
+   "virtue": {
+    "kind": "ours",
+    "text": "“the best of supplication is Al-Hamdu Lillah (praise is to Allah)”; “al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale”.",
+    "translation": "AI",
+    "cite": [
+     36,
+     37
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "I am pleased with Allah as (my) Lord, with Islam as (my) religion, and with Muhammad (ﷺ) as (my) Prophet",
+    "source": "Jami' at-Tirmidhi 3389",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     8
+    ]
+   },
+   "virtue": {
+    "kind": "hadith",
+    "text": "it is a duty upon Allah to please him",
+    "source": "Jami' at-Tirmidhi 3389",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     8
+    ]
+   }
+  }
+ ],
+ "inspirations": [
+  {
+   "text": {
+    "kind": "quran",
+    "text": "And [remember] when your Lord proclaimed, 'If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.' \"",
+    "ref": "Ibrahim 14:7",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     38
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "quran",
+    "text": "So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+    "ref": "Al-Baqara 2:152",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     39
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "Strange are the ways of a believer for there is good in every affair of his and this is not the case with anyone else except in the case of a believer for if he has an occasion to feel delight, he thanks (God), thus there is a good for him in it, and if he gets into trouble and shows resignation (and endures it patiently), there is a good for him in it.",
+    "source": "Sahih Muslim 2999",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     40
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "",
+    "translation": null,
+    "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this wording on sunnah.com; only its second sentence appears, in Jami' at-Tirmidhi 1955. Not AI-translated.",
+    "cite": [
+     41
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "quran",
+    "text": "And few of My servants are grateful.",
+    "ref": "Saba 34:13",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     42
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "Look at those who stand at a lower level than you but don't look at those who stand at a higher level than you, for that is better-suited that you do not disparage Allah's favors.",
+    "source": "Sahih Muslim 2963c",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     43
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "quran",
+    "text": "And whatever you have of favor - it is from Allah.",
+    "ref": "An-Nahl 16:53",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     44
+    ]
+   }
+  },
+  {
+   "text": {
+    "kind": "hadith",
+    "text": "O Allah, help me in remembering You, in giving You thanks, and worshipping You well",
+    "source": "Sunan Abi Dawud 1522",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     14
+    ]
+   }
+  }
+ ],
+ "tips": {
+  "tip-1": {
+   "title": {
+    "kind": "ours",
+    "text": "When the heart agrees with the tongue",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "The dhikr with the greatest effect is the one the heart and tongue agree on. Slow down as you say each dhikr and bring its meaning to mind, as if you were saying it to your Lord for the first time.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "quran",
+    "text": "Unquestionably, by the remembrance of Allah hearts are assured.",
+    "ref": "Ar-Ra'd 13:28",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     45
+    ]
+   }
+  },
+  "tip-2": {
+   "title": {
+    "kind": "ours",
+    "text": "Dhikr is the planting of Paradise and the life of the soul",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "Keep a few humble minutes at the start and end of your day that nothing crowds out. Dhikr is to the heart what water is to a fish: when it leaves it, it is unsettled.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "hadith",
+    "text": "The example of the one who celebrates the Praises of his Lord (Allah) in comparison to the one who does not celebrate the Praises of his Lord, is that of a living creature compared to a dead one.",
+    "source": "Sahih al-Bukhari 6407",
+    "translation": "Muhsin Khan",
+    "cite": [
+     46
+    ]
+   }
+  },
+  "tip-3": {
+   "title": {
+    "kind": "ours",
+    "text": "A little that lasts is better than a lot that stops",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "If your time is short, do not drop your wird altogether. Read what you can of it with reflection and a present heart, for keeping it up brings closeness to Allah.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "hadith",
+    "text": "The acts most pleasing to Allah are those which are done continuously, even if they are small.",
+    "source": "Sahih Muslim 783b",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     47
+    ],
+    "note": "The app cites al-Bukhari and Muslim; the English is from Sahih Muslim 783b."
+   }
+  },
+  "tip-4": {
+   "title": {
+    "kind": "ours",
+    "text": "Linking dhikr to feeling the blessings",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "When you say «O Allah, whatever blessing I have this morning is from You alone», bring to mind one specific blessing, such as health, Allah's covering or faith, so that dhikr and reflection come together.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "quran",
+    "text": "So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+    "ref": "Al-Baqara 2:152",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     39
+    ]
+   }
+  },
+  "tip-5": {
+   "title": {
+    "kind": "ours",
+    "text": "Dhikr is a fortress against worry and heedlessness",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "The daily adhkar are not just words repeated; they are a shield that protects the heart from anxiety and renews your trust in Allah every morning and evening.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "hadith",
+    "text": "Let not your tongue cease to be moist with the remembrance of Allah.",
+    "source": "Jami' at-Tirmidhi 3375",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     48
+    ]
+   }
+  },
+  "tip-6": {
+   "title": {
+    "kind": "ours",
+    "text": "Reflection is the key to humility",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "Pause for a few seconds between one dhikr and the next, and reflect on the names of Allah in it (the Ever-Living, the Sustainer, the Hearing, the Knowing). Knowing Allah fills the heart with tranquillity and certainty.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "quran",
+    "text": "And remember your Lord within yourself in humility and in fear",
+    "ref": "Al-A'raaf 7:205",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     49
+    ]
+   }
+  },
+  "tip-7": {
+   "title": {
+    "kind": "ours",
+    "text": "Ending the prayers with unhurried dhikr",
+    "translation": "AI"
+   },
+   "content": {
+    "kind": "ours",
+    "text": "Do not hurry away as soon as you finish the prayer with the salam. Minutes of glorifying and praising Allah after the prayer, with reflection, make your prayer's effect last through the rest of your day.",
+    "translation": "AI"
+   },
+   "evidence": {
+    "kind": "quran",
+    "text": "And when you have completed the prayer, remember Allah standing, sitting, or [lying] on your sides.",
+    "ref": "An-Nisaa 4:103",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     50
+    ]
+   }
+  }
+ },
+ "extra": {
+  "tasbih-header": {
+   "text": {
+    "kind": "quran",
+    "text": "Unquestionably, by the remembrance of Allah hearts are assured.",
+    "ref": "Ar-Ra'd 13:28",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     45
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 2:255",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:255",
+   "url": "https://quran.com/2/255"
+  },
+  {
+   "n": 2,
+   "verifies": "The Arabic and its source",
+   "book": "al-Suyuti, al-Durr al-Manthur",
+   "ref": "2/4",
+   "url": "https://qaf.ai/passages/0cccea56-cafb-5db9-9312-00979e143469",
+   "note": "Ubayy ibn Ka'b's report, narrated by an-Nasa'i, Ibn Hibban and al-Hakim, found on Qaf."
+  },
+  {
+   "n": 3,
+   "verifies": "Sunan an-Nasa'i 5522",
+   "book": "Sunan an-Nasa'i",
+   "ref": "no. 5522 (sunnah.com); Book 50, Hadith 95",
+   "url": "https://sunnah.com/nasai:5522",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 4,
+   "verifies": "Sahih al-Bukhari 6306",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6306 (sunnah.com); Book 80, Hadith 3",
+   "url": "https://sunnah.com/bukhari:6306",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 5,
+   "verifies": "Sunan Abi Dawud 5071",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5071 (sunnah.com); Book 43, Hadith 299",
+   "url": "https://sunnah.com/abudawud:5071",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "Sunan Abi Dawud 5073",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5073 (sunnah.com); Book 43, Hadith 301",
+   "url": "https://sunnah.com/abudawud:5073",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 7,
+   "verifies": "Sunan Abi Dawud 5088",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5088 (sunnah.com); Book 43, Hadith 316",
+   "url": "https://sunnah.com/abudawud:5088",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 8,
+   "verifies": "Jami' at-Tirmidhi 3389",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3389 (sunnah.com); Book 48, Hadith 20",
+   "url": "https://sunnah.com/tirmidhi:3389",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 9,
+   "verifies": "Sahih Muslim 6879",
+   "book": "Sahih Muslim",
+   "ref": "no. 6879 (sunnah.com); Book 0, Hadith 0",
+   "url": "https://sunnah.com/muslim:6879",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 10,
+   "verifies": "Sunan Ibn Majah 3871",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 3871 (sunnah.com); Book 34, Hadith 45",
+   "url": "https://sunnah.com/ibnmajah:3871",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 11,
+   "verifies": "Sunan Abi Dawud 5074",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5074 (sunnah.com); Book 43, Hadith 302",
+   "url": "https://sunnah.com/abudawud:5074",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "The Arabic and its source",
+   "book": "al-Shawkani, Tuhfat al-Dhakirin",
+   "ref": "1/107",
+   "url": "https://qaf.ai/passages/5bb30ef9-a089-59a2-ad61-73bf6262127b",
+   "note": "Found on Qaf: narrated by an-Nasa'i and al-Hakim, who graded it sahih."
+  },
+  {
+   "n": 13,
+   "verifies": "Sahih Muslim 591",
+   "book": "Sahih Muslim",
+   "ref": "no. 591 (sunnah.com); Book 5, Hadith 171",
+   "url": "https://sunnah.com/muslim:591",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 14,
+   "verifies": "Sunan Abi Dawud 1522",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 1522 (sunnah.com); Book 8, Hadith 107",
+   "url": "https://sunnah.com/abudawud:1522",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 15,
+   "verifies": "Sahih al-Bukhari 844",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 844 (sunnah.com); Book 10, Hadith 236",
+   "url": "https://sunnah.com/bukhari:844",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Sahih al-Bukhari 843",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 843 (sunnah.com); Book 10, Hadith 235",
+   "url": "https://sunnah.com/bukhari:843",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 17,
+   "verifies": "Sahih Muslim 597a",
+   "book": "Sahih Muslim",
+   "ref": "no. 597a (sunnah.com); Book 5, Hadith 188",
+   "url": "https://sunnah.com/muslim:597a",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 18,
+   "verifies": "Jami' at-Tirmidhi 3401",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3401 (sunnah.com); Book 48, Hadith 32",
+   "url": "https://sunnah.com/tirmidhi:3401",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 19,
+   "verifies": "Sahih Muslim 2715",
+   "book": "Sahih Muslim",
+   "ref": "no. 2715 (sunnah.com); Book 48, Hadith 87",
+   "url": "https://sunnah.com/muslim:2715",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "Sahih al-Bukhari 6324",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6324 (sunnah.com); Book 80, Hadith 21",
+   "url": "https://sunnah.com/bukhari:6324",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "Sunan Abi Dawud 5095",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5095 (sunnah.com); Book 43, Hadith 323",
+   "url": "https://sunnah.com/abudawud:5095",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 22,
+   "verifies": "Sunan Abi Dawud 5096",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5096 (sunnah.com); Book 43, Hadith 324",
+   "url": "https://sunnah.com/abudawud:5096",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 21:87",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anbiyaa 21:87",
+   "url": "https://quran.com/21/87"
+  },
+  {
+   "n": 24,
+   "verifies": "Jami' at-Tirmidhi 3505",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3505 (sunnah.com); Book 48, Hadith 136",
+   "url": "https://sunnah.com/tirmidhi:3505",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 25,
+   "verifies": "The Arabic and its source",
+   "book": "al-Haythami, Majma' al-Zawa'id",
+   "ref": "10/136, no. 17129",
+   "url": "https://qaf.ai/passages/2538e1dc-1ad4-57c7-8b03-31d98fcf2c1a",
+   "note": "Found on Qaf: narrated by Ahmad, Abu Ya'la, al-Bazzar and al-Tabarani."
+  },
+  {
+   "n": 26,
+   "verifies": "Qur'an 2:201",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:201",
+   "url": "https://quran.com/2/201"
+  },
+  {
+   "n": 27,
+   "verifies": "Sahih Muslim 2691",
+   "book": "Sahih Muslim",
+   "ref": "no. 2691 (sunnah.com); Book 48, Hadith 38",
+   "url": "https://sunnah.com/muslim:2691",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 28,
+   "verifies": "Sahih al-Bukhari 6405",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6405 (sunnah.com); Book 80, Hadith 100",
+   "url": "https://sunnah.com/bukhari:6405",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 29,
+   "verifies": "Sahih Muslim 408",
+   "book": "Sahih Muslim",
+   "ref": "no. 408 (sunnah.com); Book 4, Hadith 74",
+   "url": "https://sunnah.com/muslim:408",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "Jami' at-Tirmidhi 3601",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3601 (sunnah.com); Book 48, Hadith 232",
+   "url": "https://sunnah.com/tirmidhi:3601",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 31,
+   "verifies": "Sahih Muslim 484d",
+   "book": "Sahih Muslim",
+   "ref": "no. 484d (sunnah.com); Book 4, Hadith 250",
+   "url": "https://sunnah.com/muslim:484d",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 32,
+   "verifies": "Sunan Ibn Majah 3818",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 3818 (sunnah.com); Book 33, Hadith 162",
+   "url": "https://sunnah.com/ibnmajah:3818",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 33,
+   "verifies": "Jami' at-Tirmidhi 3465",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3465 (sunnah.com); Book 48, Hadith 96",
+   "url": "https://sunnah.com/tirmidhi:3465",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 34,
+   "verifies": "Jami' at-Tirmidhi 3524",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3524 (sunnah.com); Book 48, Hadith 155",
+   "url": "https://sunnah.com/tirmidhi:3524",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 35,
+   "verifies": "Jami' at-Tirmidhi 3383",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3383 (sunnah.com); Book 48, Hadith 14",
+   "url": "https://sunnah.com/tirmidhi:3383",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 36,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 3800 (sunnah.com); Book 33, Hadith 144",
+   "url": "https://sunnah.com/ibnmajah:3800",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 37,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih Muslim",
+   "ref": "no. 223 (sunnah.com); Book 2, Hadith 1",
+   "url": "https://sunnah.com/muslim:223",
+   "note": "English: Abdul Hamid Siddiqui, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 38,
+   "verifies": "Qur'an 14:7",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ibrahim 14:7",
+   "url": "https://quran.com/14/7"
+  },
+  {
+   "n": 39,
+   "verifies": "Qur'an 2:152",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:152",
+   "url": "https://quran.com/2/152"
+  },
+  {
+   "n": 40,
+   "verifies": "Sahih Muslim 2999",
+   "book": "Sahih Muslim",
+   "ref": "no. 2999 (sunnah.com); Book 55, Hadith 82",
+   "url": "https://sunnah.com/muslim:2999",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 41,
+   "verifies": "The Arabic and its source",
+   "book": "Ibn Kathir, Jami' al-Masanid wa al-Sunan",
+   "ref": "8/294, no. 10424",
+   "url": "https://qaf.ai/passages/d8d0cbff-8dc8-51cd-8ea1-2aa0b8d4dd34",
+   "note": "Found on Qaf: narrated by Ahmad from al-Nu'man ibn Bashir."
+  },
+  {
+   "n": 42,
+   "verifies": "Qur'an 34:13",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Saba 34:13",
+   "url": "https://quran.com/34/13"
+  },
+  {
+   "n": 43,
+   "verifies": "Sahih Muslim 2963c",
+   "book": "Sahih Muslim",
+   "ref": "no. 2963c (sunnah.com); Book 55, Hadith 14",
+   "url": "https://sunnah.com/muslim:2963c",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 44,
+   "verifies": "Qur'an 16:53",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:53",
+   "url": "https://quran.com/16/53"
+  },
+  {
+   "n": 45,
+   "verifies": "Qur'an 13:28",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Ra'd 13:28",
+   "url": "https://quran.com/13/28"
+  },
+  {
+   "n": 46,
+   "verifies": "Sahih al-Bukhari 6407",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6407 (sunnah.com); Book 80, Hadith 102",
+   "url": "https://sunnah.com/bukhari:6407",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 47,
+   "verifies": "Sahih Muslim 783b",
+   "book": "Sahih Muslim",
+   "ref": "no. 783b (sunnah.com); Book 6, Hadith 258",
+   "url": "https://sunnah.com/muslim:783b",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 48,
+   "verifies": "Jami' at-Tirmidhi 3375",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3375 (sunnah.com); Book 48, Hadith 6",
+   "url": "https://sunnah.com/tirmidhi:3375",
+   "note": "Matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 49,
+   "verifies": "Qur'an 7:205",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:205",
+   "url": "https://quran.com/7/205"
+  },
+  {
+   "n": 50,
+   "verifies": "Qur'an 4:103",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:103",
+   "url": "https://quran.com/4/103"
+  }
+ ]
+}

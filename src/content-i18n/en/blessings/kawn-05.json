@@ -1,0 +1,1131 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/kawn-05",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_236": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Snow and Hail",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Snow",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Whiteness that comes down from the sky, covering the earth and storing water in the mountains until it melts in its time.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes the clouds: “Do you not see that Allah drives clouds? Then He brings them together, then He makes them into a mass, and you see the rain emerge from within it. And He sends down from the sky, mountains [of clouds] within which is hail”. Snow and hail remind you of a purity the believer asks for in his dua: that his sins be washed with water, snow and hail. Reflect on how Allah joins in one thing a benefit for the earth and an image of purification.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your signs in the sky. O Allah, purify our hearts as a white garment is cleaned.",
+    "translation": "AI",
+    "note": "Echoes the prophetic opening dua of the prayer (Sahih al-Bukhari 744); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you want washed from your heart, as snow washes the earth?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine white snow covering the mountain peaks in silence.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine water not being stored in the mountains… all of it coming down at once, and then the rivers drying up in summer.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Seasons with no store… and thirst when the heat grows fierce.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and He sends down from the sky, mountains of clouds within which is hail; one of Allah's signs in the clouds.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for snow and hail and His wisdom in them.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Do you not see that Allah drives clouds? Then He brings them together, then He makes them into a mass, and you see the rain emerge from within it. And He sends down from the sky, mountains [of clouds] within which is hail, and He strikes with it whom He wills and averts it from whom He wills. The flash of its lightening almost takes away the eyesight.",
+    "ref": "An-Noor 24:43",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "(O Allah! Set me apart from my sins (faults) as the East and West are set apart from each other and clean me from sins as a white garment is cleaned of dirt (after thorough washing). O Allah! Wash off my sins with water, snow and hail.",
+    "source": "Sahih al-Bukhari 744",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "By this the pools fill up, the inlets overflow, the valleys run, and the earth grows every noble kind.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_237": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Dew",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Dew",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Light drops that settle on the crops in stillness, enough for them when heavy rain does not come.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah strikes a parable for those who spend: “like a garden on high ground which is hit by a downpour - so it yields its fruits in double. And [even] if it is not hit by a downpour, then a drizzle [is sufficient].” A drizzle is light rain that is enough for good land. Reflect that a little given sincerely may be enough, and that good land benefits from the lightest thing that falls on it.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the little and the much. O Allah, make our hearts good land for every good.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what small blessing in your life was enough in its time?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine drops of dew on a green leaf in the morning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the earth receiving nothing but heavy rain… and if it were late, everything would dry up.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Crops dying between one rain and the next… and nothing to meet the need while waiting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and even if it is not hit by a downpour, then a drizzle; a little is enough when it falls on good land.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the little that is enough for me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the example of those who spend their wealth seeking means to the approval of Allah and assuring [reward for] themselves is like a garden on high ground which is hit by a downpour - so it yields its fruits in double. And [even] if it is not hit by a downpour, then a drizzle [is sufficient]. And Allah, of what you do, is Seeing.",
+    "ref": "Al-Baqara 2:265",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A little rain is enough for it, because of how good the ground it grows in is.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     5
+    ]
+   }
+  },
+  "blessing_238": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Forenoon",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The forenoon",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "An hour when the sun has risen and its light has spread, when people begin their work with energy.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah swears: “By the morning brightness And [by] the night when it covers with darkness”, then reassures His Prophet ﷺ. Light followed by stillness, and stillness followed by light, and so states turn about. Reflect that the forenoon is a chance for work, energy and a prayer many overlook.",
+    "translation": "AI",
+    "cite": [
+     6
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the light of the forenoon. O Allah, bless us in our time.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you make good use of the forenoon in your day?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine the forenoon light filling the room.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a day when the light never rises… the sun staying at the horizon, and the day dull and heavy.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No hour of energy or setting out… as if the day never begins.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: by the morning brightness, and by the night when it covers with darkness; Allah swore by the forenoon for the great light and life in it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the light of the forenoon.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "By the morning brightness And [by] the night when it covers with darkness,",
+    "ref": "Ad-Dhuhaa 93:1–2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     6
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Dharr reported Allah's Apostle (ﷺ) as saying: In the morning charity is due from every bone in the body of every one of you. Every utterance of Allah's glorification is an act of charity. Every utterance of praise of Him is an act of charity, every utterance of profession of His Oneness is an act of charity, every utterance of profession of His Greatness is an act of charity, enjoining good is an act of charity, forbidding what is distreputable is an act of charity, and two rak'ahs which one prays in the forenoon will suffice.",
+    "source": "Sahih Muslim 720",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     7
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The Exalted swore by the day when its light spreads in the forenoon.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     8
+    ]
+   }
+  },
+  "blessing_239": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Sunset",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Sunset",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A sun leaning towards the horizon, a sky changing colour, and a day ending, so the universe grows still and prepares for night.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah commands His Prophet: “So be patient, [O Muhammad], over what they say and exalt [Allah] with praise of your Lord before the rising of the sun and before its setting”. Sunset is not only the end of a day, but an appointment for glorification and remembrance. Reflect that the close of every day is a chance to praise Allah for what has passed of it.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for a day that has passed. O Allah, close our days and our lives with good.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you want to close your day today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the sight of a sunset and its colours in the sky.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a day that never ends… a sun that never sets, tiredness that never stops, and no moment of closing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No time to go home… and no sky changing colour to tell you the day is over.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and exalt Allah with praise of your Lord before the rising of the sun and before its setting; the moment of sunset is a moment of glorification.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has closed my day for me with good.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So be patient, [O Muhammad], over what they say and exalt [Allah] with praise of your Lord before the rising of the sun and before its setting,",
+    "ref": "Qaaf 50:39",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Bakr bin Abi Musa: My father said, \"Allah's Messenger (ﷺ) said, 'Whoever prays the two cool prayers (`Asr and Fajr) will go to Paradise.' \"",
+    "source": "Sahih al-Bukhari 574",
+    "translation": "Muhsin Khan",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Turn away from them and busy yourself with obeying your Lord and glorifying Him, at the beginning of the day and its end.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     11
+    ]
+   }
+  },
+  "blessing_240": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Bees",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Bees",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small insect to which Allah reveals its way, so it builds its houses, gathers nectar, and makes honey for you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And your Lord inspired to the bee”. An inspiration to a small bee, by which it knows where to build and where to go. Its wondrous order, from its houses to its nectar, is guidance from Allah. Reflect that the smallest creatures work with a precision that serves you, and you know nothing of them but the honey.",
+    "translation": "AI",
+    "cite": [
+     12
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for bees and what comes out of them. O Allah, make us beneficial as You made them beneficial.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you learn from the bee in its work and its order?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a bee flying among the flowers, then returning to its hive.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without bees… no honey, flowers that are not pollinated, and less fruit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Fields losing their fruit… because a small worker no one sees has gone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and your Lord inspired to the bee: take for yourself among the mountains houses, and among the trees.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who subjected bees to us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And your Lord inspired to the bee, \"Take for yourself among the mountains, houses, and among the trees and [in] that which they construct.",
+    "ref": "An-Nahl 16:68",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In the creation of this small bee, which Allah guided with this wondrous guidance and for which He made its pastures easy.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_241": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Ants",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ants",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small, organised nation that works in silence, advises its members, and glorifies its Lord.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "In Surat an-Naml, an ant says: \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\" It advised its people, and thought well of Solomon, so he smiled, amused, and prayed to his Lord to enable him to be grateful for His favour. Reflect that Allah preserved in His Book the words of an ant, and that mercy extends even to what you cannot see.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your signs in Your creation. O Allah, grant us mercy towards everything You have created.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you learn from the ant in its advice to its people?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a line of ants carrying their food patiently.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if nothing on earth taught you order and patience except books… with no living example to see.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Small creatures trodden underfoot and ignored… yet they have a life and a glorification you do not know.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: an ant said: O ants, enter your dwellings; an ant warned its people, and the Qur'an recorded its words.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for His signs in the smallest of His creation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Until, when they came upon the valley of the ants, an ant said, \"O ants, enter your dwellings that you not be crushed by Solomon and his soldiers while they perceive not.\"",
+    "ref": "An-Naml 27:18",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Hurairah (ra): I heard Allah's Messenger (ﷺ) saying, \"An ant bit a Prophet amongst the Prophets, and he ordered that the place of the ants be burnt. So, Allah inspired to him, 'It is because one ant bit you that you burnt a nation amongst the nations that glorify Allah?\"",
+    "source": "Sahih al-Bukhari 3019",
+    "translation": "Muhsin Khan",
+    "cite": [
+     15
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants.\"",
+    "ref": "An-Naml 27:19",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So this ant gave advice, and made the ants hear.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     17
+    ]
+   }
+  },
+  "blessing_242": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Horses",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Horses",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Beauty, strength and speed, created by Allah to be ridden and as adornment, and He placed good in their forelocks.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And [He created] the horses, mules and donkeys for you to ride and [as] adornment. And He creates that which you do not know.” He mentioned riding and adornment, then pointed to what He would create that people did not yet know. Reflect that this verse includes everything you ride today, and that the horse has remained a symbol of beauty and strength.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the means of travel You have subjected to us. O Allah, bless us in them.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what means of travel do you thank Allah for today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine horses running across a wide land.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the old world without horses… distances that could not be covered, and news that never arrived.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Journeys growing longer, caravans delayed… and a much slower life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and the horses, mules and donkeys for you to ride and as adornment, and He creates that which you do not know.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for horses and what He has subjected to us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And [He created] the horses, mules and donkeys for you to ride and [as] adornment. And He creates that which you do not know.",
+    "ref": "An-Nahl 16:8",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     18
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Urwa bin Ja'd: The Prophet (ﷺ) said, \"Good will remain (as a permanent quality) in the foreheads of horses till the Day of Resurrection.\"",
+    "source": "Sahih al-Bukhari 2850",
+    "translation": "Muhsin Khan",
+    "cite": [
+     19
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "At times you use them out of necessity for riding, and at times for beauty and adornment.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     20
+    ]
+   }
+  },
+  "blessing_243": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Camels",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Camels",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The ship of the desert: patient with thirst, carrying loads, and giving you its milk and its hair.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Do they not see that We have created for them from what Our hands have made, grazing livestock, and [then] they are their owners? And We have tamed them for them, so some of them they ride, and some of them they eat.” A huge, strong animal, and yet a child can lead it. Reflect that this taming is a blessing; without it, man could not benefit from what is stronger than him.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the livestock You have tamed for us. O Allah, make us among those grateful to You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you learn from the camel in its patience and endurance?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a caravan of camels walking calmly over the sand.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the desert without camels… no caravans to cross it, and no animal that can bear its thirst.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Isolated lands, trade at a standstill… and a hard, unbearable life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: We have created for them from what Our hands have made grazing livestock, and they are their owners, and We have tamed them for them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who tamed camels for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Do they not see that We have created for them from what Our hands have made, grazing livestock, and [then] they are their owners? And We have tamed them for them, so some of them they ride, and some of them they eat.",
+    "ref": "Yaseen 36:71–72",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It was narrated that 'Urwah Al-Bariqi said in a Marfu’ report: \"Camels are the pride of their owners, and sheep are a blessing, and goodness is tied to the forelocks of horses until the Day of Resurrection.\"",
+    "source": "Sunan Ibn Majah 2305",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     22
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The Exalted commands the servants to look at the livestock He has subjected to them and tamed, and made them their owners.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     23
+    ]
+   }
+  },
+  "blessing_244": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Fish",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Fish",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Provision that comes out of the sea fresh, renewed without sowing or herding, which Allah made lawful for you alive and dead.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Lawful to you is game from the sea and its food as provision for you and the travelers”. He made game from the sea lawful even for someone in ihram, as a relief for people. Reflect that the sea is a treasury whose provision is renewed without anyone sowing it, and that it is one of the widest doors of provision.",
+    "translation": "AI",
+    "cite": [
+     24
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the provision of the sea and the land. O Allah, bless us in what You have provided us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you preserve the blessing of food so that you do not waste it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a fisherman hauling in his net full of fish at dawn.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine seas empty of fish… vast water with no provision.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Coastal cities without food, fishermen without work… and less food on every table.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: lawful to you is game from the sea and its food as provision for you and the travellers.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the provision of the sea.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Lawful to you is game from the sea and its food as provision for you and the travelers, but forbidden to you is game from the land as long as you are in the state of ihram. And fear Allah to whom you will be gathered.",
+    "ref": "Al-Maaida 5:96",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "That was a provision which Allah had brought forth for you. Is there any piece of meat (left) with you, so tnat you give to us that?",
+    "source": "Sahih Muslim 1935a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     25
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Lawful to you, while in the state of ihram, is game from the sea, which is its living creatures, and its food, which is its dead creatures.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     26
+    ]
+   }
+  },
+  "blessing_245": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Flowers",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Flowers",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Colours and scents opening in the gardens, a pure beauty from which nothing is asked but delight.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “causing to grow thereby gardens of joyful beauty which you could not [otherwise] have grown the trees thereof?” He made delight a description of the gardens, so beauty itself is intended. Reflect that a flower neither feeds nor waters, but fills the heart with delight, and that this delight is a blessing from Allah.",
+    "translation": "AI",
+    "cite": [
+     27
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the delight You have spread through Your creation. O Allah, fill our hearts with delight in You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what flower or beautiful sight has delighted you recently?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a garden with flowers opening in all their colours.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine an earth without a single flower… only green plants, with no colour and no scent.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A lost beauty that cannot be replaced… and eyes that find nothing to delight them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah sent down water from the sky and grew by it gardens of joyful beauty, whose trees you could not have grown.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the delight of flowers.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[More precisely], is He [not best] who created the heavens and the earth and sent down for you rain from the sky, causing to grow thereby gardens of joyful beauty which you could not [otherwise] have grown the trees thereof? Is there a deity with Allah? [No], but they are a people who ascribe equals [to Him].",
+    "ref": "An-Naml 27:60",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     27
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A beautiful sight, from the abundance and variety of its trees and the beauty of its fruits.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     28
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 24:43 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Noor 24:43",
+   "url": "https://quran.com/24/43"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَاىَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 744 (sunnah.com); Book 10, Hadith 138",
+   "url": "https://sunnah.com/bukhari:744",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 24:43",
+   "url": "https://quran.com/24:43/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 2:265 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:265",
+   "url": "https://quran.com/2/265"
+  },
+  {
+   "n": 5,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:265",
+   "url": "https://quran.com/2:265/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 93:1–2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ad-Dhuhaa 93:1–2",
+   "url": "https://quran.com/93/1-2"
+  },
+  {
+   "n": 7,
+   "verifies": "Hadith «يُصْبِحُ عَلَى كُلِّ سُلاَمَى مِنْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 720 (sunnah.com); Book 6, Hadith 101",
+   "url": "https://sunnah.com/muslim:720",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 8,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 93:1",
+   "url": "https://quran.com/93:1/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 50:39 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Qaaf 50:39",
+   "url": "https://quran.com/50/39"
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «مَنْ صَلَّى الْبَرْدَيْنِ دَخَلَ الْجَنَّةَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 574 (sunnah.com); Book 9, Hadith 50",
+   "url": "https://sunnah.com/bukhari:574",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 50:39",
+   "url": "https://quran.com/50:39/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 16:68 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:68",
+   "url": "https://quran.com/16/68"
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 16:68",
+   "url": "https://quran.com/16:68/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 27:18 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:18",
+   "url": "https://quran.com/27/18"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «قَرَصَتْ نَمْلَةٌ نَبِيًّا مِنَ الأَنْبِيَاءِ،…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 3019 (sunnah.com); Book 56, Hadith 228",
+   "url": "https://sunnah.com/bukhari:3019",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 27:19",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:19",
+   "url": "https://quran.com/27/19",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 17,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 27:18",
+   "url": "https://quran.com/27:18/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 16:8 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:8",
+   "url": "https://quran.com/16/8"
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith «الْخَيْلُ مَعْقُودٌ فِي نَوَاصِيهَا الْخَيْرُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2850 (sunnah.com); Book 56, Hadith 66",
+   "url": "https://sunnah.com/bukhari:2850",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 16:8",
+   "url": "https://quran.com/16:8/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 36:71–72 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yaseen 36:71–72",
+   "url": "https://quran.com/36/71-72"
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «الإِبِلُ عِزٌّ لأَهْلِهَا وَالْغَنَمُ بَرَكَةٌ…»",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 2305 (sunnah.com); Book 12, Hadith 169",
+   "url": "https://sunnah.com/ibnmajah:2305",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 23,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 36:71",
+   "url": "https://quran.com/36:71/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 5:96 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Maaida 5:96",
+   "url": "https://quran.com/5/96"
+  },
+  {
+   "n": 25,
+   "verifies": "Hadith «هُوَ رِزْقٌ أَخْرَجَهُ اللَّهُ لَكُمْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1935a (sunnah.com); Book 34, Hadith 27",
+   "url": "https://sunnah.com/muslim:1935a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 26,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 5:96",
+   "url": "https://quran.com/5:96/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 27,
+   "verifies": "Qur'an 27:60 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:60",
+   "url": "https://quran.com/27/60"
+  },
+  {
+   "n": 28,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 27:60",
+   "url": "https://quran.com/27:60/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

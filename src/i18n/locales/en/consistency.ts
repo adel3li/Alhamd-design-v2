@@ -1,0 +1,22 @@
+export const consistency = {
+  title: 'Consistency',
+  subtitle: 'A quiet daily practice for holding yourself to account. No race, and no comparing yourself with anyone.',
+  calendarTitle: 'Hijri reflection calendar',
+  calendarSubtitle: 'Your days of reflection this Hijri month, with no counter and no “missed” days',
+  backToCurrentTitle: 'Back to the current month',
+  currentMonth: 'This month',
+  previousMonth: 'Previous Hijri month',
+  nextMonth: 'Next Hijri month',
+  reflected: 'Reflected',
+  notReflected: 'Not reflected',
+  legendReflected: 'A day you reflected',
+  legendToday: 'Today',
+  dayHeader: '{{weekday}}, {{date}}',
+  gregorian: '{{date}}',
+  futureDay: 'Upcoming day',
+  noReflection: 'No reflection recorded',
+  reminderToggle: 'Turn the daily reminder on or off',
+  reminderTitle: 'Daily reminder',
+  timePickerTitle: 'Daily reminder time',
+  done: 'Done'
+};

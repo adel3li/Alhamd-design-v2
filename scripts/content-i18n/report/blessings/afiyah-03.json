@@ -1,0 +1,44 @@
+[
+ {
+  "id": "blessing_305",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3502); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_306",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3502); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_309",
+  "field": "duaaSourced",
+  "issue": "manual",
+  "note": "Sahih Muslim 763a: matched by hand"
+ },
+ {
+  "id": "blessing_309",
+  "field": "duaaSourced",
+  "issue": "source",
+  "note": "app: صحيح البخاري; found: Sahih Muslim 763a"
+ },
+ {
+  "id": "blessing_309",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sahih Muslim 763a: The app cites Sahih al-Bukhari 6316, where the published English gives this dua in transliteration only; the English here is from Sahih Muslim 763a, the same dua in the same narration of Ibn 'Abbas."
+ },
+ {
+  "id": "blessing_310",
+  "field": "hadith",
+  "issue": "second-copy",
+  "note": "Jami' at-Tirmidhi 1639: English from fawazahmed0/hadith-api (a second copy of sunnah.com)"
+ },
+ {
+  "id": "blessing_310",
+  "field": "hadith",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 1639: translator to confirm"
+ }
+]

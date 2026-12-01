@@ -1,0 +1,1068 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/nafs-02",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_167": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Clothing",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Clothing",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A garment that covers you, protects you and makes you look good, which you put on every morning without thinking where it came from.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “O children of Adam, We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best.” Clothing that covers, clothing that adorns, and a clothing greater than both: righteousness. Reflect that whenever you put on a garment, you can remember the clothing that never wears out.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have clothed us with. O Allah, cover our faults, and clothe us in the clothing of righteousness.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what garment could you give in charity today to someone who needs it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and touch the garment you are wearing now, and feel its warmth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine finding nothing to wear… cold nipping at you, eyes looking at you, and a shame that burns.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Millions in the world own only one garment… and you choose every day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah sent down to you clothing to cover you and to adorn you, and the clothing of righteousness, that is best.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who clothed me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O children of Adam, We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best. That is from the signs of Allah that perhaps they will remember.",
+    "ref": "Al-A'raaf 7:26",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated 'Amr bin Shu'aib: from his father, from his grandfather who said: \"The Messenger of Allah (ﷺ) said: 'Indeed Allah loves to see the results of his favors upon His Slaves.'\"",
+    "source": "Jami' at-Tirmidhi 2819",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Then He reminded them of His favour in what He made easy for them of necessary clothing, and of clothing whose purpose is beauty.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_168": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Waking to a New Day",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Waking up",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "You sleep and are absent from the world, then you wake and Allah returns your soul to you, and gives you a day in which nothing has yet been written.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse tells that “Allah takes the souls at the time of their death, and those that do not die [He takes] during their sleep. Then He keeps those for which He has decreed death and releases the others for a specified term.” Your waking every morning is a new release of your soul. Reflect that this day was not guaranteed, and that it was given to you.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for giving us life for a new day. O Allah, make it a day of good and obedience.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what is the one thing you want to do in this new day?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the moment you opened your eyes this morning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine last night's sleep had been the last… you did not wake, and did not see this day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Everything you intended left hanging… and no other morning to begin in.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah takes the souls at the time of their death, and those that do not die during their sleep; He keeps those for which He has decreed death and releases the others.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me life after my sleep.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Allah takes the souls at the time of their death, and those that do not die [He takes] during their sleep. Then He keeps those for which He has decreed death and releases the others for a specified term. Indeed in that are signs for a people who give thought.",
+    "ref": "Az-Zumar 39:42",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Satan puts three knots at the back of the head of any of you if he is asleep. On every knot he reads and exhales the following words, 'The night is long, so stay asleep.' When one wakes up and remembers Allah, one knot is undone; and when one performs ablution, the second knot is undone, and when one prays the third knot is undone and one gets up energetic with a good heart in the morning; otherwise one gets up lazy and with a mischievous heart.\"",
+    "source": "Sahih al-Bukhari 1142",
+    "translation": "Muhsin Khan",
+    "cite": [
+     5
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection",
+    "source": "Sahih al-Bukhari 6324",
+    "translation": "Muhsin Khan",
+    "cite": [
+     6
+    ],
+    "note": "The app cites Sahih al-Bukhari 6312, where the published English gives this dua in transliteration only; the English here is from Sahih al-Bukhari 6324, the same dua with an English rendering."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He tells that He alone has control over His servants, in their waking and their sleep, and in their life and their death.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     7
+    ]
+   }
+  },
+  "blessing_169": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Rest",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Rest",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To put down your load after a long day, so your body calms, your heart settles and your strength returns.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And it is He who has made the night for you as clothing and sleep [a means for] rest and has made the day a resurrection.” The night covers you like clothing, sleep halts your movement so you can rest, then the day comes so you can work. Reflect that rest is not laziness, but a blessing that helps you with what comes after it.",
+    "translation": "AI",
+    "cite": [
+     8
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for rest after tiredness. O Allah, make our rest a help to obeying You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what gives you real rest? And have you given it time this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and relax your shoulders, and feel their weight lighten.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine never resting… work that never ends, tiredness piling up, and not a moment of calm.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A body breaking down, nerves stretched tight… and a life losing its meaning when there is no stillness in it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made the night a covering and sleep a rest, and the day a rising; rest is part of the order of your creation.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me rest after tiredness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And it is He who has made the night for you as clothing and sleep [a means for] rest and has made the day a resurrection.",
+    "ref": "Al-Furqaan 25:47",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     8
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated A man: Salim ibn AbulJa'dah said: A man said: (Mis'ar said: I think he was from the tribe of Khuza'ah): would that I had prayed, and got comfort. The people objected to him for it. Thereupon he said: I heard the Messenger of Allah (ﷺ) as saying: O Bilal, call iqamah for prayer: give us comfort by it.",
+    "source": "Sunan Abi Dawud 4985",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     9
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Out of His mercy and kindness to you, He made the night for you like clothing that covers you, so that you settle in it and grow calm through sleep.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     10
+    ]
+   }
+  },
+  "blessing_170": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Will and Choice",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Will",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To own your decisions, so you choose good with your heart, and carry the responsibility for your path.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, We guided him to the way, be he grateful or be he ungrateful.” He made the way clear to you, then left you the choice. This is an honour for man and a responsibility on him. Reflect that every small choice you make today shapes the person you will be.",
+    "translation": "AI",
+    "cite": [
+     11
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for guiding us to the way. O Allah, make us among the grateful, and help us to choose well.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what decision do you need to make with courage these days?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind a small decision you made today by your own will.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having no will… driven in every matter, unable to choose your path.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No credit for the good you do, and no power to stop the evil that drags you… a life without meaning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah guided man to the way, be he grateful or ungrateful; choice is a trust.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made the way clear to me and gave me a choice.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, We guided him to the way, be he grateful or be he ungrateful.",
+    "ref": "Al-Insaan 76:3",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     11
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: A strong believer is better and is more lovable to Allah than a weak believer, and there is good in everyone, (but) cherish that which gives you benefit (in the Hereafter) and seek help from Allah and do not lose heart, and if anything (in the form of trouble) comes to you, don't say: If I had not done that, it would not have happened so and so, but say: Allah did that what He had ordained to do and your\" if\" opens the (gate) for the Satan.",
+    "source": "Sahih Muslim 2664",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So people divided into those grateful for Allah's blessing upon them, carrying out the rights of His that He placed on them.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_171": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of New Beginnings",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Beginnings",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Every day, every repentance and every attempt after failure is a door Allah opens so you can begin again.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Surat ad-Duha reassures the Prophet ﷺ: “And the Hereafter is better for you than the first [life]. And your Lord is going to give you, and you will be satisfied.” Every later stage can be better than the one before it. Reflect that Allah does not close the door in your face, and that every day is a beginning.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every new beginning. O Allah, make what remains of our lives better than what has passed.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what new beginning do you want to start from today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a blank page before you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every mistake imprisoning you forever… no second chance, no new beginning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A past that hunts you, and closed doors… and despair that anything will change.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the Hereafter is better for you than the first, and your Lord is going to give you and you will be satisfied; what is to come may be more beautiful than what has passed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who opens the doors of beginnings for me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the Hereafter is better for you than the first [life]. And your Lord is going to give you, and you will be satisfied.",
+    "ref": "Ad-Dhuhaa 93:4–5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Are you not aware of the fact that Islam wipes out all the previous (misdeeds)? Verily migration wipes out all the previous (misdeeds), and verily the pilgrimage wipes out all the (previous) misdeeds.",
+    "source": "Sahih Muslim 121",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     15
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "Our Lord, grant us from Yourself mercy and prepare for us from our affair right guidance.\"",
+    "ref": "Al-Kahf 18:10",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Every later state of yours has an advantage over the state before it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     17
+    ]
+   }
+  },
+  "blessing_172": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Warmth",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Warmth",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A blanket on a cold night, wool wrapped around you, and a warm home to come back to from the cold.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says of the livestock: “in them is warmth and [numerous] benefits, and from them you eat.” He began with warmth before food, as if reminding you of a blessing you forget while you are warm. Reflect on those for whom winter passes without a blanket, and how you could be a cause of their warmth.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for warmth in the cold. O Allah, warm everyone in need, and make us a means to it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how could you bring warmth to someone who needs it this winter?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a moment you wrapped yourself in a warm blanket on a cold night.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a winter without warmth… cold gnawing at the bones, an endless night, and a shivering body.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Children trembling, hands freezing… and nothing to keep out the cold.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah created the livestock; in them is warmth and benefit for you, and from their wool and fur you keep warm.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who kept me warm.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the grazing livestock He has created for you; in them is warmth and [numerous] benefits, and from them you eat.",
+    "ref": "An-Nahl 16:5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "From what you take of their wool, fur, hair and hides, for clothes, bedding and dwellings.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_173": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Adornment and Beauty",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Adornment",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Beauty in a fine garment, cleanliness, fragrance and order, which Allah made lawful for you so you can enjoy it and thank Him.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says, in rebuke: “Say, \"Who has forbidden the adornment of Allah which He has produced for His servants and the good [lawful] things of provision?\"” Adornment is a blessing Allah brought out for His servants, not a flaw to be ashamed of. Reflect that beauty in appearance can be gratitude, as long as it is not accompanied by arrogance or excess.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the adornment and good things You have made lawful for us. O Allah, make them a help to us in obeying You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what makes you feel beautiful and clean? And how can you make it gratitude, not showing off?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember how you feel wearing a beautiful, clean garment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine all beauty forbidden… no adornment, no fine garment, no perfume, as if beauty were a sin.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A faded life… and hearts thinking that nearness to Allah means leaving everything beautiful.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah asks, who has forbidden the adornment of Allah which He has produced for His servants and the good things of provision?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made adornment and good things lawful for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"Who has forbidden the adornment of Allah which He has produced for His servants and the good [lawful] things of provision?\" Say, \"They are for those who believe during the worldly life [but] exclusively for them on the Day of Resurrection.\" Thus do We detail the verses for a people who know.",
+    "ref": "Al-A'raaf 7:32",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Verily, Allah is Graceful and He loves Grace.",
+    "source": "Sahih Muslim 91a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     21
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This generosity from Allah to His servants in good things, He gave them so that they might use it as help in worshipping Him.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     22
+    ]
+   }
+  },
+  "blessing_320": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Good Name",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "A good name",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A name you are called by all your life, chosen by someone who loves you, carrying a good meaning.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\" Allah chose the name Yahya, John, Himself, and it was a name that fitted its meaning. Reflect that your name is a blessing, and that giving children good names is their right.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for our names. O Allah, make us live up to our good names.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what does your name mean? And how do you live up to its meaning?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and say your name inwardly, and remember its meaning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine being called by an ugly name… embarrassed every time you hear it, not wanting it mentioned.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "An identity that weighs you down… and a name that follows you with what you dislike.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: O Zechariah, We give you good tidings of a boy whose name will be John; Allah Himself chose his name.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for my name.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[He was told], \"O Zechariah, indeed We give you good tidings of a boy whose name will be John. We have not assigned to any before [this] name.\"",
+    "ref": "Maryam 19:7",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Ibn Umar reported that Allah's Messenger (ﷺ) said: The names dearest to Allah are 'Abdullah and 'Abd al-Rahman.",
+    "source": "Sahih Muslim 2132",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And it was a name that fitted the one it named.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     25
+    ]
+   }
+  },
+  "blessing_321": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Privacy",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Privacy",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A home no one enters without your permission, secrets no one spies on, and a cover that protects you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy”. Allah forbade tracking people's faults, and gave every person a sanctity that must not be violated. Reflect that protecting the privacy of others is part of protecting your own.",
+    "translation": "AI",
+    "cite": [
+     26
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your covering. O Allah, cover our faults and calm our fears.",
+    "translation": "AI",
+    "note": "Adapted (plural) from a prophetic morning and evening dua (Sunan Abi Dawud 5074); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you protect the privacy of those around you, as you like your own to be protected?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the comfort of being in your home, away from people's eyes.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine everything about you exposed… people spying, tracking your faults, and no place to be alone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No secret kept, no being alone… and a constant fear of being seen.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: do not spy; Allah forbade spying to protect people's privacy.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for my covering and my privacy.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.",
+    "ref": "Al-Hujuraat 49:12",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     26
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Verily! The order of taking permission to enter has been enjoined because of that sight, (that one should not look unlawfully at the state of others).",
+    "source": "Sahih al-Bukhari 6241",
+    "translation": "Muhsin Khan",
+    "cite": [
+     27
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Do not search out the faults of the Muslims or track them; leave the Muslim as he is.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     28
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 7:26 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:26",
+   "url": "https://quran.com/7/26"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «إِنَّ اللَّهَ يُحِبَّ أَنْ يُرَى…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2819 (sunnah.com); Book 43, Hadith 93",
+   "url": "https://sunnah.com/tirmidhi:2819",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 7:26",
+   "url": "https://quran.com/7:26/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 39:42 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Az-Zumar 39:42",
+   "url": "https://quran.com/39/42"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «يَعْقِدُ الشَّيْطَانُ عَلَى قَافِيَةِ رَأْسِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1142 (sunnah.com); Book 19, Hadith 23",
+   "url": "https://sunnah.com/bukhari:1142",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6324 (sunnah.com); Book 80, Hadith 21",
+   "url": "https://sunnah.com/bukhari:6324",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 7,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 39:42",
+   "url": "https://quran.com/39:42/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 25:47 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Furqaan 25:47",
+   "url": "https://quran.com/25/47"
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith «يَا بِلاَلُ أَقِمِ الصَّلاَةَ أَرِحْنَا…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 4985 (sunnah.com); Book 43, Hadith 213",
+   "url": "https://sunnah.com/abudawud:4985",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 10,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 25:47",
+   "url": "https://quran.com/25:47/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 76:3 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Insaan 76:3",
+   "url": "https://quran.com/76/3"
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2664 (sunnah.com); Book 46, Hadith 52",
+   "url": "https://sunnah.com/muslim:2664",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 76:3",
+   "url": "https://quran.com/76:3/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 93:4–5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ad-Dhuhaa 93:4–5",
+   "url": "https://quran.com/93/4-5"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «أَمَا عَلِمْتَ أَنَّ الإِسْلاَمَ يَهْدِمُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 121 (sunnah.com); Book 1, Hadith 228",
+   "url": "https://sunnah.com/muslim:121",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 18:10",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:10",
+   "url": "https://quran.com/18/10",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 17,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 93:4",
+   "url": "https://quran.com/93:4/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 16:5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:5",
+   "url": "https://quran.com/16/5"
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 16:5",
+   "url": "https://quran.com/16:5/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 7:32 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:32",
+   "url": "https://quran.com/7/32"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith «إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 91a (sunnah.com); Book 1, Hadith 171",
+   "url": "https://sunnah.com/muslim:91a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 22,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 7:32",
+   "url": "https://quran.com/7:32/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 19:7 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Maryam 19:7",
+   "url": "https://quran.com/19/7"
+  },
+  {
+   "n": 24,
+   "verifies": "Hadith «إِنَّ أَحَبَّ أَسْمَائِكُمْ إِلَى اللَّهِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2132 (sunnah.com); Book 38, Hadith 2",
+   "url": "https://sunnah.com/muslim:2132",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 25,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 19:7",
+   "url": "https://quran.com/19:7/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 26,
+   "verifies": "Qur'an 49:12 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hujuraat 49:12",
+   "url": "https://quran.com/49/12"
+  },
+  {
+   "n": 27,
+   "verifies": "Hadith «إِنَّمَا جُعِلَ الاِسْتِئْذَانُ مِنْ أَجْلِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6241 (sunnah.com); Book 79, Hadith 15",
+   "url": "https://sunnah.com/bukhari:6241",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 28,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 49:12",
+   "url": "https://quran.com/49:12/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -1,0 +1,1155 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/kawn-03",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_098": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Fruit",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Fruit",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Fruit in its colours and tastes, and pasture for your livestock; an enjoyment for you that Allah brought out of the earth: adornment, food and pleasure all at once.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said, after listing the foods: “And fruit and grass - [As] enjoyment for you and your grazing livestock.” He made fruit an enjoyment for you, and grass an enjoyment for your livestock. Reflect that He was not content with the grain that keeps your body going, but added fruit of varied colours and tastes as enjoyment and adornment. “Therein is fruit and palm trees having sheaths [of dates]”. What stops hunger would have been enough, but He honoured you with pleasure and variety. A blessing on the table that you eat and rarely reflect on how generous it is.",
+    "translation": "AI",
+    "cite": [
+     1,
+     2
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the fruits You have brought out for us. O Allah, bless us in them, and feed us from their good things as people who give thanks.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a fruit you love. Reflect that it is an enjoyment beyond your need, not just food. How will you thank Allah for it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a fruit you love, its colour, taste and smell, and how it reached you from a tree.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a land that grows only enough to keep you alive… dry grains with no fruit, no colours and no sweetness: food without enjoyment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Tables without varied fruit, and livestock without enough pasture… a lack that takes the beauty from life and the pleasure from food.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the earth brings out for you varied fruit and grass for your livestock, an enjoyment Allah prepared for you and for those in your care.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who brought out for us from the earth fruit and pasture as an enjoyment for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And fruit and grass -",
+    "ref": "Abasa 80:31",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     3
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Musa Al-Ash`ari: The Prophet (ﷺ) said, \"The example of him (a believer) who recites the Qur'an is like that of a citron which tastes good and smells good. And he (a believer) who does not recite the Qur'an is like a date which is good in taste but has no smell. And the example of a dissolute wicked person who recites the Qur'an is like the Raihana (sweet basil) which smells good but tastes bitter. And the example of a dissolute wicked person who does not recite the Qur'an is like the colocynth which tastes bitter and has no smell.",
+    "source": "Sahih al-Bukhari 5020",
+    "translation": "Muhsin Khan",
+    "cite": [
+     4
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "O Allah, bless us in our fruits; and bless us in our city; and bless us in our sa's and bless us in our mudd",
+    "source": "Sahih Muslim 1373a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In the variety of fruits, their colours and tastes, there is more than what is needed, which shows the breadth of Allah's generosity and His kindness to His servants.",
+    "attribution": "Drawn from the words of the exegetes (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_099": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Sea's Adornments",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The sea's adornments",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Pearl and coral that come out of the depths of the sea, a beauty you adorn yourself with; Allah was not content to make the sea a provision, but brought out of it adornment and delight too.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “From both of them emerge pearl and coral.” He mentioned it among His blessings and favours. Reflect that Allah did not make His creation merely useful, but spread beauty through it: pearls on the seabed, colours in the flowers, and stars in the sky. “And for you in them is [the enjoyment of] beauty”. Beauty is a blessing that feeds the soul and brings delight to the heart. That an adornment for you to wear comes out of the sea is proof of a generosity that goes beyond meeting needs to gladdening the soul.",
+    "translation": "AI",
+    "cite": [
+     6,
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the beauty You have spread through Your creation. O Allah, let us see the beauty of Your work, and so grow in knowledge and love of You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: something beautiful in nature that delighted you recently. Reflect that beauty itself is a blessing beyond your need.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a pearl forming in a shell on the seabed, far from any eye that sees it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without beauty or adornment… everything purely functional, no pearls, no colours, nothing to gladden the eye and the heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A bare, functional life that meets needs and does not delight… deprived of the beauty that feeds the soul as food feeds the body.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: from the very sea that feeds you come pearl and coral that you adorn yourself with, a beauty beyond provision.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who brought out for us from the sea adornment and beauty to wear.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "From both of them emerge pearl and coral.",
+    "ref": "Ar-Rahmaan 55:22",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     6
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The beauty Allah spread through His creation is a blessing for the soul, as provision is a blessing for the body; beauty is among His favours that are to be remembered.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_100": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Iron and Metals",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Iron and metals",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Iron and metals in which there is great might and benefits for people; from them tools, buildings and machines are made: a strength placed in the earth and subjected to you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “And We sent down iron, wherein is great military might and benefits for the people”. He joined strength and benefit in it. Reflect that Allah placed in the earth metals on which civilisations were built: tools, machines, buildings and medicine. Without iron, man would not have passed beyond the Stone Age. It is a hidden blessing inside the earth, which man brought out and with which he built his world. “And We taught him the fashioning of coats of armor”. And with it we end our reflection on blessings: “And if you should count the favors of Allah, you could not enumerate them.”",
+    "translation": "AI",
+    "cite": [
+     8,
+     9,
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the strength and benefits of the earth You have subjected to us. O Allah, help us build up the earth in obedience to You, and thank You for Your countless blessings.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a tool or machine you rely on every day. Reflect that its strength is a metal Allah brought out of the earth for you.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and look around at how many things you use are made of metal: a tool, a machine, a building.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without metals… no tools made, no buildings strengthened, no machines working: a civilisation that never goes beyond stone and wood.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A life without enough tools… no industry, no building, no advanced medicine… a helplessness that returns man to his simplest state.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: from inside the earth Allah brought out metals, from which you make what builds and strengthens your life: strength and benefit in your service.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who sent down iron for us, wherein is great might and benefits for the people.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "We have already sent Our messengers with clear evidences and sent down with them the Scripture and the balance that the people may maintain [their affairs] in justice. And We sent down iron, wherein is great military might and benefits for the people, and so that Allah may make evident those who support Him and His messengers unseen. Indeed, Allah is Powerful and Exalted in Might.",
+    "ref": "Al-Hadid 57:25",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     8
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: You would find people like those of mine, the good amongst you in the Days of Ignorance would be good amongst you in the days of Islam, provided they have an understanding of it and you will find good amongst people the persons who would be averse to position of authority until it is thrust upon them, and you will find the worst amongst persons one who has double face. He comes with one face to them and with the other face to the others.",
+    "source": "Sahih Muslim 2526a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     11
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The metals and iron Allah placed in the earth are among the greatest things on which the building of this world rests: strength and benefit He subjected to the children of Adam.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_116": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Protected Sky",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The sky",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A ceiling above you that protects you without your feeling it, and you walk under it every day unaware.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We made the sky a protected ceiling, but they, from its signs, are turning away.” The sky is not just a blue background we see; it is a continuous protection we do not feel. Reflect that the greatest blessings may be the most constantly present, until we forget to look at them.",
+    "translation": "AI",
+    "cite": [
+     12
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for a sky that protects us without our feeling it. O Allah, do not make us heedless of Your signs.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did you last look at the sky in reflection? And what did you see?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and raise your gaze to the sky, even if only in your imagination.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine an earth with no ceiling to protect it… exposed to everything that comes from above, with nothing standing between you and it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Night and day without safety… an open sky that does not protect, and an earth that is never at ease.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made the sky a protected ceiling, protecting what is beneath it, and people are unaware of it although it is above them every day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made the sky a protected ceiling.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We made the sky a protected ceiling, but they, from its signs, are turning away.",
+    "ref": "Al-Anbiyaa 21:32",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This is general for all the signs of the sky: its height, its vastness, its greatness, its beautiful colour, and its wondrous perfection.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_117": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Rivers and Springs",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Rivers",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Water running through the earth from where you do not know, watering cities and fields, and life depends on it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse lists blessing after blessing: “Is He [not best] who made the earth a stable ground and placed within it rivers and made for it firmly set mountains and placed between the two seas a barrier? Is there a deity with Allah?” Each of these blessings is a witness to the Creator. Reflect that the water that reaches you today began its journey in a river or a spring you have never seen.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the water You have made flow for us. O Allah, do not deprive us of its blessing, and make it a help to us in obeying You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: where does the water you drink come from? And what do you feel when you think about its journey to you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine the sound of water running in a river or welling up from a spring.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine an earth with no rivers and no springs… every drop waiting for rain, and no water running between lands.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Thirsty fields and cities that cannot stand… and people migrating in search of water they cannot find.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made the earth a stable ground, split rivers through it, made it firm with mountains, and placed a barrier between the two seas.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made rivers flow for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Is He [not best] who made the earth a stable ground and placed within it rivers and made for it firmly set mountains and placed between the two seas a barrier? Is there a deity with Allah? [No], but most of them do not know.",
+    "ref": "An-Naml 27:61",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: Saihan, Jaihan, Euphrates and Nile are all among the rivers of Paradise.",
+    "source": "Sahih Muslim 2839",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He placed rivers within the earth from which the servants benefit, for their crops and their trees, and for their own drink and the drink of their livestock.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     16
+    ]
+   }
+  },
+  "blessing_118": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Clouds",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Clouds",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Clouds that gather, scatter and move across the sky, carrying water from land to land, then sending it down wherever Allah wills.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse describes a whole journey: “It is Allah who sends the winds, and they stir the clouds and spread them in the sky however He wills, and He makes them fragments so you see the rain emerge from within them. And when He causes it to fall upon whom He wills of His servants, immediately they rejoice”. Reflect on how many steps a raindrop goes through before it reaches you, all of them by Allah's arrangement, and you asked nothing of it.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for clouds You drive to us with mercy. O Allah, water our land and our hearts from Your bounty.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what are you waiting for in your life now, as people wait for rain?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the shape of the clouds as they move slowly above you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a sky clear for ever… no cloud to give shade, and no cloud carrying rain.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A sun nothing veils, and an earth waiting for water that never comes… and no sign in the sky announcing relief.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah sends the winds and they stir up clouds, and He spreads them in the sky however He wills, and when the rain falls people rejoice.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who drives the clouds to us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "It is Allah who sends the winds, and they stir the clouds and spread them in the sky however He wills, and He makes them fragments so you see the rain emerge from within them. And when He causes it to fall upon whom He wills of His servants, immediately they rejoice",
+    "ref": "Ar-Room 30:48",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "While a person was in the wilderness he heard a voice from the cloud (commanding it thus): Irrigate the garden of so and so. (After that the clouds slinked aside and poured water on a stony ground. It filled a channel amongst the channels of that land and that person followed that water and he found a person standing in the garden busy in changing the course of water with the help of a hatchet. He said to him: Servant of Allah, what is your name? he said: So and so. And it was that very name which he had heard from the clouds. and he said to him: Servant of Allah, why do you ask me my name? He said: I heard a voice from the clouds of which is the downpour, saying: Water the garden of so and so, like your name. What do you do (for the favour) shown to you by Allah in this matter? He said: Now as you state so. I look what yield I get from it, and I give one-third as charity out of it and I and my children eat one-third of it and one-third I return to it as investment.",
+    "source": "Sahih Muslim 2984a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "They give one another the good news of its coming down, because of how greatly and urgently they need it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_119": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Dawn and Morning",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Morning",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Every day light splits out of the darkness, and a new page begins on which nothing has yet been written.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes Himself: “[He is] the cleaver of daybreak and has made the night for rest and the sun and moon for calculation. That is the determination of the Exalted in Might, the Knowing.” He splits the darkness of night with the light of morning. Reflect that the morning does not come by itself, but is split open, and that you wake every day to a sign repeated so often you have grown used to it.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for a new morning after night. O Allah, make this day of ours blessed in obedience to You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you want to write on tomorrow's new page?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the first light you saw on a quiet morning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a night that never ends… constant darkness, no morning coming, and no light to scatter fear.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Days with no beginning… no moment in which hope is renewed, and no dawn to wash away yesterday's tiredness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah is the cleaver of daybreak; He splits the darkness with light every day, made the night for rest, and the sun and the moon for calculation.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who split open the morning for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[He is] the cleaver of daybreak and has made the night for rest and the sun and moon for calculation. That is the determination of the Exalted in Might, the Knowing.",
+    "ref": "Al-An'aam 6:96",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'A'isha reported Allah's Messenger as saying: The two rak'ahs at dawn are better than this world and what it contains.",
+    "source": "Sahih Muslim 725a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     21
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Just as He is the One who splits the grain and the date-stone, so He is the One who splits the darkness of the black night, which covers everything on the face of the earth, with the light of morning, which He splits open little by little.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     22
+    ]
+   }
+  },
+  "blessing_120": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Changing Seasons",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The seasons",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Winter followed by summer, cold followed by warmth, and every season with its provision, its beauty and its wisdom.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah reminds Quraysh: “For the accustomed security of the Quraysh - Their accustomed security [in] the caravan of winter and summer”, two journeys tied to their trade and their provision. The seasons themselves are a blessing that succeed one another: each season has its crops, its fruits, its clothing and its customs. Reflect that this change does not happen at random, but by an order that does not falter, year after year.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the turning of the seasons. O Allah, give us in every season some good to thank You for.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which season do you love most? And what blessing does it bring you that no other season brings?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the smell of the first rain of winter, or the warmth of the first day of spring.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a whole year in one state… heat that never breaks, or cold that never leaves.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No variety of fruit, no crops renewed… a monotonous life in which neither the sky nor the earth changes.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah gave the year a winter and a summer, and reminded Quraysh of their two journeys, and the provision and security that were in them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who turns the seasons for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Their accustomed security [in] the caravan of winter and summer -",
+    "ref": "Quraish 106:2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"In very hot weather delay the Zuhr prayer till it becomes (a bit) cooler because the severity of heat is from the raging of the Hell-fire. The Hell-fire of Hell complained to its Lord saying: O Lord! My parts are eating (destroying) one another. So Allah allowed it to take two breaths, one in the winter and the other in the summer. The breath in the summer is at the time when you feel the severest heat and the breath in the winter is at the time when you feel the severest cold.\"",
+    "source": "Sahih al-Bukhari 536",
+    "translation": "Muhsin Khan",
+    "cite": [
+     25
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "By this the servants' interests are met, through heat and cold and the seasons, and they know the reckoning of their acts of worship and their dealings.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     26
+    ]
+   }
+  },
+  "blessing_121": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Palm Tree",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The palm tree",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A tall tree that stands patiently in the desert, giving you its dates, its shade and its fronds, and asking only a little water.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes the palm trees: “And lofty palm trees having fruit arranged in layers - As provision for the servants”. Reflect on how this tree stands in the harshest land and gives the finest fruit, as if it were a lesson in patience and giving.",
+    "translation": "AI",
+    "cite": [
+     27
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the palm tree and its fruit. O Allah, make us like the palm tree: firm and beneficial.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what can you learn from the palm tree in its patience and its giving?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a tall palm tree, its clusters hanging with dates.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a desert without palm trees… endless sand with no shade and no fruit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Villages that cannot stand, and caravans that find no provision… a harsh land that gives nothing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the palm trees are lofty, with fruit arranged in layers one above another, as provision for the servants.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made the palm tree grow for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And lofty palm trees having fruit arranged in layers -",
+    "ref": "Qaaf 50:10",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     28
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Ibn `Umar: Allah's Messenger (ﷺ) said, \"Amongst the trees, there is a tree, the leaves of which do not fall and is like a Muslim. Tell me the name of that tree.\" Everybody started thinking about the trees of the desert areas. And I thought of the date-palm tree but felt shy to answer the others then asked, \"What is that tree, O Allah's Messenger (ﷺ) ?\" He replied, \"It is the date-palm tree.\"",
+    "source": "Sahih al-Bukhari 61",
+    "translation": "Muhsin Khan",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And the benefits and interests for the servants in it are proof of Allah's mercy, which encompasses all things.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     30
+    ]
+   }
+  },
+  "blessing_122": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Olive",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The olive",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A blessed tree that lives long, giving you oil to eat and to heal with, and remaining for the grandchildren of those who planted it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah mentions “a tree issuing from Mount Sinai which produces oil and food for those who eat.” The exegetes hold that it is the olive. The oil is its oil, and the food is the relish into which bread is dipped. Reflect that a single tree gives you food and medicine, and remains for generations after the one who planted it.",
+    "translation": "AI",
+    "cite": [
+     31
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the olive and its oil. O Allah, make what You have provided us of it a help in obeying You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what are you planting today whose benefit will remain after you, like the olive tree?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the taste of green oil on warm bread.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine tables with no olives and no oil… dry food, and lands that have lost their oldest trees.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No tree that lives long and remains for the grandchildren… everything planted and gone within its season.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: a tree that comes out of Mount Sinai, producing oil and food for those who eat, which Allah mentioned in His Book.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made the olive grow for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And [We brought forth] a tree issuing from Mount Sinai which produces oil and food for those who eat.",
+    "ref": "Al-Muminoon 23:20",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     31
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "It is the olive tree, meaning its kind; it was singled out for mention because its place is particular to the land of Sham, and because of its benefits.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     32
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 80:31–32 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Abasa 80:31–32",
+   "url": "https://quran.com/80/31-32"
+  },
+  {
+   "n": 2,
+   "verifies": "Qur'an 55:11 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Rahmaan 55:11",
+   "url": "https://quran.com/55/11"
+  },
+  {
+   "n": 3,
+   "verifies": "Qur'an 80:31",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Abasa 80:31",
+   "url": "https://quran.com/80/31",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 4,
+   "verifies": "Hadith «مَثَلُ الَّذِي يَقْرَأُ الْقُرْآنَ كَالأُتْرُجَّةِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5020 (sunnah.com); Book 66, Hadith 42",
+   "url": "https://sunnah.com/bukhari:5020",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «اللَّهُمَّ بَارِكْ لَنَا فِي ثَمَرِنَا…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1373a (sunnah.com); Book 15, Hadith 538",
+   "url": "https://sunnah.com/muslim:1373a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 55:22 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Rahmaan 55:22",
+   "url": "https://quran.com/55/22"
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 16:6 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:6",
+   "url": "https://quran.com/16/6"
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 57:25 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hadid 57:25",
+   "url": "https://quran.com/57/25"
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 21:80 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anbiyaa 21:80",
+   "url": "https://quran.com/21/80"
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 16:18 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:18",
+   "url": "https://quran.com/16/18"
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «تَجِدُونَ النَّاسَ مَعَادِنَ فَخِيَارُهُمْ فِي…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2526a (sunnah.com); Book 44, Hadith 283",
+   "url": "https://sunnah.com/muslim:2526a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 21:32 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anbiyaa 21:32",
+   "url": "https://quran.com/21/32"
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 21:32",
+   "url": "https://quran.com/21:32/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 27:61 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:61",
+   "url": "https://quran.com/27/61"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «سَيْحَانُ وَجَيْحَانُ وَالْفُرَاتُ وَالنِّيلُ كُلٌّ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2839 (sunnah.com); Book 53, Hadith 30",
+   "url": "https://sunnah.com/muslim:2839",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 27:61",
+   "url": "https://quran.com/27:61/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 30:48 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Room 30:48",
+   "url": "https://quran.com/30/48"
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «بَيْنَا رَجُلٌ بِفَلاَةٍ مِنَ الأَرْضِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2984a (sunnah.com); Book 55, Hadith 56",
+   "url": "https://sunnah.com/muslim:2984a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 30:48",
+   "url": "https://quran.com/30:48/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 6:96 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-An'aam 6:96",
+   "url": "https://quran.com/6/96"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith «رَكْعَتَا الْفَجْرِ خَيْرٌ مِنَ الدُّنْيَا…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 725a (sunnah.com); Book 6, Hadith 118",
+   "url": "https://sunnah.com/muslim:725a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 22,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 6:96",
+   "url": "https://quran.com/6:96/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 106:1–2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Quraish 106:1–2",
+   "url": "https://quran.com/106/1-2"
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 106:2",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Quraish 106:2",
+   "url": "https://quran.com/106/2",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 25,
+   "verifies": "Hadith «وَاشْتَكَتِ النَّارُ إِلَى رَبِّهَا فَقَالَتْ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 536 (sunnah.com); Book 0, Hadith 0",
+   "url": "https://sunnah.com/bukhari:536",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 26,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "1/522, on 21:32",
+   "url": "https://qaf.ai/passages/f5760534-b792-5b35-bae7-7eb42b5320ac",
+   "note": "Found word for word on Qaf."
+  },
+  {
+   "n": 27,
+   "verifies": "Qur'an 50:10–11 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Qaaf 50:10–11",
+   "url": "https://quran.com/50/10-11"
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 50:10",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Qaaf 50:10",
+   "url": "https://quran.com/50/10",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «إِنَّ مِنَ الشَّجَرِ شَجَرَةً لاَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 61 (sunnah.com); Book 3, Hadith 3",
+   "url": "https://sunnah.com/bukhari:61",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 50:9",
+   "url": "https://quran.com/50:9/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 31,
+   "verifies": "Qur'an 23:20 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Muminoon 23:20",
+   "url": "https://quran.com/23/20"
+  },
+  {
+   "n": 32,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 23:20",
+   "url": "https://quran.com/23:20/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -14,7 +14,8 @@ import {
   ChevronDown,
   ChevronUp
 } from 'lucide-react';
-import { toArabicNumerals } from '../../lib/arabic';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatPercent } from '../../i18n/format';
 
 export interface ReciterOption {
   id: string;
@@ -161,6 +162,7 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
   onSelectDhikr,
   triggerHaptic
 }) => {
+  const { t, dir } = useLang();
   const [reciterId, setReciterId] = useState<string>(() => {
     return localStorage.getItem(STORAGE_RECITER_KEY) || RECITERS[0].id;
   });
@@ -558,7 +560,7 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
         backgroundColor: 'var(--bg-raised)',
         borderColor: isPlaying ? 'rgba(228, 195, 104, 0.45)' : 'var(--border-hairline)'
       }}
-      dir="rtl"
+      dir={dir}
     >
       {/* Top Row: Title + Play/Pause Controls + Expand Toggle */}
       <div className="flex items-center justify-between gap-2">
@@ -566,7 +568,7 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
           <button
             type="button"
             onClick={togglePlay}
-            aria-label={isPlaying ? 'إيقاف مؤقت لتلاوة الذكر' : 'تشغيل تلاوة الذكر الهادئة'}
+            aria-label={isPlaying ? t('audio.pause') : t('audio.play')}
             className={`relative w-10 h-10 rounded-full flex items-center justify-center shrink-0 transition-all cursor-pointer ${
               isPlaying
                 ? 'bg-[#E4C368] text-[#15152A] shadow-[0_0_14px_rgba(228,195,104,0.45)]'
@@ -582,20 +584,20 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
             )}
           </button>
 
-          <div className="text-right min-w-0">
+          <div className="text-start min-w-0">
             <div className="flex items-center gap-1.5">
               <Headphones size={13} className="text-[#E4C368] shrink-0" />
               <span className="text-xs sm:text-sm font-bold text-[#EDEDF5] truncate">
-                تلاوة الأذكار الهادئة
+                {t('audio.title')}
               </span>
               {isPlaying && (
                 <span className="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full bg-[#E4C368]/15 text-[#E4C368] text-[10px] font-bold">
-                  يُتلى الآن
+                  {t('audio.nowPlaying')}
                 </span>
               )}
             </div>
             <p className="text-[11px] text-[#AEAECB] truncate">
-              بصوت القارئ {currentReciter.name} · {currentTrack.title}
+              {t('audio.byReciter', { reciter: t(`audio.reciters.${currentReciter.id}.name`), track: t(`audio.tracks.${currentTrack.id}`) })}
             </p>
           </div>
         </div>
@@ -605,25 +607,25 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
           <button
             type="button"
             onClick={() => handleStepTrack('prev')}
-            title="المقطع السابق"
-            aria-label="المقطع السابق"
+            title={t('audio.previous')}
+            aria-label={t('audio.previous')}
             className="w-8 h-8 rounded-xl bg-[#15152A]/80 hover:bg-[#252547] border border-[#2E2E4A] flex items-center justify-center text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
           >
-            <SkipForward size={14} />
+            <SkipForward size={14} className="dir-flip" />
           </button>
           <button
             type="button"
             onClick={() => handleStepTrack('next')}
-            title="المقطع التالي"
-            aria-label="المقطع التالي"
+            title={t('audio.next')}
+            aria-label={t('audio.next')}
             className="w-8 h-8 rounded-xl bg-[#15152A]/80 hover:bg-[#252547] border border-[#2E2E4A] flex items-center justify-center text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
           >
-            <SkipBack size={14} />
+            <SkipBack size={14} className="dir-flip" />
           </button>
           <button
             type="button"
             onClick={() => setIsExpanded((e) => !e)}
-            aria-label={isExpanded ? 'طي إعدادات الصوت والقارئ' : 'فتح إعدادات الصوت والقارئ'}
+            aria-label={isExpanded ? t('audio.collapse') : t('audio.expand')}
             className="w-8 h-8 rounded-xl bg-[#15152A]/80 hover:bg-[#252547] border border-[#2E2E4A] flex items-center justify-center text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
           >
             {isExpanded ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
@@ -633,16 +635,16 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
 
       {/* Verse Box & Subtle Progress Bar */}
       <div
-        className="rounded-xl p-3 border text-right space-y-2"
+        className="rounded-xl p-3 border text-start space-y-2"
         style={{
           backgroundColor: 'var(--bg-sunken)',
           borderColor: 'var(--border-hairline)'
         }}
       >
-        <p className="font-serif text-xs sm:text-sm text-[#EDEDF5] leading-relaxed">
+        <p {...AR_TEXT} className="font-serif text-xs sm:text-sm text-[#EDEDF5] leading-relaxed">
           {currentTrack.verseText}
         </p>
-        <div className="flex items-center justify-between text-[11px] text-[#AEAECB]">
+        <div {...AR_TEXT} className="flex items-center justify-between text-[11px] text-[#AEAECB]">
           <span>{currentTrack.surahRef}</span>
           <span className="text-[#E4C368] font-medium">{currentTrack.dhikrPreset}</span>
         </div>
@@ -664,10 +666,10 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
             <div className="flex items-center justify-between text-xs">
               <span className="text-[#AEAECB] flex items-center gap-1.5 font-medium">
                 <UserCheck size={13} className="text-[#E4C368]" />
-                <span>اختيار القارئ:</span>
+                <span>{t('audio.chooseReciter')}</span>
               </span>
               <span className="text-[11px] text-[#E4C368]">
-                {currentReciter.styleLabel}
+                {t(`audio.reciters.${currentReciter.id}.style`)}
               </span>
             </div>
 
@@ -685,7 +687,7 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
                         : 'bg-[#15152A]/80 border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5]'
                     }`}
                   >
-                    {reciter.name}
+                    {t(`audio.reciters.${reciter.id}.name`)}
                   </button>
                 );
               })}
@@ -705,7 +707,7 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
               <button
                 type="button"
                 onClick={() => setIsMuted((m) => !m)}
-                aria-label={isMuted ? 'إلغاء كتم الصوت' : 'كتم الصوت'}
+                aria-label={isMuted ? t('audio.unmute') : t('audio.mute')}
                 className="text-[#E4C368] hover:opacity-80 transition-opacity cursor-pointer shrink-0"
               >
                 <VolumeIcon size={17} />
@@ -717,17 +719,17 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
                 max={100}
                 value={Math.round(effectiveVolume * 100)}
                 onChange={(e) => handleVolumeChange(Number(e.target.value) / 100)}
-                aria-label="مستوى الصوت"
+                aria-label={t('audio.volume')}
                 className="w-full h-1.5 rounded-lg appearance-none bg-[#2E2E4A] accent-[#E4C368] cursor-pointer"
               />
 
-              <span className="text-xs font-bold text-[#EDEDF5] w-10 text-left shrink-0">
-                {toArabicNumerals(Math.round(effectiveVolume * 100))}٪
+              <span className="text-xs font-bold text-[#EDEDF5] w-10 text-end shrink-0">
+                {formatPercent(Math.round(effectiveVolume * 100))}
               </span>
             </div>
 
             {/* Repeat & Calm Ambient Pad Toggles */}
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex flex-wrap items-center gap-2 min-w-0">
               <button
                 type="button"
                 onClick={() => {
@@ -739,10 +741,10 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
                     ? 'bg-[#E4C368]/15 border-[#E4C368]/45 text-[#E4C368]'
                     : 'bg-[#15152A]/80 border-[#2E2E4A] text-[#AEAECB]'
                 }`}
-                title="تكرار تلقائي هادئ للذكر"
+                title={t('audio.loopTitle')}
               >
                 <Repeat size={13} />
-                <span>تكرار هادئ</span>
+                <span>{t('audio.loop')}</span>
               </button>
 
               <button
@@ -756,10 +758,10 @@ export const TasbihAudioPlayer: React.FC<TasbihAudioPlayerProps> = ({
                     ? 'bg-[#6C63FF]/20 border-[#6C63FF]/50 text-[#EDEDF5]'
                     : 'bg-[#15152A]/80 border-[#2E2E4A] text-[#AEAECB]'
                 }`}
-                title="إضافة خلفية صوتية هادئة أثناء التلاوة"
+                title={t('audio.ambientTitle')}
               >
                 <Waves size={13} />
-                <span>أثير السكينة</span>
+                <span>{t('audio.ambient')}</span>
               </button>
             </div>
           </div>

@@ -1,0 +1,40 @@
+export const charts = {
+  shortLabels: {
+    deen: 'Faith', nafs: 'Life and self', nasl: 'Family', rizq: 'Provision', afiyah: 'Health',
+    aql: 'Mind', amn: 'Safety', mal: 'Wealth', kawn: 'Creation', wijdan: 'Heart'
+  },
+  hints: {
+    deen: 'Reflect on the blessing of guidance, ease in remembrance, and a heart open to obedience.',
+    nafs: 'Reflect on each new breath, your senses, and the ability to strive every morning.',
+    nasl: 'Reflect on the warmth of closeness, your parents’ prayers, and the love of those who comfort you.',
+    afiyah: 'Reflect on pain that has eased, healthy limbs, and a peaceful night’s sleep.',
+    rizq: 'Reflect on the provision Allah brings you, from where you expect and from where you do not.',
+    aql: 'Reflect on understanding, discernment, reflection, and the beautiful memories you keep.',
+    amn: 'Reflect on safety in your home and country, and a calm heart in the evening.',
+    mal: 'Reflect on having enough, not needing others, and being able to give.',
+    kawn: 'Reflect on the sun and moon, rain and plants, and all that has been made of service to you in the heavens and the earth.',
+    wijdan: 'Reflect on tranquility, joy, hope, and the comfort that fills the heart.'
+  },
+  aria: 'Reflection insights and blessing categories',
+  title: 'Reflection insights and self-awareness',
+  subtitle_one: 'The topics and categories that appear most in your reflections ({{count, num}} reflection)',
+  subtitle_other: 'The topics and categories that appear most in your reflections ({{count, num}} reflections)',
+  tabBars: 'Categories',
+  tabRadar: 'Balance',
+  tabDonut: 'Shares',
+  topCategory: 'The category closest to your heart',
+  shareOfReflection: '{{percent}} of your reflection',
+  labelWithCount: '{{label}} ({{count, num}})',
+  topBlessings: 'Top blessings: <t>{{list}}</t>',
+  listSeparator: ', ',
+  suggestedFocus: 'A suggested area to widen your awareness',
+  notExplored: 'Not explored yet',
+  pauses_one: '{{count, num}} reflection',
+  pauses_other: '{{count, num}} reflections',
+  timesReflected: 'Times reflected:',
+  reflectedBlessings: 'Blessings reflected on: <t>{{list}}</t>',
+  reflectionPauses: 'Reflections:',
+  share: 'Share:',
+  topTopics: 'The topics and blessings most present in your reflection',
+  topTopicsHint: 'By how often you reflected and wrote'
+};

@@ -1,0 +1,813 @@
+{
+ "_date": "2026-12-01",
+ "categories": {
+  "morning": {
+   "title": "Morning adhkar",
+   "subtitle": "Protection and tranquillity from dawn until mid-morning",
+   "badge": "Morning"
+  },
+  "evening": {
+   "title": "Evening adhkar",
+   "subtitle": "Comfort and protection from the afternoon into the evening",
+   "badge": "Evening"
+  },
+  "prayer": {
+   "title": "Adhkar after prayer",
+   "subtitle": "What is said after the obligatory prayers",
+   "badge": "After prayer"
+  },
+  "sleep": {
+   "title": "Adhkar for sleeping and waking",
+   "subtitle": "Closing the day with praise and opening it with thanks",
+   "badge": "Sleep and waking"
+  },
+  "home": {
+   "title": "Adhkar for home and going out",
+   "subtitle": "Trusting Allah when going out and coming in",
+   "badge": "Home"
+  },
+  "dua": {
+   "title": "Adhkar for distress and comprehensive duas",
+   "subtitle": "Keys to relief and to turning to Allah",
+   "badge": "Comprehensive duas"
+  }
+ },
+ "items": {
+  "morning-ayat-kursi": {
+   "t": "Ayat al-Kursi",
+   "text": {
+    "q": "2:255"
+   },
+   "v": {
+    "empty": "This virtue is narrated by an-Nasa'i in al-Sunan al-Kubra and by al-Hakim, which have no published English on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/0cccea56-cafb-5db9-9312-00979e143469",
+     "book": "al-Suyuti, al-Durr al-Manthur",
+     "ref": "2/4",
+     "note": "Ubayy ibn Ka'b's report, narrated by an-Nasa'i, Ibn Hibban and al-Hakim, found on Qaf."
+    }
+   }
+  },
+  "morning-sayyid-istighfar": {
+   "t": "The master of seeking forgiveness",
+   "text": {
+    "h": "nasai:5531",
+    "hx": [
+     [
+      "O Allah, You are my Lord",
+      "except You."
+     ]
+    ],
+    "note": "Sahih al-Bukhari 6306 gives this dua in transliteration only; the English is from Sunan an-Nasa'i 5522, the same dua narrated by Shaddad bin Aws."
+   },
+   "v": {
+    "h": "bukhari:6069",
+    "hx": [
+     [
+      "If somebody recites it during the day",
+      "people of Paradise"
+     ]
+    ]
+   }
+  },
+  "morning-asbahna-mulk": {
+   "t": "We have entered the morning, and the dominion belongs to Allah",
+   "text": {
+    "h": "abudawud:5073",
+    "hx": [
+     [
+      "we have come to the morning",
+      "belongs to Allah."
+     ]
+    ],
+    "note": "The published English gives the full wording only for the evening version (see the evening adhkar). The morning version is the same, with morning in place of evening and day in place of night."
+   },
+   "v": {
+    "text": "A declaration of Allah's oneness and praise, and asking Him for the good of the day and blessing in it.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "morning-niamah-shukr": {
+   "t": "Thanking Allah for His blessings in the morning",
+   "text": {
+    "h": "abudawud:5075",
+    "hx": [
+     [
+      "O Allah! whatever favour has come to me",
+      "praise is due and thanksgiving"
+     ]
+    ],
+    "note": "The published English does not render the words «or to any of Your creation» (أو بأحد من خلقك)."
+   },
+   "v": {
+    "h": "abudawud:5075",
+    "hx": [
+     [
+      "he will have expressed full thanksgiving for the day",
+      "for the day"
+     ]
+    ]
+   }
+  },
+  "morning-bismillah-la-yadurr": {
+   "t": "Protection from harm",
+   "text": {
+    "h": "abudawud:5090",
+    "hx": [
+     [
+      "In the name of Allah, when Whose name",
+      "the Hearer, the Knower"
+     ]
+    ]
+   },
+   "v": {
+    "h": "abudawud:5090",
+    "hx": [
+     [
+      "he will not suffer sudden affliction",
+      "till the evening"
+     ]
+    ]
+   }
+  },
+  "morning-radhitu-billah": {
+   "t": "Being pleased with Allah as Lord",
+   "text": {
+    "h": "tirmidhi:3473",
+    "hx": [
+     [
+      "I am pleased with Allah as (my) Lord",
+      "as (my) Prophet"
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3473",
+    "hx": [
+     [
+      "it is a duty upon Allah to please him",
+      "please him"
+     ]
+    ]
+   }
+  },
+  "evening-amsayna-mulk": {
+   "t": "We have entered the evening, and the dominion belongs to Allah",
+   "text": {
+    "h": "abudawud:5073",
+    "hx": [
+     [
+      "we have come to the evening",
+      "belongs to Allah"
+     ],
+     [
+      "Praise be to Allah; there is no god",
+      "who has no partner"
+     ],
+     [
+      "to him belongs the dominion",
+      "what comes after it."
+     ]
+    ]
+   },
+   "v": {
+    "text": "Entrusting your affairs to Allah at the close of the day, and asking Him for the good of the night.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "evening-niamah-shukr": {
+   "t": "Thanking Allah for His blessings in the evening",
+   "text": {
+    "empty": "The published English (Sunan Abi Dawud 5073) gives only the morning wording, and says the same is said in the evening. There is no separate published English for the evening wording. Not AI-translated."
+   },
+   "v": {
+    "h": "abudawud:5075",
+    "hx": [
+     [
+      "if anyone says the same in the evening",
+      "for the night"
+     ]
+    ]
+   }
+  },
+  "evening-kalimat-tammah": {
+   "t": "Seeking refuge in Allah's perfect words",
+   "text": {
+    "h": "muslim:6712",
+    "hx": [
+     [
+      "I seek refuge in the Perfect Word of Allah from the evil of what He created",
+      "He created"
+     ]
+    ]
+   },
+   "v": {
+    "h": "muslim:6712",
+    "hx": [
+     [
+      "it would not have done any harm to you",
+      "harm to you."
+     ]
+    ]
+   }
+  },
+  "evening-afiyah": {
+   "t": "Asking for pardon and well-being",
+   "text": {
+    "h": "ibnmajah:3607",
+    "hx": [
+     [
+      "O Allah, I ask You for forgiveness and well-being in this world",
+      "calm my fears"
+     ]
+    ]
+   },
+   "v": {
+    "h": "abudawud:5076",
+    "hx": [
+     [
+      "never failed to utter these supplications",
+      "in the morning"
+     ]
+    ]
+   }
+  },
+  "evening-ya-hayyu-qayyum": {
+   "t": "Calling on Allah's mercy for help",
+   "text": {
+    "empty": "This full wording is narrated by al-Hakim and by an-Nasa'i in al-Sunan al-Kubra, which have no published English on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/5bb30ef9-a089-59a2-ad61-73bf6262127b",
+     "book": "al-Shawkani, Tuhfat al-Dhakirin",
+     "ref": "1/107",
+     "note": "Found on Qaf: narrated by an-Nasa'i and al-Hakim, who graded it sahih."
+    }
+   },
+   "v": {
+    "text": "The Prophet ﷺ advised Fatimah, may Allah be pleased with her, to say it morning and evening.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "prayer-istighfar-salam": {
+   "t": "Seeking forgiveness and peace after the salam",
+   "text": {
+    "h": "muslim:1233",
+    "hx": [
+     [
+      "He begged forgiveness three times",
+      "Glory and Honour"
+     ]
+    ]
+   },
+   "v": {
+    "text": "The first thing the Prophet ﷺ used to say when he finished his prayer.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "prayer-aenni-ala-dhikrik": {
+   "t": "Help in remembering and thanking Allah",
+   "text": {
+    "h": "abudawud:1523",
+    "hx": [
+     [
+      "O Allah, help me in remembering You",
+      "worshipping You well"
+     ]
+    ]
+   },
+   "v": {
+    "h": "abudawud:1523",
+    "hx": [
+     [
+      "Never leave to recite this supplication",
+      "after every (prescribed) prayer"
+     ]
+    ]
+   }
+  },
+  "prayer-tahlil": {
+   "t": "Declaring Allah's oneness after prayer",
+   "text": {
+    "h": "bukhari:824",
+    "hx": [
+     [
+      "There is no Deity but Allah",
+      "benefit against You"
+     ]
+    ]
+   },
+   "v": {
+    "text": "Affirming that Allah alone is God, and that He alone gives and withholds.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "prayer-tasbih-tahmid-takbir": {
+   "t": "Glorifying, praising and magnifying Allah",
+   "text": {
+    "h": "bukhari:823",
+    "hx": [
+     [
+      "Say \"Subhana l-lah\"",
+      "\"Allahu Akbar\""
+     ]
+    ]
+   },
+   "v": {
+    "h": "muslim:1250",
+    "hx": [
+     [
+      "If anyone extols Allah after every prayer",
+      "foam of the sea."
+     ]
+    ]
+   }
+  },
+  "sleep-bismika-rabbi": {
+   "t": "On lying down to sleep",
+   "text": {
+    "h": "tirmidhi:3485",
+    "hx": [
+     [
+      "In Your Name, my Lord, I lay my side down",
+      "Your righteous worshipers"
+     ]
+    ],
+    "note": "The app cites al-Bukhari and Muslim; the English is from Jami' at-Tirmidhi 3401, the same dua narrated by Abu Hurairah."
+   },
+   "v": {
+    "text": "Entrusting your soul to Allah's keeping as you sleep.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "sleep-alhamdulillah-kafani": {
+   "t": "Praising Allah for sufficiency and shelter",
+   "text": {
+    "h": "muslim:6726",
+    "hx": [
+     [
+      "Praise is due to Allah Who fed us",
+      "none to provide shelter."
+     ]
+    ]
+   },
+   "v": {
+    "text": "Feeling the blessing of shelter and sufficiency before sleep.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "sleep-waking-up": {
+   "t": "On waking up",
+   "text": {
+    "h": "bukhari:6087",
+    "hx": [
+     [
+      "All the Praises are for Allah Who has made us alive",
+      "is the Resurrection"
+     ]
+    ]
+   },
+   "v": {
+    "text": "Opening the day by praising Allah for the blessing of life and renewed breath.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "home-leaving": {
+   "t": "On leaving home",
+   "text": {
+    "h": "abudawud:5097",
+    "hx": [
+     [
+      "In the name of Allah, I trust in Allah",
+      "but in Allah"
+     ]
+    ]
+   },
+   "v": {
+    "h": "abudawud:5097",
+    "hx": [
+     [
+      "the following will be said to him",
+      "go far from him"
+     ]
+    ]
+   }
+  },
+  "home-entering": {
+   "t": "On entering home",
+   "text": {
+    "h": "abudawud:5098",
+    "hx": [
+     [
+      "in the name of Allah we have entered",
+      "do we trust"
+     ]
+    ]
+   },
+   "v": {
+    "text": "Blessing comes into the home, and its people are protected by the remembrance of Allah.",
+    "note": "Our summary of the virtue; AI translation."
+   }
+  },
+  "dua-yunus": {
+   "t": "The dua of Dhun-Nun in distress",
+   "text": {
+    "q": "21:87",
+    "qx": [
+     [
+      "There is no deity except You",
+      "of the wrongdoers."
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3589",
+    "hx": [
+     [
+      "no Muslim man supplicates with it",
+      "responds to him."
+     ]
+    ]
+   }
+  },
+  "dua-hamm-huzn": {
+   "t": "Dua for relief from worry and grief",
+   "text": {
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/2538e1dc-1ad4-57c7-8b03-31d98fcf2c1a",
+     "book": "al-Haythami, Majma' al-Zawa'id",
+     "ref": "10/136, no. 17129",
+     "note": "Found on Qaf: narrated by Ahmad, Abu Ya'la, al-Bazzar and al-Tabarani."
+    }
+   },
+   "v": {
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/2538e1dc-1ad4-57c7-8b03-31d98fcf2c1a",
+     "book": "al-Haythami, Majma' al-Zawa'id",
+     "ref": "10/136, no. 17129",
+     "note": "Found on Qaf: narrated by Ahmad."
+    }
+   }
+  },
+  "dua-rabbana-atina": {
+   "t": "Among the most comprehensive duas of the Qur'an",
+   "text": {
+    "q": "2:201",
+    "qx": [
+     [
+      "Our Lord, give us in this world",
+      "of the Fire."
+     ]
+    ]
+   },
+   "v": {
+    "text": "It was the dua the Prophet ﷺ made most often, and it gathers the good of this world and the Hereafter.",
+    "note": "Our summary; that it was his most frequent dua is reported in Sahih al-Bukhari 6389. AI translation."
+   }
+  }
+ },
+ "dhikr": [
+  {
+   "text": {
+    "h": "muslim:6677",
+    "hx": [
+     [
+      "Hallowed be Allah, and all praise is due to Him",
+      "due to Him"
+     ]
+    ]
+   },
+   "v": {
+    "h": "bukhari:6166",
+    "hx": [
+     [
+      "Whoever says",
+      "foam of the sea."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "text": "O Allah, send blessings and peace upon our Prophet Muhammad.",
+    "note": "A common formula of blessings on the Prophet ﷺ; AI translation."
+   },
+   "v": {
+    "h": "muslim:814",
+    "hx": [
+     [
+      "He who blesses me once",
+      "ten times."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "tirmidhi:3685",
+    "hx": [
+     [
+      "There is no might or power except by Allah",
+      "by Allah"
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3685",
+    "hx": [
+     [
+      "it is a treasure from the treasures of Paradise",
+      "of Paradise"
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "muslim:990",
+    "hx": [
+     [
+      "I seek the forgiveness of Allah and return to Him",
+      "return to Him"
+     ]
+    ]
+   },
+   "v": {
+    "h": "ibnmajah:3554",
+    "hx": [
+     [
+      "Glad tidings to those who find",
+      "record of their deeds"
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "tirmidhi:3548",
+    "hx": [
+     [
+      "Glory is to Allah, the Magnificent, and with His Praise",
+      "with His Praise"
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3548",
+    "hx": [
+     [
+      "a date-palm tree is planted for him in Paradise",
+      "in Paradise"
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "q": "21:87",
+    "qx": [
+     [
+      "There is no deity except You",
+      "of the wrongdoers."
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3589",
+    "hx": [
+     [
+      "no Muslim man supplicates with it",
+      "responds to him."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "tirmidhi:3608",
+    "hx": [
+     [
+      "O Living, O Self-Sustaining Sustainer!",
+      "do I seek relief"
+     ]
+    ]
+   },
+   "v": {
+    "text": "The dua of the one in distress.",
+    "note": "Our summary; AI translation."
+   }
+  },
+  {
+   "text": {
+    "h": "tirmidhi:3467",
+    "hx": [
+     [
+      "All praise is due to Allah",
+      "to Allah"
+     ]
+    ]
+   },
+   "v": "{{H ibnmajah:3536|the best of supplication is|(praise is to Allah)}}; {{H muslim:440|al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale|fills the scale}}."
+  },
+  {
+   "text": {
+    "h": "tirmidhi:3473",
+    "hx": [
+     [
+      "I am pleased with Allah as (my) Lord",
+      "as (my) Prophet"
+     ]
+    ]
+   },
+   "v": {
+    "h": "tirmidhi:3473",
+    "hx": [
+     [
+      "it is a duty upon Allah to please him",
+      "please him"
+     ]
+    ]
+   }
+  }
+ ],
+ "inspirations": [
+  {
+   "text": {
+    "q": "14:7"
+   }
+  },
+  {
+   "text": {
+    "q": "2:152"
+   }
+  },
+  {
+   "text": {
+    "h": "muslim:7314",
+    "hx": [
+     [
+      "Strange are the ways of a believer",
+      "good for him in it."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this wording on sunnah.com; only its second sentence appears, in Jami' at-Tirmidhi 1955. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/d8d0cbff-8dc8-51cd-8ea1-2aa0b8d4dd34",
+     "book": "Ibn Kathir, Jami' al-Masanid wa al-Sunan",
+     "ref": "8/294, no. 10424",
+     "note": "Found on Qaf: narrated by Ahmad from al-Nu'man ibn Bashir."
+    }
+   }
+  },
+  {
+   "text": {
+    "q": "34:13",
+    "qx": [
+     [
+      "And few of My servants are grateful",
+      "are grateful."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "muslim:7246",
+    "hx": [
+     [
+      "Look at those who stand at a lower level",
+      "disparage Allah's favors."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "q": "16:53",
+    "qx": [
+     [
+      "And whatever you have of favor",
+      "from Allah."
+     ]
+    ]
+   }
+  },
+  {
+   "text": {
+    "h": "abudawud:1523",
+    "hx": [
+     [
+      "O Allah, help me in remembering You",
+      "worshipping You well"
+     ]
+    ]
+   }
+  }
+ ],
+ "extra": {
+  "tasbih-header": {
+   "text": {
+    "q": "13:28",
+    "qx": [
+     [
+      "Unquestionably, by the remembrance of Allah hearts are assured.",
+      "are assured."
+     ]
+    ]
+   }
+  }
+ },
+ "tips": {
+  "tip-1": {
+   "t": "When the heart agrees with the tongue",
+   "c": "The dhikr with the greatest effect is the one the heart and tongue agree on. Slow down as you say each dhikr and bring its meaning to mind, as if you were saying it to your Lord for the first time.",
+   "e": {
+    "q": "13:28",
+    "qx": [
+     [
+      "Unquestionably, by the remembrance of Allah hearts are assured.",
+      "are assured."
+     ]
+    ]
+   }
+  },
+  "tip-2": {
+   "t": "Dhikr is the planting of Paradise and the life of the soul",
+   "c": "Keep a few humble minutes at the start and end of your day that nothing crowds out. Dhikr is to the heart what water is to a fish: when it leaves it, it is unsettled.",
+   "e": {
+    "h": "bukhari:6168",
+    "hx": [
+     [
+      "The example of the one who celebrates",
+      "a dead one."
+     ]
+    ]
+   }
+  },
+  "tip-3": {
+   "t": "A little that lasts is better than a lot that stops",
+   "c": "If your time is short, do not drop your wird altogether. Read what you can of it with reflection and a present heart, for keeping it up brings closeness to Allah.",
+   "e": {
+    "h": "muslim:1722",
+    "hx": [
+     [
+      "The acts most pleasing to Allah",
+      "even if they are small."
+     ]
+    ],
+    "note": "The app cites al-Bukhari and Muslim; the English is from Sahih Muslim 783b."
+   }
+  },
+  "tip-4": {
+   "t": "Linking dhikr to feeling the blessings",
+   "c": "When you say «O Allah, whatever blessing I have this morning is from You alone», bring to mind one specific blessing, such as health, Allah's covering or faith, so that dhikr and reflection come together.",
+   "e": {
+    "q": "2:152"
+   }
+  },
+  "tip-5": {
+   "t": "Dhikr is a fortress against worry and heedlessness",
+   "c": "The daily adhkar are not just words repeated; they are a shield that protects the heart from anxiety and renews your trust in Allah every morning and evening.",
+   "e": {
+    "h": "tirmidhi:3459",
+    "hx": [
+     [
+      "Let not your tongue cease",
+      "remembrance of Allah."
+     ]
+    ]
+   }
+  },
+  "tip-6": {
+   "t": "Reflection is the key to humility",
+   "c": "Pause for a few seconds between one dhikr and the next, and reflect on the names of Allah in it (the Ever-Living, the Sustainer, the Hearing, the Knowing). Knowing Allah fills the heart with tranquillity and certainty.",
+   "e": {
+    "q": "7:205",
+    "qx": [
+     [
+      "And remember your Lord within yourself",
+      "in fear"
+     ]
+    ]
+   }
+  },
+  "tip-7": {
+   "t": "Ending the prayers with unhurried dhikr",
+   "c": "Do not hurry away as soon as you finish the prayer with the salam. Minutes of glorifying and praising Allah after the prayer, with reflection, make your prayer's effect last through the rest of your day.",
+   "e": {
+    "q": "4:103",
+    "qx": [
+     [
+      "And when you have completed the prayer",
+      "on your sides."
+     ]
+    ]
+   }
+  }
+ }
+}

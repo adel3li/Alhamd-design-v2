@@ -1,0 +1,1373 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/nasl-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_022": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Mother",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Mother",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "She carried you in weakness upon weakness… and she still carries you in her dua, even when you do not know.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The Qur'an described no hardship the way it described a mother's pregnancy: “weakness upon weakness”, weakness riding on weakness, growing every day. Then came the command, “Be grateful to Me and to your parents”, in a single verse, so He joined her right to His own. And when the Prophet ﷺ was asked who most deserves good companionship, he said it three times before mentioning anyone else. If your mother is alive, you hold a treasure others wish for with their tears… so do not put it off.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“My Lord, forgive me and my parents”, “have mercy upon them as they brought me up [when I was] small.” And reward them on my behalf with the best of rewards.",
+    "translation": "AI",
+    "cite": [
+     2,
+     3
+    ],
+    "note": "Joins wording from Qur'an 71:28 and 17:24 (Saheeh International) with words of our own; the last sentence is an AI translation."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one thing your mother did for you that you have not yet thanked her for… and when will you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a breath… and bring to mind your mother's face.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your phone ringing now with news of her… and the voice you keep putting off calling becoming a memory.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "The door of her house no longer waiting for you… and her dua that guarded you behind your back… stopped.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… if she is alive, she is one call away, and the middle gate of Paradise is still open. And if she has passed away, honouring her has not ended: dua, charity, and keeping ties with those she loved.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for my mother… “My Lord, have mercy upon them as they brought me up [when I was] small.\"”",
+     "translation": "AI",
+     "cite": [
+      3
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents",
+    "ref": "Luqman 31:14",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: A man came to Allah's Messenger (ﷺ) and said, \"O Allah's Messenger (ﷺ)! Who is more entitled to be treated with the best companionship by me?\" The Prophet (ﷺ) said, \"Your mother.\" The man said. \"Who is next?\" The Prophet said, \"Your mother.\" The man further said, \"Who is next?\" The Prophet (ﷺ) said, \"Your mother.\" The man asked for the fourth time, \"Who is next?\" The Prophet (ﷺ) said, \"Your father. \"",
+    "source": "Sahih al-Bukhari 5971",
+    "translation": "Muhsin Khan",
+    "cite": [
+     4
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah joined gratitude to parents with gratitude to Him; so whoever does not thank his mother, who carried him in weakness upon weakness, has not thanked Allah as He deserves.",
+    "attribution": "Drawn from the words of the exegetes (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_023": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Father",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Father",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A man who spent his life building for you what he never found himself… and rarely heard you say: thank you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "In the verse of al-Isra', good treatment of parents comes straight after the oneness of Allah, in a single divine decree; so see where Allah placed this right. And the Prophet ﷺ said: “The father is the middle gate to Paradise”. A whole gate of Paradise hangs on your honouring a man who perhaps asks nothing of you except that you sit with him a little. A father does not say «I love you» often… because he said it with his whole life.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, forgive our fathers and raise their ranks, and help us to honour them in life and after death.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one moment in which you saw your father's effort for you… and what will you do for him this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and bring to mind your father's hand… rough from working for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the chair he sits in now empty… and you never again hearing his usual question about you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Everything you wanted to tell him and put off… everything you wanted to repay him for his effort… its door closed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the middle gate of Paradise is still standing. A kind word, a call, a kiss on his head: all of it is possible today.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for my father… O Allah, reward him on my behalf with the best You have ever rewarded a father for his child.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And your Lord has decreed that you not worship except Him, and to parents, good treatment.",
+    "ref": "Al-Israa 17:23",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     6
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu 'Abdur-Rahman As-Sulami narrated from Abu Ad Darda'.: He said that a man came and said : \"I have a wife whom my mother has ordered me to divorce.\" So Abu Ad-Darda said: \" I heard the Messenger of Allah saying: 'The father is the middle gate to Paradise. So if you wish, then neglect that door, or protect it.'\"",
+    "source": "Jami' at-Tirmidhi 1900",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A father's love for his child does not need words; it is in the toil of his hands, the effort of his years, and his long silence that carries worry away from you.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_024": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Spouse and a Home",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Married life",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Allah created for you, from your own kind, someone in whom you find tranquillity… and tranquillity cannot be bought.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Reflect that Allah called marriage a sign, in the ranks of the creation of the heavens and the difference of tongues. And affection and mercy between spouses are something He directly “placed”, not a human making: two strange hearts that a contract brings together, so they become the closest of creation to one another. And part of understanding gratitude here is to thank for the blessing while it is present, not to know its worth when it has become memories told about it.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, bless us in our families, bring our hearts together, and fill our homes with Your remembrance.",
+    "translation": "AI",
+    "note": "Echoes a prophetic dua (Sunan Abi Dawud 969); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one quality in your life partner that you praise Allah for… and when did you last tell them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and bring to mind the one who shares your home and your life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the house without them… the chair opposite empty, and the story you used to tell at the end of the day finding no one to hear it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You fall ill and no hand reaches for you… you are happy and no eye is happy with you… and silence fills the house.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… they are here, with their faults and their virtues, a sign of Allah's that He made affection and mercy for you. And long companionship makes the eye forget what it is used to seeing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has given me a home of tranquillity… “Our Lord, grant us from among our wives and offspring comfort to our eyes”.",
+     "translation": "AI",
+     "cite": [
+      8
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And of His signs is that He created for you from yourselves mates that you may find tranquillity in them; and He placed between you affection and mercy.",
+    "ref": "Ar-Room 30:21",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated 'Aishah: that the Messenger of Allah (ﷺ) said: \"The best of you is the best to his wives, and I am the best of you to my wives, and when your companion dies, leave him alone.\"",
+    "source": "Jami' at-Tirmidhi 3895",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     9
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah placed affection and mercy between spouses with no prior acquaintance or kinship; and this is among the most wondrous of His signs in hearts.",
+    "attribution": "Drawn from the words of the exegetes (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_025": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Children",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Children",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small laugh in your home… that some people wish for with everything they own.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah called them an adornment of the life of this world, and an adornment is thanked for, not worshipped; the same verse directs the heart: “But the enduring good deeds are better”. And the greatest thing in the blessing of a child is that it is a blessing that continues after your death: a righteous child who raises his hands, and his dua reaches you in your grave. So raising them today is not a burden… it is your only investment that never stops.",
+    "translation": "AI",
+    "cite": [
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.” And make them a comfort to our eyes, and “make us an example for the righteous.”",
+    "translation": "AI",
+    "cite": [
+     8,
+     11
+    ],
+    "note": "Joins wording from Qur'an 3:38 and 25:74 (Saheeh International) with words of our own."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one moment with your child this week when you stopped and said inwardly: Alhamdulillah.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and bring to mind the faces of your children, or those who hold their place in your heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the house without their noise… the toys in their places, not moving, and the rooms tidy in a lonely way.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No small hand holding yours… no voice calling you by the name you love most… and remember that some people stand at the door of dua for years for this.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… they are around you, growing every day, and their noise that tires you is the very life that fills your home.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: “Praise to Allah, who has granted to me in old age” those who are the comfort of my eyes… My Lord, make them among the righteous.",
+     "translation": "AI",
+     "cite": [
+      12
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Wealth and children are [but] adornment of the worldly life. But the enduring good deeds are better to your Lord for reward and better for [one's] hope.",
+    "ref": "Al-Kahf 18:46",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira (Allah be pleased with him) reported Allah's Messenger (ﷺ) as saying: When a man dies, his acts come to an end, but three, recurring charity, or knowledge (by which people) benefit, or a pious son, who prays for him (for the deceased).",
+    "source": "Sahih Muslim 1631",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A righteous child is the plant of your hand that waters you after your death; so plant it well today.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_026": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Kinship",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ties of kinship",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A web of hearts you were born connected to… you did not choose it, Allah chose it for you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "In the first verse of Surat an-Nisa', Allah joined fearing Him with the ties of the womb in one context, making the cutting of ties something to beware of as sins are avoided. Then the Prophet ﷺ linked abundant provision and a lasting legacy to keeping ties: an act of worship whose reward comes early in this world before the next. One phone call this week to a relative you have drifted from… may weigh more on your scale than much of what you think great.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make us among those who keep ties, not those who cut them, and gather us with our families in this world and in Your Paradise in the next.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which relative have you been away from for a long time? Decide when you will contact them.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and bring to mind your family: your brothers and sisters, your uncles and aunts.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you were alone in this world… no brother to support you, no aunt to ask about you, and no grandparents' house to bring everyone together.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "In your joy no one celebrates with you… in your calamity there is no shoulder to cry on… and Eid passes like any other day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… you have family and kin, even if disagreements sometimes spoil it; the one who keeps ties is not the one who merely returns them, but the one who keeps them when they are cut.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me family and kin… O Allah, help me keep ties with them even if they cut them.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And fear Allah, through whom you ask one another, and the wombs. Indeed Allah is ever, over you, an Observer.",
+    "ref": "An-Nisaa 4:1",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas bin Malik: Allah 's Apostle said, \"Whoever loves that he be granted more wealth and that his lease of life be prolonged then he should keep good relations with his Kith and kin.\"",
+    "source": "Sahih al-Bukhari 5986",
+    "translation": "Muhsin Khan",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The womb hangs from the Throne, saying: whoever keeps me, Allah keeps him, and whoever cuts me, Allah cuts him off. What matter could be greater than this?",
+    "attribution": "An allusion to an agreed-upon hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_027": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Good Companions",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Good company",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A friend who reminds you of Allah when you forget… a treasure walking on two feet.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Every friendship on earth turns into enmity on the Day of Resurrection… except one: “except for the righteous”. The companion who guides you to Allah is the only one whose bond with you continues after death; indeed the believers will intercede that Day for their brothers. And the Prophet's ﷺ example is precise: “The one who is carrying musk will either give you some perfume as a present, or you will buy some from him, or you will get a good smell from him”. So even simply being near the righteous is a gain.",
+    "translation": "AI",
+    "cite": [
+     16,
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, grant us good companions who guide us to You, make us among those who love one another for Your sake, and shade us in Your shade on the Day when there is no shade but Yours.",
+    "translation": "AI",
+    "note": "Echoes the hadith of the seven whom Allah will shade (Sahih al-Bukhari 660); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who is the friend who brought you closer to Allah? Tell them today of their effect on you.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and bring to mind the face of the righteous friend closest to your heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your path without a companion… happy alone, stumbling alone, and no one telling you: fear Allah, when you lean away.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "And when you grow slack in obedience no hand pulls you to the mosque… and when a worry strikes you, you look for someone to listen and find no one.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… whoever Allah has given a companion who guides him to good has been given one of the treasures of this world. And only the friendship of the God-fearing remains on the Day of Resurrection.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me company that helps me towards Him… O Allah, gather us with them in Your Paradise as You gathered us in obeying You.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Close friends, that Day, will be enemies to each other, except for the righteous",
+    "ref": "Az-Zukhruf 43:67",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Musa reported Allah's Messenger (ﷺ) as saying: The similitude of good company and that of bad company is that of the owner of musk and of the one (iron-smith) blowing bellows, and the owner of musk would either offer you free of charge or you would buy it from him or you would. smell its pleasant odour, and so far as one who blows the. bellows is concerned, he would either burn your clothes or you shall have to smell its repugnant smell.",
+    "source": "Sahih Muslim 2628",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "True brothers are a provision for this world and the next; they remind you when you are heedless, and help you when you remember.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_079": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Neighbour",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Neighbour",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Someone who lives near you whose company you enjoy, from whom you are safe so you feel at ease, who shares your joys and stands with you in hardship… family that kinship did not give you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “the near neighbor, the neighbor farther away”, joining good treatment of him with worshipping Him and honouring parents. And the Prophet ﷺ was enjoined about him so much that he thought he would make him an heir. Reflect that a righteous neighbour is part of a person's happiness; through him he feels safe for himself and his family, and finds help close by in time of need. That Allah makes your neighbourhood safety and not fear is a blessing that touches your peace in your most private place: your home.",
+    "translation": "AI",
+    "cite": [
+     19
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You gave us righteous neighbours. O Allah, protect us from the evil of a bad neighbour, and make us the best neighbours to those near us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a neighbour who had a good effect on your life. Have you thanked Allah for them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a neighbour who helped you one day, or whose presence in your neighbourhood comforted you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if your neighbourhood were fear and not safety… a neighbour whose harm you dread, and no one to turn to in need, lonely among people.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Houses side by side and hearts far apart… no safety with the neighbour, no help from him, no comfort in his nearness… a strangeness in your very own home.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: you have neighbours you are safe from, with whom you find help and comfort, a blessing Allah and His Messenger enjoined.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me neighbours I am safe from and whose nearness comforts me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Worship Allah and associate nothing with Him, and to parents do good, and to relatives, orphans, the needy, the near neighbor, the neighbor farther away, the companion at your side, the traveler, and those whom your right hands possess. Indeed, Allah does not like those who are self-deluding and boastful.",
+    "ref": "An-Nisaa 4:36",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrates Ibn `Umar: Allah' Apostle said, Gabriel kept on recommending me about treating the neighbors in a kind and polite manner, so much so that I thought that he would order (me) to make them (my) heirs.\"",
+    "source": "Sahih al-Bukhari 6015",
+    "translation": "Muhsin Khan",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Part of a person's happiness is a righteous neighbour, and part of his misery is a bad neighbour; and Gabriel kept enjoining the neighbour until it was thought he would make him an heir.",
+    "attribution": "An allusion to a hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_080": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Teacher",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Teacher",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The one who brought knowledge to you and took you out of the darkness of ignorance into the light of knowing; everything you know today began with a teacher who taught you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said, relating Moses's words to al-Khidr: \"May I follow you on [the condition] that you teach me from what you have been taught of sound judgement?\" Even a prophet whom Allah spoke to sought to learn. Reflect that knowledge is inherited from generation to generation through teachers, so no one starts from zero. Whoever taught you a letter or opened a door of good for you has a favour on you worth remembering. The blessing of a teacher is doubled: knowledge that benefits, and reward that keeps flowing for the one who taught it.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You sent us those who teach us. O Allah, reward our teachers with good, and increase us in knowledge that benefits us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a teacher or mentor who changed the course of your life. What did you learn from them? And have you made dua for them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a teacher or mentor who opened a door of knowledge for you and changed something in you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine there had been no one in your life to teach you… you could not read or write, knew neither your religion nor your world, groping in total ignorance.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A mind born empty and staying empty… no one passing on to it the experience of those before, so it starts from zero and dies in ignorance.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: all the knowledge in your chest reached you through a chain of teachers, who carried to you what they learned, and shortened life for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who sent me someone to teach me, and brought me out of ignorance through knowledge.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Moses said to him, \"May I follow you on [the condition] that you teach me from what you have been taught of sound judgement?\"",
+    "ref": "Al-Kahf 18:66",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It has been narrated on the authority of Abu Mas'ud al-Ansari who said: A man came to the Messenger of Allah (ﷺ) and said: My riding beast has been killed, so give me some animal to ride upon. He (the Holy Prophet) said: I have none with me. A man said: Messenger of Allah, I can guide him to one who will provide him with a riding beast. The Messenger of Allah (ﷺ) said: One who guides to something good has a reward similar to that of its doer.",
+    "source": "Sahih Muslim 1893a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     22
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "My Lord, increase me in knowledge.\"",
+    "ref": "Taa-Haa 20:114",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The teacher's right over the student is great; whoever taught you a letter has a favour on you that requires courtesy and loyalty.",
+    "attribution": "Reported from the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_081": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Forgiveness Between People",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Forgiving others",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That people pardon you when you make a mistake, and that you find a heart able to forgive when you are wronged… a relief that puts out the fire of enmities.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “but whoever pardons and makes reconciliation - his reward is [due] from Allah.” He made the reward of the one who pardons due from Himself, and this is the height of honour. Reflect that forgiveness is a blessing for the one who forgives before the one forgiven; it frees the heart from the prison of resentment, and puts out the fire of enmity. “and let them pardon and overlook. Would you not like that Allah should forgive you?” That Allah placed forgiveness in people, and the ability to forgive in your heart, is a blessing that protects your inner peace.",
+    "translation": "AI",
+    "cite": [
+     24,
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You placed rest and reward in forgiveness. O Allah, make us among those who pardon so that You pardon them, and purify our hearts of grudges.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a time you forgave someone who wronged you. How did your heart feel afterwards?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a time someone forgave you, how your chest lightened and the load was lifted.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without forgiveness… every mistake unforgivable, every slip pursuing you forever, and hearts carrying grudges without end.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Enmities that never die down, and a heart heavy with resentment that never calms… a life eaten up by quarrels, and a rest that is never reached.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah has pardoned you much, people have pardoned you, and He gave you a heart able to forgive and so find rest.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who placed rest and reward in forgiveness, and taught us to pardon as we love to be pardoned.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the retribution for an evil act is an evil one like it, but whoever pardons and makes reconciliation - his reward is [due] from Allah. Indeed, He does not like wrongdoers.",
+    "ref": "Ash-Shura 42:40",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: Charity does not decrease wealth, no one forgives another except that Allah increases his honor, and no one humbles himself for the sake of Allah except that Allah raises his status.",
+    "source": "Sahih Muslim 2588",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah does not increase a servant through forgiveness except in honour; forgiveness raises its owner and does not lower him, and rests his heart from the weight of grudges.",
+    "attribution": "An allusion to a hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_082": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Cooperation",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Cooperation",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Hands working together so loads become lighter; you do not carry alone, people help you and you help them, so what one person cannot do gets done.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “And cooperate in righteousness and piety”, a command that builds societies. Reflect that Allah did not create you self-sufficient, but needing others and needed by others, so that people show mercy to one another and complete one another. “The believing men and believing women are allies of one another.” That Allah placed in people help that lightens your load is a blessing whose worth shows when you look at someone alone carrying his worry with no support.",
+    "translation": "AI",
+    "cite": [
+     27,
+     28
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You made us help one another. O Allah, make us a help to our brothers in righteousness, and grant us those who help us in good.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a task you could not have done alone, which people helped you with. Reflect on the blessing of cooperation in it.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a hand that reached out to help you one day, and carried with you what was too heavy for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if everyone lived for himself and helped no one… you carry everything alone, and are left in your need with no helper.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A society of isolated islands, each toiling alone and falling alone… a load that cannot be borne, and a life weighed down by its burdens.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: around you are those who help you and contribute with you; you share burdens so they lighten, and efforts complement one another so great things are done.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made us help one another, and enabled us to cooperate in good.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O you who have believed, do not violate the rites of Allah or [the sanctity of] the sacred month or [neglect the marking of] the sacrificial animals and garlanding [them] or [violate the safety of] those coming to the Sacred House seeking bounty from their Lord and [His] approval. But when you come out of ihram, then [you may] hunt. And do not let the hatred of a people for having obstructed you from al-Masjid al-Haram lead you to transgress. And cooperate in righteousness and piety, but do not cooperate in sin and aggression. And fear Allah; indeed, Allah is severe in penalty.",
+    "ref": "Al-Maaida 5:2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     27
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Musa: The Prophet (ﷺ) said, \"A faithful believer to a faithful believer is like the bricks of a wall, enforcing each other.\" While (saying that) the Prophet (ﷺ) clasped his hands, by interlacing his fingers.",
+    "source": "Sahih al-Bukhari 481",
+    "translation": "Muhsin Khan",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah created people differing and needing one another, so that the order of civilisation is upheld by them through cooperation and mercy.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_083": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Those Who Pray for You in Your Absence",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Those who pray for you",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Hearts that mention you with good without your knowing, praying for you in private, so good is driven to you from where you do not expect… a dua raised in your absence.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said, relating the words of the believers: \"Our Lord, forgive us and our brothers who preceded us in faith, a dua for brothers in their absence. And in the hadith, a person's dua for his brother in his absence is answered. Reflect that you are surrounded by duas you do not see: from your parents, your brothers, and those you have been good to. These duas are a hidden blessing around you, and what protects you most may be a dua you never heard.",
+    "translation": "AI",
+    "cite": [
+     30
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every dua raised for me in my absence. O Allah, forgive those who prayed for me, and make me among those who pray for their brothers in their absence.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you think prays for you in your absence? And when did you last pray for someone in their absence?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember that a mother, a father or a brother may be praying for you right now without your knowing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if there were no heart on earth praying for you… no mother asking Allah to protect you, no friend seeking forgiveness for you, facing the world with no dua to support you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Loneliness in the unseen… no tongue repeating your name before Allah, no heart raising a need for you… a hidden help gone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: how many duas were raised for you in your absence and you were protected by them, and how much good Allah drove to you by the dua of someone who loves you that you do not know of.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me those who pray for me in my absence, and protected me by duas I do not know.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And [there is a share for] those who came after them, saying, \"Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.\"",
+    "ref": "Al-Hashr 59:10",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     30
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "The supplication of a Muslim for his brother at his back (in his absence) is responded so long as he makes a supplica- tion for blessings for his brother and the commissioned Angel says: Amen, and says: May it be for you too",
+    "source": "Sahih Muslim 6929",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     31
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A person's dua for his brother in his absence is answered; at his head is an angel who, whenever he prays good for him, says: Amen, and for you the same.",
+    "attribution": "An allusion to an authentic hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_128": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Brothers and Sisters",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Siblings",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A brother who strengthens your back, and a sister who keeps your secret; they knew you small and stayed with you grown.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "When Moses was given the greatest task, he asked for neither wealth nor soldiers, but for his brother: “And appoint for me a minister from my family - Aaron, my brother. Increase through him my strength”. A brother is a support in hardship and a help in good. Reflect how Allah answered Moses, and how you could be a support to your siblings as Aaron was.",
+    "translation": "AI",
+    "cite": [
+     32
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for my brothers and sisters. O Allah, bring our hearts together in obeying You, and make each of us a support for the other.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what does your brother or sister need from you these days? And how will you be a support to them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the face of a brother or sister of yours, or someone who was like a sibling to you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you grew up alone… no one sharing your childhood memories, and no one knowing your family home as you know it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hardships pass over you with no one standing beside you who carries your name and your blood… and loneliness grows as you grow.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: when Moses, peace be upon him, was charged with the message, he asked his Lord to make his brother Aaron a minister to strengthen him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me someone to strengthen me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And appoint for me a minister from my family - Aaron, my brother. Increase through him my strength",
+    "ref": "Taa-Haa 20:29–31",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     32
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated 'Aishah: that the Messenger of Allah (ﷺ) said: \"The best of you is the best to his wives, and I am the best of you to my wives, and when your companion dies, leave him alone.\"",
+    "source": "Jami' at-Tirmidhi 3895",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     9
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And he asked that it be from his family, because that is a kind of dutifulness, and a person's relatives are most deserving of his dutifulness.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     33
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 31:14 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Luqman 31:14",
+   "url": "https://quran.com/31/14"
+  },
+  {
+   "n": 2,
+   "verifies": "Qur'an 71:28 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Nooh 71:28",
+   "url": "https://quran.com/71/28"
+  },
+  {
+   "n": 3,
+   "verifies": "Qur'an 17:24 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Israa 17:24",
+   "url": "https://quran.com/17/24"
+  },
+  {
+   "n": 4,
+   "verifies": "Hadith «جاء رجلٌ فقال: يا رسول…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5971 (sunnah.com); Book 78, Hadith 2",
+   "url": "https://sunnah.com/bukhari:5971",
+   "note": "Arabic matched in part in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)); the app's wording differs. English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 1900 (sunnah.com); Book 27, Hadith 4",
+   "url": "https://sunnah.com/tirmidhi:1900",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 17:23",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Israa 17:23",
+   "url": "https://quran.com/17/23",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 30:21 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Room 30:21",
+   "url": "https://quran.com/30/21"
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 25:74 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Furqaan 25:74",
+   "url": "https://quran.com/25/74"
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith «خيرُكم خيرُكم لأهلِه، وأنا خيرُكم…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3895 (sunnah.com); Book 49, Hadith 295",
+   "url": "https://sunnah.com/tirmidhi:3895",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 18:46 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:46",
+   "url": "https://quran.com/18/46"
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 3:38 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:38",
+   "url": "https://quran.com/3/38"
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 14:39 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ibrahim 14:39",
+   "url": "https://quran.com/14/39"
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith «إذا مات الإنسانُ انقطعَ عنه…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1631 (sunnah.com); Book 25, Hadith 20",
+   "url": "https://sunnah.com/muslim:1631",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 4:1",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:1",
+   "url": "https://quran.com/4/1",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «من أحبَّ أن يُبسَطَ له…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5986 (sunnah.com); Book 78, Hadith 17",
+   "url": "https://sunnah.com/bukhari:5986",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 43:67 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Az-Zukhruf 43:67",
+   "url": "https://quran.com/43/67"
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5534 (sunnah.com); Book 72, Hadith 59",
+   "url": "https://sunnah.com/bukhari:5534",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «مَثَلُ الجليسِ الصالحِ والجليسِ السوءِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2628 (sunnah.com); Book 45, Hadith 189",
+   "url": "https://sunnah.com/muslim:2628",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 4:36 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:36",
+   "url": "https://quran.com/4/36"
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «مَا زَالَ جِبْرِيلُ يُوصِينِي بِالْجَارِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6015 (sunnah.com); Book 78, Hadith 46",
+   "url": "https://sunnah.com/bukhari:6015",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 18:66 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:66",
+   "url": "https://quran.com/18/66"
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1893a (sunnah.com); Book 33, Hadith 195",
+   "url": "https://sunnah.com/muslim:1893a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 20:114",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:114",
+   "url": "https://quran.com/20/114",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 42:40 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shura 42:40",
+   "url": "https://quran.com/42/40"
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 24:22 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Noor 24:22",
+   "url": "https://quran.com/24/22"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2588 (sunnah.com); Book 45, Hadith 90",
+   "url": "https://sunnah.com/muslim:2588",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 27,
+   "verifies": "Qur'an 5:2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Maaida 5:2",
+   "url": "https://quran.com/5/2"
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 9:71 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Tawba 9:71",
+   "url": "https://quran.com/9/71"
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «إِنَّ الْمُؤْمِنَ لِلْمُؤْمِنِ كَالْبُنْيَانِ، يَشُدُّ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 481 (sunnah.com); Book 8, Hadith 128",
+   "url": "https://sunnah.com/bukhari:481",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "Qur'an 59:10 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hashr 59:10",
+   "url": "https://quran.com/59/10"
+  },
+  {
+   "n": 31,
+   "verifies": "Hadith «دَعْوَةُ الْمَرْءِ الْمُسْلِمِ لأَخِيهِ بِظَهْرِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 6929 (sunnah.com); Book 0, Hadith 0",
+   "url": "https://sunnah.com/muslim:6929",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 32,
+   "verifies": "Qur'an 20:29–31 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:29–31",
+   "url": "https://quran.com/20/29-31"
+  },
+  {
+   "n": 33,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 20:29",
+   "url": "https://quran.com/20:29/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+export const categories = {
+  all: 'All',
+  deen: 'Blessings of faith',
+  nafs: 'Blessings of life and self',
+  nasl: 'Blessings of family',
+  rizq: 'Blessings of provision',
+  afiyah: 'Blessings of health',
+  aql: 'Blessings of the mind',
+  amn: 'Blessings of safety',
+  mal: 'Blessings of wealth',
+  kawn: 'Blessings of creation',
+  wijdan: 'Blessings of the heart'
+};
+
+export const journal = {
+  title: 'Gratitude Journal',
+  personalTitle: 'My Blessings',
+  subtitle: 'Everything you have praised Allah for, in one place.',
+  personalSubtitle: 'Blessings from your own life that you wrote down to feel their worth.',
+  segmentJournal: 'Gratitude Journal',
+  segmentPersonal: 'My Blessings ({{count, num}})',
+  nextMonth: 'Next month',
+  previousMonth: 'Previous month',
+  searchPlaceholder: 'Search your reflections...',
+  newEntryButton: 'Write a new reflection in your journal',
+  newEntryTitle: 'New reflection',
+  titlePlaceholder: 'Blessing title (default: {{title}})',
+  textPlaceholder: 'Write the praise and gratitude you felt...',
+  saveEntry: 'Save reflection',
+  emptyTitle: 'Your journal is still empty...',
+  emptyBody: 'Start with today’s blessing, feel its effect, and write your praise to keep it here.',
+  entryChip: '<t>{{title}}</t>',
+  confirmDeleteEntry: 'Delete this reflection from your journal?',
+  deleteEntry: 'Delete reflection',
+  addPersonal: 'Write a new blessing',
+  personalEmptyTitle: 'You have not written any personal blessings yet',
+  personalEmptyBody: 'Tap the button above to write a blessing of your own and answer the three reflection questions.',
+  unfavorite: 'Remove from favourites',
+  favorite: 'Add to favourites',
+  confirmDeletePersonal: 'Delete this blessing?',
+  promptLastFelt: 'When did you last feel it?',
+  promptIfGone: 'If this blessing were gone... what would change?',
+  promptPraiseNow: 'What do you praise Allah for now?',
+  addedAt: 'Added at {{time}}'
+};
+
+export const compose = {
+  title: 'New blessing',
+  subtitle: 'My Blessings: write down a blessing of your own and feel its worth.',
+  what: 'What is the blessing?',
+  whatPlaceholder: 'Example: the sound of rain on my window',
+  q1: 'When did you last feel this blessing?',
+  q2: 'Imagine a whole week without this blessing… what would change?',
+  q3: 'In your own words: what do you praise Allah for right now?',
+  answerPlaceholder: 'Write your reflection here...',
+  section: 'My Blessings',
+  intro: 'Write down a blessing of your own, and feel its worth.',
+  errorNoTitle: 'Please write the name of the blessing first',
+  categoryLabel: 'Category (optional):',
+  saveBlessing: 'Save blessing'
+};

@@ -1,0 +1,1289 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/rizq-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_016": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Food",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Food",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Allah commanded you to look at your plate… because on that plate is a long story He arranged for you before you were hungry.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "A clear Qur'anic command: “Then let mankind look at his food”. Not a look of appetite, but a look of reflection. Then the verses lay out the story: water poured from the sky, earth split open, grain made to grow… a chain of arrangement that began before you were born, so that the morsel would reach your hand still warm. Whoever looks with this look never raises a morsel to his mouth without raising praise with it.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“All praise is due to Allah who fed me this and granted it as provision to me, without any effort from me nor power”.",
+    "translation": "AI",
+    "cite": [
+     2
+    ],
+    "note": "A prophetic dua after eating (Jami' at-Tirmidhi 3458), in its published English."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: at your next meal, follow one ingredient on your plate… where did its journey begin before it reached you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a breath… and remember the last meal you ate.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine food had become scarce… you open your home and find nothing, you go out to the market and the shelves are empty.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hunger is like no other pain… it eats up thought, takes away dignity, and makes a dry morsel a dream.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… in your home right now is today's food and more, and you choose what to eat; the choice itself is a luxury millions do not have.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: “Praise is due to Allah Who fed us, provided us drink, sufficed us and provided us with shelter, for many a people there is none to suffice and none to provide shelter.”",
+     "translation": "AI",
+     "cite": [
+      3
+     ],
+     "note": "Quotes a prophetic dua for bedtime (Sahih Muslim 2715) in its published English."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Then let mankind look at his food -",
+    "ref": "Abasa 80:24",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Sahl bin Mu`adh bin Anas narrated from his father that: The Messenger of Allah (ﷺ) said: “Whoever eats food and then says: ‘All praise is due to Allah who fed me this and granted it as provision to me, without any effort from me nor power, (Al-ḥamdulillāh, alladhī aṭ`amanī hādha wa razaqanīhi min ghairi ḥawlin minnī, wa lā quwwatin)’ his past sins shall be forgiven.”",
+    "source": "Jami' at-Tirmidhi 3458",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Look how many hands worked, how many clouds rained and how much earth grew, until the morsel reached your mouth; every morsel is a procession of blessings.",
+    "attribution": "al-Ghazali, Ihya' 'Ulum al-Din (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_028": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Provision",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Provision",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Your provision was written before you were born… it pursues you as your appointed time pursues you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah has pledged the provision of every creature on earth, from the whale at the bottom of the sea to the ant in its hole; would He forget you, when He has honoured you above much of His creation? Consider your own story: how many times did ways close in on you and then open from where you did not expect? Worry about provision is a whisper cured by reviewing your history with Allah… He has never let you go hungry, and never abandoned you.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, suffice us with what You have made lawful against what You have made unlawful, make us independent by Your grace of all besides You, and bless us in what You have provided us.",
+    "translation": "AI",
+    "note": "Adapted (plural, with an added line) from a prophetic dua (Jami' at-Tirmidhi 3563); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one time provision came to you through a door you never thought of… tell it to yourself.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and remember that today you ate, you dressed, and you found what was enough for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the doors of provision closed in your face… every door you knock on turns you away, and every effort comes back to nothing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Worry about tomorrow eats up your night… asking people breaks your back… and your children's food has become a mountain.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… from the day you were born to this moment, your provision has not been cut off for a single day. The One who provided for you yesterday without any power of yours… is the same Lord of tomorrow.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who provided for me from where I did not expect… Allah is sufficient for me, and He is the best Disposer of affairs.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And there is no creature on earth but that upon Allah is its provision, and He knows its place of dwelling and place of storage.",
+    "ref": "Hud 11:6",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'Umar bin Al-Khattab narrated that the Messenger of Allah (s.a.w) said: \"If you were to rely upon Allah with the required reliance, then He would provide for you just as a bird is provided for, it goes out in the morning empty, and returns full.\"",
+    "source": "Jami' at-Tirmidhi 2344",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     6
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Your being busy with what has been guaranteed to you, instead of what has been asked of you, is a sign that your insight has been blotted out; provision is guaranteed, and servitude is asked of you.",
+    "attribution": "Ibn 'Ata' Allah, al-Hikam (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     7
+    ]
+   }
+  },
+  "blessing_030": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Work and Earning",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Work",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A hand that works and earns its keep… an honour the Prophet ﷺ praised, and no one has eaten better than it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah made the earth easy for you and commanded you to walk among its slopes, so striving itself is obedience, and lawful earning is worship you move in all day. Even the prophets worked with their hands: David made armour, Moses tended sheep, and our Prophet ﷺ tended sheep and then traded. So if your chest grows tight with your work one day, remember that among people are those who stand from dawn at a closed door of provision… wishing for the tiredness you complain of.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“O Allah, I ask You for beneficial knowledge, goodly provision and acceptable deeds”.",
+    "translation": "AI",
+    "cite": [
+     8
+    ],
+    "note": "A prophetic dua (Sunan Ibn Majah 925), in its published English."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what in your work, despite its troubles, do you truly praise Allah for?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and remember the work you go to, even if you sometimes complain about it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having no work… a month passes, then months, doors close, and your CV comes back with no reply.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You wake and no place is waiting for you… you feel you leave no mark… and need teaches you to ask those you used to give to.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… you have work, earnings and a mark, and your effort in what is lawful to feed your family is charity and worship; how many without work wish for this very tiredness of yours.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who provided me with work and lawful earnings… O Allah, bless me in it and make it a help to obeying You.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection.",
+    "ref": "Al-Mulk 67:15",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Al-Miqdam: The Prophet (ﷺ) said, \"Nobody has ever eaten a better meal than that which one has earned by working with one's own hands. The Prophet (ﷺ) of Allah, David used to eat from the earnings of his manual labor.\"",
+    "source": "Sahih al-Bukhari 2072",
+    "translation": "Muhsin Khan",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Striving to seek lawful provision is worship when the intention is sound; the one who toils for his family is, in meaning, like one who strives in the way of Allah.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_031": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Contentment",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Contentment",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A wealth that needs no treasuries… a heart content with what Allah has apportioned, and so at rest.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The Prophet ﷺ gathered all success in three: Islam, sufficiency and contentment. And notice that contentment itself is «Allah made him content»: a divine gift placed in the heart, not only a skill to be acquired, so ask your Lord for it. And the verse uncovers the truth of what eyes stretch towards: “the splendor of worldly life by which We test them”. A splendour that withers tomorrow, and a test; how much of what you wish for is its owner's trial, not his delight. Contentment is not settling for less… it is freeing your heart from servitude to comparison.",
+    "translation": "AI",
+    "cite": [
+     11
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make me independent by what You have made lawful against what You have made unlawful, and by Your grace of all besides You, and grant me a content and grateful heart.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3563), with an added line; AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: three things you own today that were once wishes you asked Allah for.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and look around you at what you actually have, not at what you lack.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that is never full… whenever it gets something it sees what others have as bigger, so it lives its whole life hungry among blessings.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Its eye always stretched towards what is in people's hands… owning much and feeling it owns nothing… an unseen torment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… look at those below you, not those above you, as the Prophet ﷺ advised, for that is more fitting so that you do not belittle Allah's blessing on you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for what He gave, and I am content with what He apportioned… O Allah, make me content with what You have provided me and bless me in it.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And do not extend your eyes toward that by which We have given enjoyment to [some] categories of them, [its being but] the splendor of worldly life by which We test them. And the provision of your Lord is better and more enduring.",
+    "ref": "Taa-Haa 20:131",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     11
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'Amr b. al-'As reported Allah's Messenger (ﷺ) as saying: He Is successful who has accepted Islam, who has been provided with sufficient for his want and been made contented by Allah with what He has given him.",
+    "source": "Sahih Muslim 1054",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Wealth is not having many possessions; true wealth is the wealth of the soul. Whoever is content is rich, even if he is hungry today.",
+    "attribution": "An allusion to an agreed-upon hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_076": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Barakah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Barakah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Barakah is not in having much money, but in a little being enough for you, covering you and meeting your need; a little that is blessed is better than a lot that is wiped away.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “We would have opened upon them blessings from the heaven and the earth”. He tied barakah to faith and taqwa. Barakah is a secret that makes the little much and the short long; a single dirham may be blessed as a thousand are not, and an hour as a day is not. It is a hidden blessing that is not seen by counting but felt by its effect. How many rich people are deprived of barakah, and how many have little with barakah that is enough and overflows.",
+    "translation": "AI",
+    "cite": [
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your barakah in our provision. O Allah, bless us in what You have given us, and make the little of it enough and sufficient.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when have you seen barakah in your life: a little that was enough, or a tight time that grew wide?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a time a little was enough for you when you thought it would not be.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a lot of money with no barakah… it comes in and goes out and nothing stays, you spend it and see no trace, you gather it and it does not suffice.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Outward wealth and inner poverty… money that does not satisfy, time in which nothing gets done, a life passing without trace… deprivation in the midst of plenty.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: how many times a little was blessed for you and grew wide, a tight time was blessed and you got it done, a simple provision was blessed and was enough and more.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who blesses us in our provision, our time and our lives.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And if only the people of the cities had believed and feared Allah, We would have opened upon them blessings from the heaven and the earth; but they denied [the messengers], so We seized them for what they were earning.\"",
+    "ref": "Al-A'raaf 7:96",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     13
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"The food for two persons is sufficient for three, and the food of three persons is sufficient for four persons.\"",
+    "source": "Sahih al-Bukhari 5392",
+    "translation": "Muhsin Khan",
+    "cite": [
+     14
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Barakah is the settling of divine good in a thing; it may be in the little what is not in the much, and the deprived one is he who is deprived of it, even if his wealth is great.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_077": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Ease After Hardship",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ease after hardship",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A promise from Allah that is never broken: with every hardship is ease, and one hardship will not overcome two eases; there is no difficulty without relief coming after it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “For indeed, with hardship [will be] ease.” He repeated it for emphasis; and «hardship» came definite while «ease» came indefinite, so the scholars said: one hardship will not overcome two eases. Reflect that ease does not only come after hardship, but with it; in the heart of difficulty are the seeds of relief. This promise is a blessing that guards your heart from despair, and lets you wait for the dawn while you are in the dark of night. “Allah will bring about, after hardship, ease.”",
+    "translation": "AI",
+    "cite": [
+     15,
+     16
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for placing ease with hardship. O Allah, make for us a way out of every difficulty, and relief from every worry.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a hardship you went through that you thought was the end, and then ease came. Write how the relief came.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a difficulty you went through that you thought would never end, and then it ended.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if hardship were permanent, with no ease coming… a difficulty with no relief after it, doors closing and never opening.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A life with no hope of relief… every calamity an end, every difficulty a life sentence… a despair that kills the heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: every time things grew tight for you, relief came, sometimes from where you did not expect; hardship has ease with it, by the text of the promise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who placed ease with hardship, and made no difficulty without relief after it.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, with hardship [will be] ease.",
+    "ref": "Ash-Sharh 94:6",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Sa`id Al-Khudri and Abu Huraira: The Prophet (ﷺ) said, \"No fatigue, nor disease, nor sorrow, nor sadness, nor hurt, nor distress befalls a Muslim, even if it were the prick he receives from a thorn, but that Allah expiates some of his sins for that.\"",
+    "source": "Sahih al-Bukhari 5641",
+    "translation": "Muhsin Khan",
+    "cite": [
+     18
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "There is no god but Allah, the Great, the Tolerant, there is no god but Allah, the Lord of the Magnificent Throne There is no god but Allah, the Lord of the Heaven and the earth, the Lord of the Edifying Throne.\"",
+    "source": "Sahih Muslim 2730a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     19
+    ],
+    "note": "The app cites Sahih al-Bukhari 6345, where the published English gives this dua in transliteration only; the English here is from Sahih Muslim 2730a, the same dua narrated by Ibn 'Abbas."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "When distress grows severe and matters grow tight, that is a sign that relief is near; for with hardship is ease, and one hardship will not overcome two eases.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_174": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Bread and Grain",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Bread",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A warm loaf on your table, which began as a grain in dead earth, then Allah brought it to life with rain.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And a sign for them is the dead earth. We have brought it to life and brought forth from it grain, and from it they eat.” The bread you eat is a sign: dead earth, then rain, then a grain, then an ear, then a loaf. Reflect on how many hands worked for this loaf to reach you, all by Allah's arrangement.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for bread and grain. O Allah, do not deprive us of Your provision, and feed every hungry person.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: do you respect the bread on your table? How do you keep what is left over from going to waste?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the smell of fresh bread as it comes out of the oven.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a table without bread… no wheat, no barley, no rice, and a hunger that finds nothing to fill it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Famines pass over peoples when grain runs short… and you find your bread every day without effort.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah brought the dead earth to life, and brought forth grain from it, from which you eat.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who fed me bread.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And a sign for them is the dead earth. We have brought it to life and brought forth from it grain, and from it they eat.",
+    "ref": "Yaseen 36:33",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The family of Muhammad did not eat their fill for three successive days till he died.",
+    "source": "Sahih al-Bukhari 5374",
+    "translation": "Muhsin Khan",
+    "cite": [
+     21
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "praise be to Allah abundantly and sincerely, of such a nature as is productive of blessing, is not insufficient, Abandoned, or ignored, O our lord",
+    "source": "Sunan Abi Dawud 3849",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     22
+    ],
+    "note": "The app cites Sahih al-Bukhari 5458, where the published English gives this dua in transliteration only; the English here is from Sunan Abi Dawud 3849, the same dua narrated by Abu Umamah."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This dead earth with no plants in it, We brought to life by sending down water, and brought forth from it kinds of plants that people and livestock eat.",
+    "attribution": "A selection of scholars, al-Tafsir al-Muyassar",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_175": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Dates",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Dates",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small sweet fruit that you break your fast with, carry on your travels, and that fills you when you find nothing else.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "At the moment of giving birth, alone, Mary was told: “And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.” Good and beneficial food, coming to her as provision in her hardest moment. Reflect that the dates you eat today were the provision of the righteous before you, and are still among the best of foods.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for dates and their barakah. O Allah, bless us in our provision.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what memory do you connect with dates?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the taste of the first date at iftar in Ramadan.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the palms bore no fruit… no dates in the house, and no natural sweetness to strengthen you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Homes going hungry because their first staple is gone… and a desert with no provisions for the traveller to carry.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah fed Mary in her hardest moments with fresh, ripe dates, dropping on her from the trunk of the palm.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who provided me with dates.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And shake toward you the trunk of the palm tree; it will drop upon you ripe, fresh dates.",
+    "ref": "Maryam 19:25",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'A'isha reported Allah's Messenger (ﷺ) as saying: 'A'isha a family which has no dates (in their house) its members will be hungry; (or) 'A'isha the family which has no dates its members may be hungry. He said this twice or thrice.",
+    "source": "Sahih Muslim 2046b",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So this was her reassurance regarding safety from the pain of birth, and having food and drink and comfort.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     25
+    ]
+   }
+  },
+  "blessing_176": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Vegetables",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Vegetables",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Green and red colours on your table, coming fresh out of the earth, with nourishment, taste and wellbeing in them.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "After calling man to look at his food, the surah lists the blessings of food: “And caused to grow within it grain And grapes and herbage”. Herbage is the fresh plant that is cut and eaten. Reflect that every green leaf on your table went on a journey from seed to water to sun, all by Allah's command.",
+    "translation": "AI",
+    "cite": [
+     26
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have made grow for us from the earth. O Allah, bless us in our food and make it a help to obeying You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what fresh food do you love? And when did you last thank Allah for it while eating it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a basket full of fresh vegetables, with their colours and their smell.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine tables without vegetables… one food repeated, and nothing green to refresh the body.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Bodies weakening for lack of something they cannot name… and children growing up without balanced food.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made grain, grapes and herbage grow in the earth, kinds of food renewed every season.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made grow for us from the earth what we eat.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And caused to grow within it grain And grapes and herbage",
+    "ref": "Abasa 80:27–28",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     26
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated 'Is-haq bin `Abdullah bin Abu Talha: I heard Anas bin Malik saying, \"A tailor invited Allah's Messenger (ﷺ) to a meal which he had prepared. \" Anas bin Malik said, \"I accompanied Allah's Messenger (ﷺ) to that meal. He served the Prophet (ﷺ) with bread and soup made with gourd and dried meat. I saw the Prophet (ﷺ) taking the pieces of gourd from the dish.\" Anas added, \"Since that day I have continued to like gourd.\"",
+    "source": "Sahih al-Bukhari 2092",
+    "translation": "Muhsin Khan",
+    "cite": [
+     27
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Kinds upon kinds of delicious foods and appetising staples.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     28
+    ]
+   }
+  },
+  "blessing_177": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Salt",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Salt",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Small grains that give food its taste and keep it from spoiling, and a salty sea that keeps itself fresh by its saltiness.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse says: “And not alike are the two bodies of water. One is fresh and sweet, palatable for drinking, and one is salty and bitter. And from each you eat tender meat”. Even saltiness, which looks like a flaw, has wisdom and benefit in it. Reflect that the smallest thing on your table, a grain of salt, is a blessing that, if it were missing, would change the taste of everything.",
+    "translation": "AI",
+    "cite": [
+     29
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for blessings small and great. O Allah, do not make us among those who know a blessing only after losing it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what small blessing do you not notice, whose absence would spoil your day?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a dish you forgot to salt, and how it tasted.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine food without salt… every bite bland, every meal unappetising.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "And food spoiling quickly because nothing preserves it… and a body missing what it needs of it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah did not make the two seas alike: this one fresh and sweet that you drink, and that one salty and bitter, and from each you eat tender meat.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who placed benefit for us in salt.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And not alike are the two bodies of water. One is fresh and sweet, palatable for drinking, and one is salty and bitter. And from each you eat tender meat and extract ornaments which you wear, and you see the ships plowing through [them] that you might seek of His bounty; and perhaps you will be grateful.",
+    "ref": "Faatir 35:12",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And that the sea be salty and bitter, so that the air around the earth is not spoiled by the smells of the animals that die in the sea; and because it is still and does not flow, its saltiness keeps it from changing.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     30
+    ]
+   }
+  },
+  "blessing_178": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Gathering for Meals",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Gathering for meals",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A table that family and friends gather around, so a little food becomes plenty, and a meal becomes a meeting.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Those who feed others say: \"We feed you only for the countenance of Allah. We wish not from you reward or gratitude. Food offered to others, or eaten with others, becomes more than nourishment. Reflect that gathering at the table makes memories and bonds that food alone does not make.",
+    "translation": "AI",
+    "cite": [
+     31
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for a table that gathers us. O Allah, bless us in our food and in our gathering.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you want to gather with for a meal this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a table the family gathered around, and the voices and laughter around it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine everyone eating alone… in their room, in front of their screen, with no conversation and no sharing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Homes whose people live in them and never meet… and food eaten that does not fill the heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: people who feed others for the sake of Allah, wanting no reward or thanks, and so food became worship.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gathered us at His table.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[Saying], \"We feed you only for the countenance of Allah. We wish not from you reward or gratitude.",
+    "ref": "Al-Insaan 76:9",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     31
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Wahshi ibn Harb: The Companions of the Prophet (ﷺ) said: Messenger of Allah (ﷺ) we eat but we are not satisfied. He said: Perhaps you eat separately. They replied: Yes. He said: If you gather together at your food and mention Allah's name, you will be blessed in it. Abu Dawud said: If you are invited to a wedding feast before you, do not take it until the owner of the house (i.e. the host) allows you (to eat).",
+    "source": "Sunan Abi Dawud 3764",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     32
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And by their spending and feeding they intend the face of Allah the Exalted.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     33
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 80:24 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Abasa 80:24",
+   "url": "https://quran.com/80/24"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3458 (sunnah.com); Book 48, Hadith 89",
+   "url": "https://sunnah.com/tirmidhi:3458",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih Muslim",
+   "ref": "no. 2715 (sunnah.com); Book 48, Hadith 87",
+   "url": "https://sunnah.com/muslim:2715",
+   "note": "English: Abdul Hamid Siddiqui, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 4,
+   "verifies": "al-Ghazali's meaning",
+   "book": "al-Ghazali, Ihya' 'Ulum al-Din, as quoted by al-Munawi",
+   "ref": "Fayd al-Qadir 2/91",
+   "url": "https://qaf.ai/passages/bc070a5b-abf8-55a3-906b-c2b4cd4b5c74",
+   "note": "The meaning is found on Qaf: al-Ghazali says a loaf is not set before you until 360 workers, from the angels who drive the clouds to the baker, have worked on it."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 11:6",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Hud 11:6",
+   "url": "https://quran.com/11/6",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «لو أنكم كنتم توكَّلون على…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2344 (sunnah.com); Book 36, Hadith 41",
+   "url": "https://sunnah.com/tirmidhi:2344",
+   "note": "Arabic matched in part in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)); the app's wording differs. English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 7,
+   "verifies": "Ibn 'Ata' Allah's words",
+   "book": "Ibn 'Ata' Allah, al-Hikam",
+   "ref": "Hikma 5",
+   "url": "https://qaf.ai/passages/4a11f133-b91f-529f-a3d9-809ba7122705",
+   "note": "On Qaf the wording is «اجتهادك فيما ضمن لك وتقصيرك فيما طلب منك دليل على انطماس البصيرة منك»."
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 925 (sunnah.com); Book 5, Hadith 123",
+   "url": "https://sunnah.com/ibnmajah:925",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 67:15",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Mulk 67:15",
+   "url": "https://quran.com/67/15",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «ما أكل أحدٌ طعامًا قطُّ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2072 (sunnah.com); Book 34, Hadith 25",
+   "url": "https://sunnah.com/bukhari:2072",
+   "note": "Arabic matched in part in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)); the app's wording differs. English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 20:131 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:131",
+   "url": "https://quran.com/20/131"
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «قد أفلحَ من أسلمَ، ورُزِقَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1054 (sunnah.com); Book 12, Hadith 163",
+   "url": "https://sunnah.com/muslim:1054",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 7:96 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:96",
+   "url": "https://quran.com/7/96"
+  },
+  {
+   "n": 14,
+   "verifies": "Hadith «طَعَامُ الاِثْنَيْنِ كَافِي الثَّلاَثَةِ، وَطَعَامُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5392 (sunnah.com); Book 70, Hadith 20",
+   "url": "https://sunnah.com/bukhari:5392",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 94:5–6 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Sharh 94:5–6",
+   "url": "https://quran.com/94/5-6"
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 65:7 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Talaaq 65:7",
+   "url": "https://quran.com/65/7"
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 94:6",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Sharh 94:6",
+   "url": "https://quran.com/94/6",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5641 (sunnah.com); Book 0, Hadith 0",
+   "url": "https://sunnah.com/bukhari:5641",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith «لاَ إِلَهَ إِلاَّ اللَّهُ الْعَظِيمُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2730a (sunnah.com); Book 48, Hadith 113",
+   "url": "https://sunnah.com/muslim:2730a",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). The app names صحيح البخاري; found in Sahih Muslim. English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 36:33 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yaseen 36:33",
+   "url": "https://quran.com/36/33"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith «مَا شَبِعَ آلُ مُحَمَّدٍ صلى…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5374 (sunnah.com); Book 70, Hadith 2",
+   "url": "https://sunnah.com/bukhari:5374",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «الْحَمْدُ لِلَّهِ كَثِيرًا طَيِّبًا مُبَارَكًا…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 3849 (sunnah.com); Book 28, Hadith 114",
+   "url": "https://sunnah.com/abudawud:3849",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). The app names صحيح البخاري; found in Sunan Abi Dawud. English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 19:25 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Maryam 19:25",
+   "url": "https://quran.com/19/25"
+  },
+  {
+   "n": 24,
+   "verifies": "Hadith «يَا عَائِشَةُ بَيْتٌ لاَ تَمْرَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2046b (sunnah.com); Book 36, Hadith 211",
+   "url": "https://sunnah.com/muslim:2046b",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 25,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 19:26",
+   "url": "https://quran.com/19:26/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 26,
+   "verifies": "Qur'an 80:27–28 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Abasa 80:27–28",
+   "url": "https://quran.com/80/27-28"
+  },
+  {
+   "n": 27,
+   "verifies": "Hadith «إِنَّ خَيَّاطًا دَعَا رَسُولَ اللَّهِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2092 (sunnah.com); Book 34, Hadith 45",
+   "url": "https://sunnah.com/bukhari:2092",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 28,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 80:27",
+   "url": "https://quran.com/80:27/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 29,
+   "verifies": "Qur'an 35:12 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Faatir 35:12",
+   "url": "https://quran.com/35/12"
+  },
+  {
+   "n": 30,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 35:12",
+   "url": "https://quran.com/35:12/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 31,
+   "verifies": "Qur'an 76:9 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Insaan 76:9",
+   "url": "https://quran.com/76/9"
+  },
+  {
+   "n": 32,
+   "verifies": "Hadith «أَنَّ أَصْحَابَ النَّبِيِّ، صلى الله…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 3764 (sunnah.com); Book 28, Hadith 29",
+   "url": "https://sunnah.com/abudawud:3764",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 33,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 76:9",
+   "url": "https://quran.com/76:9/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

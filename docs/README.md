@@ -37,6 +37,7 @@ Read 01 first; the rest can be read in any order.
 | 10 | [Landing page](reference/10-landing-page.md) | The marketing page served at `alhamd.app` |
 | 11 | [Build and deployment](reference/11-build-and-deployment.md) | Commands, configuration, bundle sizes, Vercel routing, headers, third-party requests |
 | 12 | [Legacy v1](reference/12-legacy-v1.md) | The previous app kept in `legacy/`, and what changed between v1 and v2 |
+| 13 | [Localization](reference/13-localization.md) | Arabic and English: i18next setup, direction, sacred-text rule, the English screen test, glossary |
 
 ## Conventions
 

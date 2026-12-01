@@ -1,0 +1,1331 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/amn-02",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_376": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Safety from Hunger",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Safety from hunger",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To sleep with tomorrow's food in your home, not worrying where you and your children will eat.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And Allah presents an example: a city which was safe and secure, its provision coming to it in abundance from every location, but it denied the favors of Allah. So Allah made it taste the envelopment of hunger and fear”. Safety from hunger is a blessing that lasts through gratitude and disappears through ingratitude. And food for two is enough for three. Reflect that what is beyond your need may be safety for a hungry person near you.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for food and safety. O Allah, do not change Your blessing upon us, and feed every hungry person.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which hungry person near you could you feed?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and picture your kitchen, and the food in it that is enough for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine sleeping not knowing whether you will find food tomorrow… your children asking you and you having no answer.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hunger living in the house… and fear living in the heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: a city which was safe and secure, its provision coming to it in abundance from every location.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who fed me against hunger.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And Allah presents an example: a city which was safe and secure, its provision coming to it in abundance from every location, but it denied the favors of Allah. So Allah made it taste the envelopment of hunger and fear for what they had been doing.",
+    "ref": "An-Nahl 16:112",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"The food for two persons is sufficient for three, and the food of three persons is sufficient for four persons.\"",
+    "source": "Sahih al-Bukhari 5392",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Narrated AbuHurayrah: The Messenger of Allah (ﷺ) used to say: \"O Allah, I seek refuge in Thee from hunger, for it is an evil bed-fellow; and I seek refuge in Thee from treachery, for it is an evil hidden trait.\"",
+    "source": "Sunan Abi Dawud 1547",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So it had complete safety such as no other had, and likewise abundant provision.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_377": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Safety in the Sanctuary",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The safe Sanctuary",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A sacred, safe land, where people, birds and trees are safe, and towards which hearts yearn.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Have they not seen that We made [Makkah] a safe sanctuary, while people are being taken away all around them?” Allah gave Makkah sanctity and safety, so that its game is not chased away and its trees are not cut. Reflect that this safety, which includes even the birds, is a mercy your heart turns towards in every prayer.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your safe Sanctuary. O Allah, grant us a visit to it, and make our lands safe.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you wish to pray for when you stand in the Haram?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine yourself in the courtyard of the Haram, people around you of every colour and language, in safety.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no safe place on earth… no sanctuary, no refuge, and no spot where blood is respected.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Fear in every spot… and hearts that find no refuge.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: have they not seen that We made a safe sanctuary, while people are being taken away all around them?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us a safe sanctuary.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Have they not seen that We made [Makkah] a safe sanctuary, while people are being taken away all around them? Then in falsehood do they believe, and in the favor of Allah they disbelieve?",
+    "ref": "Al-Ankaboot 29:67",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Ibn `Abbas: On the Day of the Conquest of Mecca, Allah's Messenger (ﷺ) said, \"Allah has made this town a sanctuary. Its thorny bushes should not be cut, its game should not be chased, and its fallen things should not be picked up except by one who would announce it publicly.\"",
+    "source": "Sahih al-Bukhari 1587",
+    "translation": "Muhsin Khan",
+    "cite": [
+     6
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Then He reminded them of His favour in His safe Sanctuary, and that its people are in safety, plenty and provision while the people around them are taken away and afraid. Will they not then worship the One who fed them against hunger and made them safe from fear?",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     7
+    ]
+   }
+  },
+  "blessing_378": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Seeking Refuge",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Seeking refuge",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A word you say when your heart is troubled, by which you take refuge in Allah, so what you feel goes away.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.” Seeking refuge is turning to Allah, and He hears your pleading and knows your state. And the Prophet ﷺ said of an angry man: “I know a word (sentence) the saying of which will cause him to relax if this man says it. Only if he said, \"I seek refuge with Allah from Satan, the outcast.” Reflect that a short word may put out a great fire.",
+    "translation": "AI",
+    "cite": [
+     8,
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You are our refuge. O Allah, protect us from Satan, and from the evils of our own selves.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when do you most need to seek refuge?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and say inwardly: I seek refuge in Allah from Satan the outcast.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having no refuge from whispers… thoughts attacking you and not knowing where to take refuge.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Anger taking hold of you, worry besieging you… and no door to knock on.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and if there comes to you from Satan an evil suggestion, then seek refuge in Allah; indeed, He is the Hearing, the Knowing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me take refuge in Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And if there comes to you from Satan an evil suggestion, then seek refuge in Allah. Indeed, He is the Hearing, the Knowing.",
+    "ref": "Fussilat 41:36",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     8
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Sulaiman bin Sarad: Two men abused each other in front of the Prophet (ﷺ) while we were sitting with him. One of the two abused his companion furiously and his face became red. The Prophet (ﷺ) said, \"I know a word (sentence) the saying of which will cause him to relax if this man says it. Only if he said, \"I seek refuge with Allah from Satan, the outcast.' \" So they said to that (furious) man, 'Don't you hear what the Prophet (ﷺ) is saying?\" He said, \"I am not mad.\"",
+    "source": "Sahih al-Bukhari 6115",
+    "translation": "Muhsin Khan",
+    "cite": [
+     9
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Khaula bint Hakim Sulamiyya reported: I heard Allah's Messenger (ﷺ) as saying: When anyone lands at a place, and then says:\" I seek refuge in the Perfect Word of Allah from the evil of what He has created,\" nothing would harm him until he marches from that stopping place.",
+    "source": "Sahih Muslim 2708a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Ask Him, needing Him, to protect you and guard you from him. {Indeed, He is the Hearing, the Knowing}: for He hears your words and your pleading, and knows your state and your need for His guarding and protection.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     11
+    ]
+   }
+  },
+  "blessing_379": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Protection through Adhkar",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Adhkar",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Words you say morning and evening, which surround you with Allah's protection all through your day and night.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created”. You take refuge in the Lord of daybreak, who splits the seed and the dawn, from the evil of every created thing. And whoever says morning and evening, three times, “In the Name of Allah, who with His Name, nothing in the earth or the heavens can cause harm, and He is the Hearing, the Knowing”, nothing will harm him. Reflect that your daily adhkar are a fence you do not see, but it surrounds you.",
+    "translation": "AI",
+    "cite": [
+     12,
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your remembrance. O Allah, protect us with Your protection, and keep us in Your care.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what remembrance do you want to keep up every morning and evening?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the calm of leaving your home having said the morning adhkar.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine going out into your day without a fortress… no remembrance, no dua, no taking refuge.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "An exposed heart… and a day without a fence.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: say, I seek refuge in the Lord of daybreak from the evil of that which He created; a refuge that protects you from every evil.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made His remembrance a fortress for me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created",
+    "ref": "Al-Falaq 113:1–2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "There is no worshiper who says, in the morning of every day, and the evening of every night: ‘In the Name of Allah, who with His Name, nothing in the earth or the heavens can cause harm, and He is the Hearing, the Knowing (Bismillāh, alladhi lā yaḍurru ma`a ismihi shai'un fil-arḍi wa lā fis-samā', wa huwas-Samī`ul `Alīm)’ – three times, (except that) nothing shall harm him.",
+    "source": "Jami' at-Tirmidhi 3388",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "I take refuge, shelter and hold fast {to the Lord of daybreak}, meaning: the One who splits the grain and the date-stone, and splits the dawn.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     14
+    ]
+   }
+  },
+  "blessing_380": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Safety for Your Children",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Children's safety",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That your children go out and come back safely, while you are at peace that Allah protects them.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Jacob, peace be upon him, said as he bid his son farewell: “But Allah is the best guardian, and He is the most merciful of the merciful.\"” He did what he could, then trusted in Allah alone. And each of you is a shepherd and responsible for his flock. Reflect that your care for your children is a duty, but their real protection is in Allah's hand.",
+    "translation": "AI",
+    "cite": [
+     15
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for our children. O Allah, protect them with Your protection, and make them a comfort to our eyes.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: pray for every child in your family by name, and entrust them to Allah.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the faces of your children or the children of your family, safe and well.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine fearing for your children every moment… never feeling they are safe on a road, at school, or at home.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Worry that never sleeps… and a heart hanging on them whenever they are away.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: but Allah is the best guardian, and He is the most merciful of the merciful.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who protects my children.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He said, \"Should I entrust you with him except [under coercion] as I entrusted you with his brother before? But Allah is the best guardian, and He is the most merciful of the merciful.\"",
+    "ref": "Yusuf 12:64",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     15
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "All of you are guardians and responsible for your wards and the things under your care. The Imam (i.e. ruler) is the guardian of his subjects and is responsible for them and a man is the guardian of his family and is responsible for them.",
+    "source": "Sahih al-Bukhari 893",
+    "translation": "Muhsin Khan",
+    "cite": [
+     16
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Narrated Ibn `Abbas: The Prophet (ﷺ) used to seek Refuge with Allah for Al-Hasan and Al-Husain and say: \"Your forefather (i.e. Abraham) used to seek Refuge with Allah for Ishmael and Isaac by reciting the following: 'O Allah! I seek Refuge with Your Perfect Words from every devil and from poisonous pests and from every evil, harmful, envious eye.' \"",
+    "source": "Sahih al-Bukhari 3371",
+    "translation": "Muhsin Khan",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Rather, I trust in Allah the Exalted. {But Allah is the best guardian, and He is the most merciful of the merciful}, meaning: He knows my state, and I hope He will have mercy on me, and protect him and return him to me.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     18
+    ]
+   }
+  },
+  "blessing_381": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Security in Provision",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Secure provision",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To know that your provision is written, no one else will take it, and you will not die until you have received it in full.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And there is no creature on earth but that upon Allah is its provision, and He knows its place of dwelling and place of storage.” Allah has guaranteed the provision of every creature, from man to the smallest creature. And no soul will die until it receives its provision in full. Reflect that this certainty frees you from worry, and makes you seek provision calmly and lawfully.",
+    "translation": "AI",
+    "cite": [
+     19
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your provision. O Allah, provide for us what is lawful and good, and grant us contentment with it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what worry about provision do you want to hand over to Allah?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that your provision was kept with Allah before you were born.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your provision in people's hands… they give to you when they wish, and withhold when they wish.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Humbled before everyone… and afraid of every change.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and there is no creature on earth but that upon Allah is its provision.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has guaranteed my provision.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And there is no creature on earth but that upon Allah is its provision, and He knows its place of dwelling and place of storage. All is in a clear register.",
+    "ref": "Hud 11:6",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It was narrated from Jabir bin 'Abdullah that the Messenger of Allah (ﷺ) said: \"O people, fear Allah and be moderate in seeking a living, for no soul will die until it has received all its provision, even if it is slow in coming. So fear Allah and be moderate in seeking provision; take that which is permissible and leave that which is forbidden. \"",
+    "source": "Sunan Ibn Majah 2144",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So Allah the Exalted has guaranteed their provisions and their sustenance.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     21
+    ]
+   }
+  },
+  "blessing_382": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Shelter",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Shelter",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A place you return to at the end of the day, where you put down your tiredness, and find someone who loves you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says to His Prophet: “Did He not find you an orphan and give [you] refuge?” He found him with neither father nor mother, so He sheltered him and provided for him. And the Prophet ﷺ used to praise Allah when he went to his bed for sheltering him, and remember those who have no one to shelter them. Reflect that your shelter is a blessing many are without tonight.",
+    "translation": "AI",
+    "cite": [
+     22
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for shelter. O Allah, shelter every homeless person, and have mercy on every refugee.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how can you help someone without shelter, even with a dua or a charity?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the moment you enter your home after a long day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having nowhere to return to… the street your shelter, the sky your roof, and the cold your companion.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Homelessness and loneliness… and a night with no wall.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: did He not find you an orphan and give you refuge? Allah sheltered His Prophet when he had no one.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who sheltered me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Did He not find you an orphan and give [you] refuge?",
+    "ref": "Ad-Dhuhaa 93:6",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Anas reported Allah's Messenger (ﷺ) as saying: When you go to bed, say:\" Praise is due to Allah Who fed us, provided us drink, sufficed us and provided us with shelter, for many a people there is none to suffice and none to provide shelter.\"",
+    "source": "Sahih Muslim 2715",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He found you with no mother and no father; his father and mother had died while he could not manage for himself, so Allah sheltered him. His grandfather Abd al-Muttalib cared for him, then when his grandfather died Allah gave him his uncle Abu Talib to care for him, until He supported him with His help and with the believers.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  },
+  "blessing_383": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Protected Reputation",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Reputation",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That your name and reputation are protected, so no falsehood is said about you, and someone defends you in your absence.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.” Allah made harming the believers a great sin, and forbade violating their honour. And whoever defends his brother's honour, Allah will turn the Fire away from his face. Reflect that defending someone absent is a charity by which you protect their honour and your own.",
+    "translation": "AI",
+    "cite": [
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your covering. O Allah, protect our honour, and make us among those who defend people's honour.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when do you need to defend someone absent? And how will you do it truthfully?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone who defended you in your absence, and you later found out.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine people talking about you with nothing to stop them… lies spreading, a reputation destroyed, and no one defending.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "An injustice you cannot answer… and a wound that stays a long time.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and those who harm believing men and believing women for something other than what they have earned have borne upon themselves a slander and manifest sin.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who protected my honour.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And those who harm believing men and believing women for [something] other than what they have earned have certainly born upon themselves a slander and manifest sin.",
+    "ref": "Al-Ahzaab 33:58",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Ad-Darda narrated that the Messenger of Allah said: \"Whoever protects his brother's honor, Allah protects his face from the Fire on the Day of Resurrection.\"",
+    "source": "Jami' at-Tirmidhi 1931",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And though harming the believers is grave, and its sin is great.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     27
+    ]
+   }
+  },
+  "blessing_384": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Protection from Disasters",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Protection",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "An earthquake that did not happen, a flood that passed far away, and a disaster Allah turned away from you without your knowing.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Say, \"Who rescues you from the darknesses of the land and sea [when] you call upon Him imploring [aloud] and privately, 'If He should save us from this [crisis], we will surely be among the thankful.' \" Say, \"It is Allah who saves you from it and from every distress”. In hardship people remember their Lord, and He is the One who saves them. Reflect on how many disasters passed close to you, and Allah turned them away from you by His mercy.",
+    "translation": "AI",
+    "cite": [
+     28
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your protection. O Allah, protect us from in front of us and behind us, and have mercy on those struck by disaster.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what hardship did Allah save you from that you have not yet thanked Him for?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that today Allah turned away from you evils you did not see.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living under constant threat… earthquakes, floods and fires, not knowing when they will come.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Houses collapsing, cities wiped out… and safety that does not last.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: say, it is Allah who saves you from it and from every distress.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who saved me without my knowing.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"Who rescues you from the darknesses of the land and sea [when] you call upon Him imploring [aloud] and privately, 'If He should save us from this [crisis], we will surely be among the thankful.' \" Say, \"It is Allah who saves you from it and from every distress; then you [still] associate others with Him.\"",
+    "ref": "Al-An'aam 6:63–64",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     28
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "O Allah! guard me in front of me and behind me, on my right hand and on my left, and from above me: and I seek in Thy greatness from receiving unexpected harm from below me.",
+    "source": "Sunan Abi Dawud 5074",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Their hardships and difficulties, and when finding a way out becomes impossible or difficult for you.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     30
+    ]
+   }
+  },
+  "blessing_385": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Rescue and Emergency Help",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Rescue",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A hand reaching out to you in hardship, an ambulance arriving in time, and a neighbour rushing to your rescue.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Is He [not best] who responds to the desperate one when he calls upon Him and removes evil and makes you inheritors of the earth?” Allah is the One who answers the desperate, and sends someone to rescue him. And whoever relieves a believer of a hardship, Allah will relieve him of a hardship of the Day of Resurrection. Reflect that everyone who came to help you was a mercy Allah drove to you, and that you may be a mercy for someone else.",
+    "translation": "AI",
+    "cite": [
+     31
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those You sent to rescue us. O Allah, reward them with good, and make us a help to the desperate.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how can you be a help to those around you who need rescue?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a situation where you needed help, and it came to you quickly.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine falling into hardship and no one hearing you… you cry out and no one comes.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Pain with no one to help… and loneliness at the hardest moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: is He not best who responds to the desperate one when he calls upon Him and removes evil?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who removes evil.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Is He [not best] who responds to the desperate one when he calls upon Him and removes evil and makes you inheritors of the earth? Is there a deity with Allah? Little do you remember.",
+    "ref": "An-Naml 27:62",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     31
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "He who alleviates the suffering of a brother out of the sufferings of the world, Allah would alleviate his suffering from the sufferings of the Day of Resurrection",
+    "source": "Sahih Muslim 2699a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     32
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Who answers the distressed one whom hardships have troubled, whose aim has become difficult, and who is in desperate need of release from what he is in, except Allah alone?",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     33
+    ]
+   }
+  },
+  "blessing_386": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Trust between People",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Trust",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To trust your neighbour with your home, and your friend with your secret, and not be betrayed.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, Allah commands you to render trusts to whom they are due”. A trust is everything you have been entrusted with, of money, secrets or work. And the believer is the one people trust with their lives and their wealth. Reflect that trust between people is a building that rests on the trustworthiness of each person, and that you are a brick in it.",
+    "translation": "AI",
+    "cite": [
+     34
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the trustworthy. O Allah, make us worthy of trust, and grant us truthfulness.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what trust have you been given that you want to fulfil completely?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone you trust completely.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a society where no one trusts anyone… every dealing done with caution, every word with suspicion.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Locked doors, and hearts even more locked… and loneliness among people.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: indeed, Allah commands you to render trusts to whom they are due.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the trustworthy people around me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allah instructs you. Indeed, Allah is ever Hearing and Seeing.",
+    "ref": "An-Nisaa 4:58",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     34
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Hurairah: that the Messenger of Allah (ﷺ) said: \"The Muslim is the one from (the harm of) whose tongue and hand (other) Muslims are safe, and the believer is the one with whom the people trust their blood and their wealth.\"",
+    "source": "Jami' at-Tirmidhi 2627",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     35
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Trusts are everything a person has been entrusted with and commanded to carry out. So Allah commanded His servants to fulfil them, meaning: completely and in full, not reduced or short, and not delayed; and this includes the trusts of office, of wealth and of secrets.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     36
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 16:112 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:112",
+   "url": "https://quran.com/16/112"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «طَعَامُ الاِثْنَيْنِ كَافِي الثَّلاَثَةِ، وَطَعَامُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5392 (sunnah.com); Book 70, Hadith 20",
+   "url": "https://sunnah.com/bukhari:5392",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 1547 (sunnah.com); Book 8, Hadith 132",
+   "url": "https://sunnah.com/abudawud:1547",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 4,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 16:112",
+   "url": "https://quran.com/16:112/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 29:67 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Ankaboot 29:67",
+   "url": "https://quran.com/29/67"
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «إِنَّ هَذَا الْبَلَدَ حَرَّمَهُ اللَّهُ،…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1587 (sunnah.com); Book 25, Hadith 73",
+   "url": "https://sunnah.com/bukhari:1587",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 7,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 29:67",
+   "url": "https://quran.com/29:67/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 41:36 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Fussilat 41:36",
+   "url": "https://quran.com/41/36"
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6115 (sunnah.com); Book 78, Hadith 142",
+   "url": "https://sunnah.com/bukhari:6115",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2708a (sunnah.com); Book 48, Hadith 72",
+   "url": "https://sunnah.com/muslim:2708a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 41:36",
+   "url": "https://quran.com/41:36/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 113:1–2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Falaq 113:1–2",
+   "url": "https://quran.com/113/1-2"
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3388 (sunnah.com); Book 48, Hadith 19",
+   "url": "https://sunnah.com/tirmidhi:3388",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 14,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 113:1",
+   "url": "https://quran.com/113:1/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 12:64 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:64",
+   "url": "https://quran.com/12/64"
+  },
+  {
+   "n": 16,
+   "verifies": "Hadith «كُلُّكُمْ رَاعٍ، وَكُلُّكُمْ مَسْئُولٌ عَنْ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 893 (sunnah.com); Book 11, Hadith 18",
+   "url": "https://sunnah.com/bukhari:893",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith «أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ مِنْ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 3371 (sunnah.com); Book 60, Hadith 45",
+   "url": "https://sunnah.com/bukhari:3371",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 18,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:64",
+   "url": "https://quran.com/12:64/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 11:6 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Hud 11:6",
+   "url": "https://quran.com/11/6"
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «فَإِنَّ نَفْسًا لَنْ تَمُوتَ حَتَّى…»",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 2144 (sunnah.com); Book 12, Hadith 8",
+   "url": "https://sunnah.com/ibnmajah:2144",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 21,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 11:6",
+   "url": "https://quran.com/11:6/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 93:6 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ad-Dhuhaa 93:6",
+   "url": "https://quran.com/93/6"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «كَانَ إِذَا أَوَى إِلَى فِرَاشِهِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2715 (sunnah.com); Book 48, Hadith 87",
+   "url": "https://sunnah.com/muslim:2715",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 93:6",
+   "url": "https://quran.com/93:6/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 33:58 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Ahzaab 33:58",
+   "url": "https://quran.com/33/58"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «مَنْ رَدَّ عَنْ عِرْضِ أَخِيهِ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 1931 (sunnah.com); Book 27, Hadith 37",
+   "url": "https://sunnah.com/tirmidhi:1931",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 27,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 33:58",
+   "url": "https://quran.com/33:58/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 6:63–64 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-An'aam 6:63–64",
+   "url": "https://quran.com/6/63-64"
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَىَّ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 5074 (sunnah.com); Book 43, Hadith 302",
+   "url": "https://sunnah.com/abudawud:5074",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 6:63",
+   "url": "https://quran.com/6:63/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 31,
+   "verifies": "Qur'an 27:62 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:62",
+   "url": "https://quran.com/27/62"
+  },
+  {
+   "n": 32,
+   "verifies": "Hadith «مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2699a (sunnah.com); Book 48, Hadith 48",
+   "url": "https://sunnah.com/muslim:2699a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 33,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 27:62",
+   "url": "https://quran.com/27:62/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 34,
+   "verifies": "Qur'an 4:58 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:58",
+   "url": "https://quran.com/4/58"
+  },
+  {
+   "n": 35,
+   "verifies": "Hadith «الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2627 (sunnah.com); Book 40, Hadith 22",
+   "url": "https://sunnah.com/tirmidhi:2627",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 36,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 4:58",
+   "url": "https://quran.com/4:58/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+export const categories = {
+  all: 'الكل',
+  deen: 'نعم الدين',
+  nafs: 'نعم الحياة والنفس',
+  nasl: 'نعم الأهل',
+  rizq: 'نعم الرزق',
+  afiyah: 'نعم العافية',
+  aql: 'نعم العقل',
+  amn: 'نعم الأمن',
+  mal: 'نعم المال',
+  kawn: 'نعم الكون',
+  wijdan: 'نعم الوجدان'
+};
+
+export const journal = {
+  title: 'سجل الحمد',
+  personalTitle: 'نِعَمي',
+  subtitle: 'كل ما حمدتَ اللهَ عليه… في مكانٍ واحد.',
+  personalSubtitle: 'نعمٌ خاصة بحياتك دوّنتها بنفسك لتستشعر قيمتها.',
+  segmentJournal: 'سجل الحمد',
+  segmentPersonal: 'نِعَمي ({{count, num}})',
+  nextMonth: 'الشهر القادم',
+  previousMonth: 'الشهر السابق',
+  searchPlaceholder: 'ابحث في تأملاتك...',
+  newEntryButton: 'دوّن تأملاً جديداً في سجل الحمد',
+  newEntryTitle: 'تدوين تأمل جديد',
+  titlePlaceholder: 'عنوان النعمة (افتراضي: {{title}})',
+  textPlaceholder: 'اكتب ما استشعرته من حمدٍ وامتنان...',
+  saveEntry: 'حفظ التأمل',
+  emptyTitle: 'سجلّك ما زال فارغًا...',
+  emptyBody: 'ابدأ بنعمة اليوم واستشعر أثرها ودوّن حمدك ليحفظ هنا.',
+  entryChip: 'نعمة <t>{{title}}</t>',
+  confirmDeleteEntry: 'هل تود حذف هذا التأمل من سجلك؟',
+  deleteEntry: 'حذف التأمل',
+  addPersonal: 'دوّن نعمة جديدة',
+  personalEmptyTitle: 'لم تدوّن نِعَمًا شخصية بعد',
+  personalEmptyBody: 'اضغط على الزر أعلاه لتدوين نعمة خاصة بك والإجابة عن أسئلة الاستشعار الثلاثة.',
+  unfavorite: 'إلغاء التفضيل',
+  favorite: 'تفضيل',
+  confirmDeletePersonal: 'هل تود حذف هذه النعمة؟',
+  promptLastFelt: 'متى شعرتَ بها آخر مرة؟',
+  promptIfGone: 'لو غابت هذه النعمة... ماذا يتغيّر؟',
+  promptPraiseNow: 'علامَ تحمد الله الآن؟',
+  addedAt: 'أضيفت في {{time}}'
+};
+
+export const compose = {
+  title: 'نعمة جديدة',
+  subtitle: 'نِعَمي — دوّن نعمةً خاصةً بك، واستشعر قيمتها.',
+  what: 'ما النعمة؟',
+  whatPlaceholder: 'مثال: صوت المطر على نافذتي',
+  q1: 'متى شعرتَ بهذه النعمة آخر مرة؟',
+  q2: 'تخيَّل أسبوعًا كاملًا بلا هذه النعمة… ماذا يتغيّر؟',
+  q3: 'بكلماتك أنت: علامَ تحمد الله الآن؟',
+  answerPlaceholder: 'اكتب تأملك هنا...',
+  section: 'نِعَمي',
+  intro: 'دوّن نعمةً خاصةً بك، واستشعر قيمتها.',
+  errorNoTitle: 'يرجى كتابة اسم النعمة أولًا',
+  categoryLabel: 'التصنيف (اختياري):',
+  saveBlessing: 'حفظ النعمة'
+};

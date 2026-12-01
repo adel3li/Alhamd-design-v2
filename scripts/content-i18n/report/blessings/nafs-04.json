@@ -1,0 +1,20 @@
+[
+ {
+  "id": "blessing_335",
+  "field": "duaaSourced",
+  "issue": "manual",
+  "note": "Sahih Muslim 763a: matched by hand"
+ },
+ {
+  "id": "blessing_335",
+  "field": "duaaSourced",
+  "issue": "source",
+  "note": "app: صحيح البخاري; found: Sahih Muslim 763a"
+ },
+ {
+  "id": "blessing_335",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sahih Muslim 763a: The app cites Sahih al-Bukhari 6316, where the published English gives this dua in transliteration only; the English here is from Sahih Muslim 763a, the same dua in the same narration of Ibn 'Abbas."
+ }
+]

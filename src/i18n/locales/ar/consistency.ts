@@ -1,0 +1,22 @@
+export const consistency = {
+  title: 'المداومة',
+  subtitle: 'وردٌ هادئ تحاسب به نفسك — لا سباق، ولا مقارنة بأحد.',
+  calendarTitle: 'التقويم الهجري للتدبر',
+  calendarSubtitle: 'أيام تدبّرك في الشهر الهجري — بلا عدّاد ولا أيّامٍ «فائتة»',
+  backToCurrentTitle: 'العودة للشهر الحالي',
+  currentMonth: 'الشهر الحالي',
+  previousMonth: 'الشهر الهجري السابق',
+  nextMonth: 'الشهر الهجري القادم',
+  reflected: 'تم التدبر',
+  notReflected: 'لم يتم التدبر',
+  legendReflected: 'يوم تم فيه التدبر',
+  legendToday: 'اليوم الحالي',
+  dayHeader: '{{weekday}}، {{date}}',
+  gregorian: 'الموافق {{date}}',
+  futureDay: 'يوم قادم',
+  noReflection: 'لم يُسجَّل تدبر',
+  reminderToggle: 'تبديل التذكير اليومي',
+  reminderTitle: 'التذكير اليومي',
+  timePickerTitle: 'وقت التذكير اليومي',
+  done: 'تم'
+};

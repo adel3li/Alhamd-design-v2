@@ -1,0 +1,20 @@
+[
+ {
+  "id": "blessing_205",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3502); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_211",
+  "field": "hadith",
+  "issue": "second-copy",
+  "note": "Jami' at-Tirmidhi 2910: English from fawazahmed0/hadith-api (a second copy of sunnah.com)"
+ },
+ {
+  "id": "blessing_211",
+  "field": "hadith",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 2910: translator to confirm"
+ }
+]

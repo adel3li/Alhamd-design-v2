@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "section": "journey/stage_badan",
+ "notes": "Journey stage text. Arabic stays in src/data/journey_content.json. All fields here are our own text, AI-translated; the blessings themselves are translated in src/content-i18n/en/blessings/.",
+ "stage": {
+  "id": "stage_badan",
+  "title": {
+   "kind": "ours",
+   "text": "The Blessing of the Body",
+   "translation": "AI"
+  },
+  "focusLabel": {
+   "kind": "ours",
+   "text": "The body and the senses",
+   "translation": "AI"
+  },
+  "focusDescription": {
+   "kind": "ours",
+   "text": "Reflect on the blessings of well-being, hearing, sight, movement and the silent breaths",
+   "translation": "AI"
+  },
+  "intention": {
+   "kind": "ours",
+   "text": "In this stage we reflect on the blessing of the body we so often forget.",
+   "translation": "AI"
+  }
+ },
+ "stations": [
+  {
+   "blessingId": "blessing_035",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write about a time you felt the worth of well-being after a passing illness or tiredness.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Ask after someone you know who is ill today, or pray for their healing and well-being.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_036",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What good sound have you heard recently that brought calm to your heart?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Today, listen with full attention to whoever speaks to you, without interrupting or being distracted.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_037",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Describe a sight your eyes saw today that made you stop and reflect.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Today, look at the sky or the nature around you for one minute, in silent reflection.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_038",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What did you do with your hands, or walk to on your feet, today in which you feel Allah's favour?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Help someone with your hands today, carrying something or meeting a small need.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_017",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "As you breathe deeply and calmly now, what feeling runs through your chest?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Stop three times today to take a deep breath and praise Allah silently.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_014",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Remember a night you slept at peace after long tiredness… how was your morning?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Put your phone down a quarter of an hour before you sleep tonight, to let yourself settle and bring to mind the adhkar for sleep.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_021",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What good word did you once say that left a beautiful mark on those around you?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Thank someone who helped you today with a good, sincere word.",
+    "translation": "AI"
+   }
+  }
+ ],
+ "sources": []
+}
