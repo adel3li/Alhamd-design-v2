@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { X, Check, Timer, Play, Pause, RotateCcw, Sparkles, Share2 } from 'lucide-react';
+import { X, Timer, Play, Pause, RotateCcw, Sparkles, Share2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Blessing, IstisharStep } from '../../types';
 import { ThreadProgress } from '../common/ThreadProgress';
@@ -220,7 +220,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
     });
   };
 
-  const inRoom = !isJournalStep && Boolean(currentStep);
+  const inRoom = isJournalStep || Boolean(currentStep);
 
   const timerProgress = timerDuration > 0 ? (timerDuration - timerRemaining) / timerDuration : 0;
   const circleRadius = 42;
@@ -230,31 +230,17 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   // Serene Completion Overlay with Gentle Floating Particles
   if (showAcceptedOverlay) {
     return (
-      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-[#111126] text-center p-6 animate-fade-in overflow-hidden" dir="rtl">
-        <StarLattice opacity={0.04} />
+      <div className="fixed inset-0 z-50 flex flex-col items-center justify-center text-center p-6 animate-fade-in overflow-hidden" dir="rtl" style={{ background: ROOM_PAGE[roomTheme] }}>
         <CompletionParticles count={36} />
 
-        <div className="relative flex items-center justify-center mb-7">
-          {/* Calm expanding ripple rings */}
-          <motion.div
-            initial={{ scale: 0.8, opacity: 0.6 }}
-            animate={{ scale: 2.1, opacity: 0 }}
-            transition={{ duration: 2.0, ease: 'easeOut', repeat: Infinity }}
-            className="absolute w-20 h-20 rounded-full border pointer-events-none"
-            style={{ borderColor: 'var(--accent-stroke)' }}
-          />
-          <motion.div
-            initial={{ scale: 0.9, opacity: 0.4 }}
-            animate={{ scale: 1.65, opacity: 0 }}
-            transition={{ duration: 1.8, delay: 0.25, ease: 'easeOut', repeat: Infinity }}
-            className="absolute w-20 h-20 rounded-full border pointer-events-none"
-            style={{ borderColor: 'var(--cta-bg)' }}
-          />
-
-          <div className="relative z-10 w-20 h-20 rounded-full bg-[#6C63FF]/20 border border-[#6C63FF]/40 flex items-center justify-center shadow-[0_0_30px_rgba(108,99,255,0.4)] animate-scale-up">
-            <Check size={36} className="text-[#E4C368]" strokeWidth={2.5} />
-          </div>
-        </div>
+        {/* The piece, back on its plinth in warm light */}
+        <ExhibitPiece
+          blessingId={blessing.id}
+          theme={roomTheme}
+          state="return"
+          compact
+          className="relative z-10 w-40 h-56 mb-7 rounded-2xl overflow-hidden [&>svg]:block animate-scale-up"
+        />
 
         <motion.h2
           initial={{ opacity: 0, y: 8 }}
@@ -282,14 +268,15 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
       style={inRoom ? { background: ROOM_PAGE[roomTheme] } : undefined}
       dir="rtl"
     >
-      {inRoom && currentStep ? (
-        /* The room fills the top of the screen; the header floats over it. */
-        <div className="absolute inset-x-0 top-0 h-[min(52vh,450px)] pointer-events-none" aria-hidden="true">
+      {inRoom ? (
+        /* The room fills the top of the screen; the header floats over it. In the journal the piece stays, smaller. */
+        <div className={`absolute inset-x-0 top-0 pointer-events-none ${isJournalStep ? 'h-[min(30vh,260px)]' : 'h-[min(52vh,450px)]'}`} aria-hidden="true">
           <ExhibitPiece
-            key={STEP_ROOM[currentStep.type] ?? 'present'}
+            key={isJournalStep ? 'journal' : STEP_ROOM[currentStep?.type ?? 'ground'] ?? 'present'}
             blessingId={blessing.id}
             theme={roomTheme}
-            state={STEP_ROOM[currentStep.type] ?? 'present'}
+            state={isJournalStep ? 'return' : STEP_ROOM[currentStep?.type ?? 'ground'] ?? 'present'}
+            band={isJournalStep}
             className="w-full h-full [&>svg]:block animate-fade-in"
           />
         </div>
@@ -493,7 +480,7 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
       </div>
 
       {/* Main Content Area */}
-      <div className={`relative z-10 w-full max-w-md mx-auto flex flex-col items-center text-center px-4 py-4 ${inRoom ? 'mt-[min(42vh,360px)] mb-auto' : 'my-auto'}`}>
+      <div className={`relative z-10 w-full max-w-md mx-auto flex flex-col items-center text-center px-4 py-4 ${isJournalStep ? 'mt-[min(22vh,190px)] mb-auto' : inRoom ? 'mt-[min(42vh,360px)] mb-auto' : 'my-auto'}`}>
         {!isJournalStep && currentStep ? (
           <div className="space-y-4 w-full animate-fade-in">
             {/* Step label, as on the room's wall */}
@@ -621,7 +608,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           <div className="space-y-3">
             <button
               onClick={() => handleFinishJournal(true)}
-              className="w-full py-4 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-base transition-all shadow-lg active:scale-[0.98]"
+              className="w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-all active:scale-[0.98] cursor-pointer"
+              style={{ background: ROOM_CTA[roomTheme].bg, color: ROOM_CTA[roomTheme].fg }}
             >
               {journalText.trim() ? 'حفظ في سجل الحمد' : 'إتمام'}
             </button>
