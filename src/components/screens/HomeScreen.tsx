@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { Share2, Copy, Check, ChevronDown, ChevronUp, CheckCircle2, RotateCcw, Sparkles } from 'lucide-react';
+import { Share2, Copy, Check, CheckCircle2, RotateCcw } from 'lucide-react';
 import { Blessing, InspirationItem } from '../../types';
-import { GlassCard } from '../common/GlassCard';
-import { getFormattedHijriDate } from '../../lib/hijri';
 import { toArabicNumerals } from '../../lib/arabic';
 import { ShareCardModal } from '../common/ShareCardModal';
 import { HisnCategoryId } from '../../data/hisnAlMuslim';
+import { useStore } from '../../lib/store';
+import { ExhibitPiece } from '../exhibit/ExhibitPiece';
 
 interface HomeScreenProps {
   blessing: Blessing;
@@ -15,326 +15,243 @@ interface HomeScreenProps {
   onStartReflection: () => void;
   onOpenTasbih: () => void;
   onOpenHisn?: (category?: HisnCategoryId) => void;
+  /** Preview builds only: switch the blessing shown, to try «المعرض» on several pieces. */
+  previewSwitcher?: React.ReactNode;
 }
+
+// «المعرض» palette. Inline colours on purpose: these are the design's own values for each
+// theme, so they don't depend on the light-theme class overrides in index.css.
+const PALETTE = {
+  dark: {
+    page: '#0B0B1C', wall: '#17173A', floor: '#0A0A18', fg: '#EDEDF5', soft: '#C7C4D8', muted: '#AEAECB',
+    accent: '#E4C368', rule: 'rgba(237,237,245,0.12)', ctaBg: '#EDEDF5', ctaFg: '#111126', ctaMeta: '#4A4A66',
+    ghostBorder: 'rgba(237,237,245,0.18)', ayah: '#E4C368',
+  },
+  light: {
+    page: '#F4EDE3', wall: '#ECE4D8', floor: '#F4EDE3', fg: '#2A1F19', soft: '#4A3B32', muted: '#6B5A4E',
+    accent: '#9E4A30', rule: '#DCCFBE', ctaBg: '#B9573B', ctaFg: '#FFFFFF', ctaMeta: '#FFFFFF',
+    ghostBorder: '#DCCFBE', ayah: '#2A1F19',
+  },
+} as const;
 
 export const HomeScreen: React.FC<HomeScreenProps> = ({
   blessing,
   inspiration,
   isCompletedToday,
   onStartReflection,
+  previewSwitcher,
 }) => {
-  const [showTadabbur, setShowTadabbur] = useState(false);
-  const [showInspiration, setShowInspiration] = useState(false);
-  const [copiedBlessing, setCopiedBlessing] = useState(false);
-  const [copiedInspiration, setCopiedInspiration] = useState(false);
+  const { theme: storeTheme } = useStore();
+  const theme: 'dark' | 'light' = storeTheme === 'light' ? 'light' : 'dark';
+  const c = PALETTE[theme];
+
+  const [copied, setCopied] = useState(false);
   const [shareModalData, setShareModalData] = useState<{ open: boolean; type: 'ayah' | 'tadabbur' }>({
     open: false,
-    type: 'ayah'
+    type: 'ayah',
   });
 
-  const hijriToday = getFormattedHijriDate();
+  const totalSeconds = blessing.istisharSteps.reduce((sum, s) => sum + (s.durationSec || 0), 0);
+  const durationLabel = `${toArabicNumerals(totalSeconds)} ثانية`;
 
   // Scholar name display rule from A4: only show if not generic starting with مستفاد / مأثور / إشارة
-  const showScholarName = blessing.scholarQuote.scholar && 
+  const showScholarName = blessing.scholarQuote.scholar &&
     !['مستفاد', 'مأثور', 'إشارة'].some(prefix => blessing.scholarQuote.scholar.startsWith(prefix));
 
-  const handleCopyBlessingText = async () => {
+  const handleCopy = async () => {
     const formatted = `«${blessing.title}»\n${blessing.openingLine}\n\n﴿${blessing.quran.textUthmani}﴾ [سورة ${blessing.quran.surahName} : ${toArabicNumerals(blessing.quran.ayahNumber)}]\n\n— تطبيق «الحمد»`;
     try {
       await navigator.clipboard.writeText(formatted);
-      setCopiedBlessing(true);
-      setTimeout(() => setCopiedBlessing(false), 2200);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2200);
     } catch {}
   };
 
-  const handleCopyInspirationText = async () => {
-    const formatted = `${inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}\n(${inspiration.source})\n— تطبيق «الحمد»`;
-    try {
-      await navigator.clipboard.writeText(formatted);
-      setCopiedInspiration(true);
-      setTimeout(() => setCopiedInspiration(false), 2200);
-    } catch {}
-  };
+  const SectionHead: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+    <div className="flex items-center gap-2.5">
+      <h2 className="text-[13px] font-medium shrink-0 m-0" style={{ color: c.accent }}>{children}</h2>
+      <span className="flex-1 h-px" style={{ background: c.rule }} />
+    </div>
+  );
+
+  const PrimaryCta = ({ id }: { id?: string }) => (
+    <button
+      id={id}
+      type="button"
+      onClick={onStartReflection}
+      className="w-full h-14 px-5 rounded-2xl flex items-center justify-between cursor-pointer active:scale-[0.99] transition-transform"
+      style={{ background: c.ctaBg, color: c.ctaFg }}
+    >
+      <span className="text-lg font-semibold">استشعر النعمة</span>
+      <span className="text-[13px]" style={{ color: c.ctaMeta }}>{durationLabel}</span>
+    </button>
+  );
 
   return (
-    <div className="w-full pb-28 pt-2 px-4 sm:px-6 max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto space-y-6 animate-fade-in" dir="rtl">
-      {/* 1. Header Greeting + Hijri Date */}
-      <div className="flex flex-col items-start space-y-1 px-1">
-        <span className="text-sm font-medium text-[#AEAECB]">السلام عليكم</span>
-        <h2 className="text-xl sm:text-2xl font-bold font-ibm text-[#EDEDF5]">
-          {hijriToday}
-        </h2>
+    <div className="w-full pb-32 animate-fade-in" dir="rtl" style={{ background: c.page, color: c.fg }}>
+      {previewSwitcher}
+
+      {/* 1. The room: the piece on its plinth under the spotlight */}
+      <div className="w-full" style={{ background: c.wall }}>
+        <ExhibitPiece
+          blessingId={blessing.id}
+          theme={theme}
+          className="mx-auto w-full max-w-[520px] h-[min(44vh,400px)] [&>svg]:block"
+        />
       </div>
 
-      {/* 2. «حديث اليوم» / «آية اليوم» Expandable Card */}
-      <GlassCard
-        id="card-daily-inspiration"
-        className="relative overflow-hidden group hover:border-[#E4C368]/30 transition-all duration-300"
-        padding={showInspiration ? 'p-5 sm:p-6' : 'py-3.5 px-4 sm:px-5'}
-      >
-        <div
-          onClick={() => setShowInspiration(!showInspiration)}
-          role="button"
-          tabIndex={0}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              setShowInspiration(!showInspiration);
-            }
-          }}
-          aria-expanded={showInspiration}
-          className="flex items-center justify-between gap-3 cursor-pointer select-none"
-        >
-          <div className="flex items-center gap-2.5 min-w-0 flex-1">
-            <span className="w-2 h-2 rounded-full bg-[#E4C368] shadow-[0_0_6px_rgba(228,195,104,0.8)] shrink-0" />
-            <span className="text-xs sm:text-sm font-semibold text-[#E4C368] shrink-0">
-              {inspiration.type === 'hadith' ? 'حديث اليوم' : 'آية اليوم'}
-            </span>
-            {!showInspiration && (
-              <span className="text-xs sm:text-sm text-[#AEAECB] truncate font-serif opacity-85">
-                — {inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}
+      <div className="max-w-lg md:max-w-2xl mx-auto px-6 sm:px-8 flex flex-col">
+        {/* 2. The wall label */}
+        <section id="card-today-blessing" aria-label="نعمة اليوم" className="pt-4 flex flex-col">
+          <div className="flex items-center justify-between text-xs">
+            {isCompletedToday ? (
+              <span className="flex items-center gap-1.5 font-medium" style={{ color: c.accent }}>
+                <CheckCircle2 size={14} aria-hidden="true" /> استشعرتها اليوم
               </span>
+            ) : (
+              <span className="font-medium" style={{ color: c.accent }}>نعمة اليوم</span>
             )}
+            <span style={{ color: c.muted }}>القطعة {toArabicNumerals(blessing.order)}</span>
           </div>
-
-          <div className="flex items-center gap-1.5 shrink-0">
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                handleCopyInspirationText();
-              }}
-              className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-              title="نسخ النص"
-              aria-label="نسخ نص حديث اليوم"
-            >
-              {copiedInspiration ? <Check size={14} className="text-[#E4C368]" /> : <Copy size={14} />}
-            </button>
-            <button
-              type="button"
-              onClick={(e) => {
-                e.stopPropagation();
-                setShareModalData({ open: true, type: 'ayah' });
-              }}
-              className="w-8 h-8 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-colors cursor-pointer"
-              title="مشاركة كبطاقة"
-              aria-label="مشاركة حديث اليوم"
-            >
-              <Share2 size={15} />
-            </button>
-            <span
-              className="w-8 h-8 rounded-full bg-[#15152A]/60 border border-[#2E2E4A] text-[#AEAECB] group-hover:text-[#E4C368] flex items-center justify-center transition-colors"
-              aria-hidden="true"
-            >
-              {showInspiration ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
-            </span>
+          <div className="flex items-baseline justify-between gap-3 mt-0.5">
+            <h1 className="m-0 font-serif font-bold text-[27px] leading-[1.35]" style={{ color: c.fg }}>
+              {blessing.title}
+            </h1>
+            <span className="text-xs shrink-0" style={{ color: c.muted }}>{blessing.categoryLabel}</span>
           </div>
-        </div>
-
-        {/* Expanded Content */}
-        {showInspiration && (
-          <div className="mt-4 pt-3 border-t border-[#2E2E4A]/60 animate-fade-in">
-            <p className={`text-lg sm:text-xl md:text-2xl leading-[2.1] text-center px-2 font-medium ${inspiration.type === 'quran' ? 'font-quran ayah-text text-[#E4C368]' : 'font-serif text-[#EDEDF5]'}`}>
-              {inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}
-            </p>
-
-            <div className="mt-3 text-center">
-              <span className="text-xs text-[#AEAECB] font-medium tracking-wide">
-                {inspiration.source}
-              </span>
-            </div>
-          </div>
-        )}
-      </GlassCard>
-
-      {/* 3. Divider with "نعمة اليوم" Badge */}
-      <div className="relative flex items-center justify-center my-6">
-        <div
-          className="absolute inset-x-0 h-[1px]"
-          style={{ background: 'linear-gradient(to right, transparent, var(--border-hairline), transparent)' }}
-        />
-        <span className="relative z-10 px-4 py-1 rounded-full text-xs font-medium text-[#AEAECB] bg-[#1E1E38] border border-[#2E2E4A]">
-          نعمة اليوم
-        </span>
-      </div>
-
-      {/* 4. Blessing of the Day Main Card */}
-      <div className="relative">
-        {/* Ambient backdrop: Spotlight Cone in Layl, Two soft #E6DAC8 blobs in Nahar */}
-        <div
-          className="absolute -top-10 inset-x-6 h-44 blur-2xl pointer-events-none rounded-full opacity-60"
-          style={{ backgroundColor: 'var(--bg-deepest)' }}
-          aria-hidden="true"
-        />
-
-        <GlassCard
-          id="card-today-blessing"
-          className="relative overflow-hidden flex flex-col items-center text-center pt-7 pb-7 px-6"
-          borderAccent={true}
-        >
-          {/* Top Bar of Blessing Card: Category Pill on Right + Copy & Share Actions on Left */}
-          <div className="w-full flex items-center justify-between mb-5">
-            <span
-              className="px-4 py-1.5 rounded-full text-xs font-semibold border shadow-sm"
-              style={{
-                borderColor: 'var(--accent-stroke)',
-                color: 'var(--accent-text)',
-                backgroundColor: 'var(--bg-raised)'
-              }}
-            >
-              {blessing.categoryLabel}
-            </span>
-
-            {/* Quick Copy & Share Icon-Only Buttons */}
-            <div className="flex items-center gap-1.5">
-              <button
-                onClick={handleCopyBlessingText}
-                className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                title="نسخ نص النعمة"
-                aria-label="نسخ نص النعمة"
-              >
-                {copiedBlessing ? <Check size={15} className="text-[#E4C368]" /> : <Copy size={15} />}
-              </button>
-
-              <button
-                onClick={() => setShareModalData({ open: true, type: 'ayah' })}
-                className="w-9 h-9 rounded-full bg-[#15152A]/80 hover:bg-[#25232E] border border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center justify-center transition-all cursor-pointer active:scale-95"
-                title="مشاركة النعمة"
-                aria-label="مشاركة النعمة"
-              >
-                <Share2 size={15} />
-              </button>
-            </div>
-          </div>
-
-          {/* Blessing Title */}
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
-            {blessing.title}
-          </h1>
-
-          {/* Opening Line */}
-          <p className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
+          <div className="h-px mt-1.5 mb-2" style={{ background: c.rule }} />
+          <p className="m-0 font-serif text-[17px] leading-[1.7]" style={{ color: c.soft }}>
             {blessing.openingLine}
           </p>
+        </section>
 
-          {/* Sacred Quran Ayah Block (Sunken surface, Amiri Quran font, Gold in Layl / Ink #2A1F19 in Nahar) */}
-          <div
-            className="w-full rounded-2xl p-5 sm:p-6 mb-6 border"
-            style={{
-              backgroundColor: 'var(--bg-sunken)',
-              borderColor: 'var(--ayah-border)'
-            }}
-          >
-            <p
-              className="font-quran ayah-text text-xl sm:text-2xl leading-[2.15] text-center"
-              style={{ color: 'var(--ayah-color)' }}
-            >
-              ﴿{blessing.quran.textUthmani}﴾
-            </p>
-            <div className="mt-3 text-center">
-              <span className="text-xs sm:text-sm text-[#AEAECB]">
-                سورة {blessing.quran.surahName} : {toArabicNumerals(blessing.quran.ayahNumber)}
-              </span>
-            </div>
-          </div>
-
-          {/* Collapsible «تدبّر النعمة» (Tadabbur section) */}
-          <div className="w-full border-t border-[#2E2E4A]/80 pt-4 mb-6">
-            <button
-              onClick={() => setShowTadabbur(!showTadabbur)}
-              className="w-full flex items-center justify-between py-2.5 text-base font-bold text-[#EDEDF5] hover:text-[#E4C368] transition-colors cursor-pointer"
-            >
-              <div className="flex items-center gap-2">
-                <Sparkles size={18} className="text-[#C8A951]" />
-                <span>تدبّر النعمة</span>
-              </div>
-              {showTadabbur ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
-            </button>
-
-            {showTadabbur && (
-              <div className="mt-4 space-y-5 text-right animate-fade-in bg-black/20 p-5 sm:p-6 rounded-2xl border border-[#2E2E4A]/60">
-                {/* Hadith */}
-                {blessing.hadith && blessing.hadith.text && (
-                  <div className="space-y-2">
-                    <span className="text-sm font-bold text-[#C8A951] block">الحديث الشريف:</span>
-                    <p className="font-serif text-xl sm:text-2xl text-[#EDEDF5] leading-[1.95]">
-                      «{blessing.hadith.text}»
-                    </p>
-                    <span className="text-xs sm:text-sm text-[#AEAECB] block pt-0.5">
-                      {blessing.hadith.source} {blessing.hadith.grade ? `(${blessing.hadith.grade})` : ''}
-                    </span>
-                  </div>
-                )}
-
-                {/* Tadabbur Text */}
-                {blessing.tadabbur && (
-                  <div className={`space-y-2 ${blessing.hadith?.text ? 'border-t border-[#2E2E4A]/50 pt-4' : ''}`}>
-                    <span className="text-sm font-bold text-[#C8A951] block">وقفات في أثر النعمة:</span>
-                    <p className="text-base sm:text-lg text-[#C7C4D8] leading-[1.95]">
-                      {blessing.tadabbur}
-                    </p>
-                  </div>
-                )}
-
-                {/* Scholar Quote */}
-                {blessing.scholarQuote && blessing.scholarQuote.text && (
-                  <div className="space-y-2 border-t border-[#2E2E4A]/50 pt-4">
-                    <p className="font-serif text-lg sm:text-xl text-[#C7C4D8] italic leading-[1.95]">
-                      "{blessing.scholarQuote.text}"
-                    </p>
-                    {showScholarName && (
-                      <span className="text-xs sm:text-sm font-medium text-[#C8A951] block">
-                        — {blessing.scholarQuote.scholar} {blessing.scholarQuote.work ? `(${blessing.scholarQuote.work})` : ''}
-                      </span>
-                    )}
-                  </div>
-                )}
-
-                {/* Share Tadabbur Button */}
-                <div className="pt-2 flex justify-end">
-                  <button
-                    type="button"
-                    onClick={() => setShareModalData({ open: true, type: 'tadabbur' })}
-                    className="h-9 px-3.5 rounded-xl bg-[#15152A]/90 hover:bg-[#25232E] border border-[#2E2E4A] hover:border-[#E4C368]/50 text-[#E4C368] flex items-center gap-1.5 text-xs font-semibold transition-colors cursor-pointer"
-                    title="مشاركة التدبّر"
-                    aria-label="مشاركة"
-                  >
-                    <Share2 size={14} />
-                    <span>مشاركة</span>
-                  </button>
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Primary CTA Button: «استشعر النعمة» */}
+        {/* 3. One action */}
+        <div className="mt-6">
           {isCompletedToday ? (
-            <div className="w-full flex flex-col items-center gap-2">
-              <div className="w-full flex items-center justify-center gap-2 py-4 px-6 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-[#E4C368] font-semibold text-base">
-                <CheckCircle2 size={20} className="text-[#E4C368]" />
-                <span>حمدتَ اللهَ اليوم على هذه النعمة</span>
-              </div>
+            <div className="flex gap-2.5">
               <button
-                onClick={onStartReflection}
-                className="flex items-center gap-1.5 text-sm font-medium text-[#AEAECB] hover:text-[#EDEDF5] py-2 transition-colors cursor-pointer"
+                type="button"
+                onClick={() => setShareModalData({ open: true, type: 'ayah' })}
+                className="w-14 h-14 rounded-2xl flex items-center justify-center cursor-pointer border"
+                style={{ borderColor: c.ghostBorder, color: c.fg }}
+                aria-label="مشاركة النعمة"
               >
-                <RotateCcw size={15} />
-                <span>أعد الاستشعار</span>
+                <Share2 size={19} />
+              </button>
+              <button
+                type="button"
+                onClick={onStartReflection}
+                className="flex-1 h-14 rounded-2xl flex items-center justify-center gap-2 cursor-pointer border text-base font-medium"
+                style={{ borderColor: c.ghostBorder, color: c.fg }}
+              >
+                <RotateCcw size={16} aria-hidden="true" /> أعد الاستشعار
               </button>
             </div>
           ) : (
-            <button
-              id="btn-start-reflection"
-              onClick={onStartReflection}
-              className="w-full py-4 px-8 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] active:scale-[0.98] text-white font-bold text-lg shadow-lg shadow-[#6C63FF]/25 transition-all duration-200 cursor-pointer"
-            >
-              استشعر النعمة
-            </button>
+            <PrimaryCta id="btn-start-reflection" />
           )}
-        </GlassCard>
+        </div>
+
+        {/* 4. Reading, below the fold */}
+        <section className="mt-12 flex flex-col gap-3">
+          <SectionHead>الآية</SectionHead>
+          <p className="m-0 font-quran ayah-text text-2xl leading-[2.15] text-center" style={{ color: c.ayah }}>
+            ﴿{blessing.quran.textUthmani}﴾
+          </p>
+          <span className="text-xs text-center" style={{ color: c.muted }}>
+            سورة {blessing.quran.surahName} : {toArabicNumerals(blessing.quran.ayahNumber)}
+          </span>
+          <div className="flex justify-center gap-1">
+            <button
+              type="button"
+              onClick={() => setShareModalData({ open: true, type: 'ayah' })}
+              className="w-11 h-11 flex items-center justify-center cursor-pointer"
+              style={{ color: c.muted }}
+              aria-label="مشاركة الآية كبطاقة"
+            >
+              <Share2 size={18} />
+            </button>
+            <button
+              type="button"
+              onClick={handleCopy}
+              className="w-11 h-11 flex items-center justify-center cursor-pointer"
+              style={{ color: c.muted }}
+              aria-label="نسخ النص"
+            >
+              {copied ? <Check size={18} style={{ color: c.accent }} /> : <Copy size={18} />}
+            </button>
+          </div>
+        </section>
+
+        {blessing.tadabbur && (
+          <section className="mt-10 flex flex-col gap-3">
+            <SectionHead>تدبّر</SectionHead>
+            <p className="m-0 font-serif text-[19px] leading-[1.95]" style={{ color: c.fg }}>{blessing.tadabbur}</p>
+          </section>
+        )}
+
+        {blessing.hadith?.text && (
+          <section className="mt-10 flex flex-col gap-2">
+            <SectionHead>من السنّة</SectionHead>
+            <p className="m-0 font-serif text-[19px] leading-[1.9]" style={{ color: c.fg }}>«{blessing.hadith.text}»</p>
+            <span className="text-xs" style={{ color: c.muted }}>
+              {blessing.hadith.source}{blessing.hadith.grade ? ` (${blessing.hadith.grade})` : ''}
+            </span>
+          </section>
+        )}
+
+        {blessing.scholarQuote?.text && (
+          <section className="mt-10 flex flex-col gap-2">
+            <SectionHead>فائدة</SectionHead>
+            <p className="m-0 font-serif text-[18px] leading-[1.9]" style={{ color: c.soft }}>{blessing.scholarQuote.text}</p>
+            <span className="text-xs" style={{ color: c.muted }}>
+              {showScholarName ? `${blessing.scholarQuote.scholar}${blessing.scholarQuote.work ? ` (${blessing.scholarQuote.work})` : ''}` : ''}
+              {showScholarName && blessing.scholarQuote.attributionType === 'paraphrase' ? ' · ' : ''}
+              {blessing.scholarQuote.attributionType === 'paraphrase' ? 'بالمعنى' : ''}
+            </span>
+          </section>
+        )}
+
+        <div className="mt-8 grid grid-cols-2 gap-2.5">
+          <button
+            type="button"
+            onClick={() => setShareModalData({ open: true, type: 'tadabbur' })}
+            className="h-12 rounded-2xl border text-sm font-medium cursor-pointer"
+            style={{ borderColor: c.ghostBorder, color: c.soft }}
+          >
+            مشاركة كبطاقة
+          </button>
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="h-12 rounded-2xl border text-sm font-medium cursor-pointer"
+            style={{ borderColor: c.ghostBorder, color: c.soft }}
+          >
+            {copied ? 'تم النسخ' : 'نسخ'}
+          </button>
+        </div>
+
+        <section id="card-daily-inspiration" className="mt-12 flex flex-col gap-2">
+          <SectionHead>{inspiration.type === 'hadith' ? 'حديث اليوم' : 'آية اليوم'}</SectionHead>
+          <p
+            className={`m-0 text-[19px] leading-[1.9] ${inspiration.type === 'quran' ? 'font-quran ayah-text' : 'font-serif'}`}
+            style={{ color: inspiration.type === 'quran' ? c.ayah : c.fg }}
+          >
+            {inspiration.type === 'quran' ? `﴿${inspiration.text}﴾` : `«${inspiration.text}»`}
+          </p>
+          <span className="text-xs" style={{ color: c.muted }}>{inspiration.source}</span>
+        </section>
+
+        {/* 5. The piece again, and a second invitation */}
+        {!isCompletedToday && (
+          <section className="mt-14 flex flex-col items-center gap-4">
+            <ExhibitPiece blessingId={blessing.id} theme={theme} compact className="w-32 h-44 [&>svg]:block rounded-xl overflow-hidden" />
+            <p className="m-0 font-serif text-2xl" style={{ color: c.fg }}>والآن، استشعرها.</p>
+            <PrimaryCta />
+          </section>
+        )}
       </div>
 
-      {/* Share Modal */}
       {shareModalData.open && (
         <ShareCardModal
           blessing={blessing}
