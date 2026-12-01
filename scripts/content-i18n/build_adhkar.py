@@ -8,7 +8,7 @@ Sacred text spec (never AI-translated):
   {"q": "2:255"}                         whole verse(s), Saheeh International
   {"q": "21:87", "qx": [[start, end]]}   part of a verse, cut verbatim from Saheeh
   {"h": "book:mirrorId", "hx": [[start, end], ...], "note": "..."}   published hadith English, cut verbatim
-  {"empty": "reason"}                    no published English; left empty
+  {"empty": "reason", "qaf": {...}}     no published English; left empty (Arabic checked on Qaf)
 Our own text: a string (may hold {{Q ..}} / {{H ..}} placeholders) or {"text", "note"}.
 """
 import json
@@ -67,7 +67,11 @@ def field(spec, sec, key, name):
         return hadith_field(spec, sec, key, name)
     if isinstance(spec, dict) and 'empty' in spec:
         sec.report.append({'id': key, 'field': name, 'issue': 'not-found', 'note': spec['empty']})
-        return {'kind': spec.get('kind', 'hadith'), 'text': '', 'translation': None, 'note': spec['empty']}
+        f = {'kind': spec.get('kind', 'hadith'), 'text': '', 'translation': None, 'note': spec['empty']}
+        if spec.get('qaf'):  # the Arabic was checked on Qaf even though there is no published English
+            q = spec['qaf']
+            f['cite'] = [sec.cite(f'qaf:{q["url"]}', verifies='The Arabic and its source', book=q['book'], ref=q['ref'], url=q['url'], note=q.get('note'))]
+        return f
     return B.our(spec, sec, key, name)
 
 

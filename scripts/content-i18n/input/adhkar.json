@@ -39,7 +39,13 @@
     "q": "2:255"
    },
    "v": {
-    "empty": "This virtue is narrated by an-Nasa'i in al-Sunan al-Kubra and by al-Hakim, which have no published English on sunnah.com. Not AI-translated."
+    "empty": "This virtue is narrated by an-Nasa'i in al-Sunan al-Kubra and by al-Hakim, which have no published English on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/0cccea56-cafb-5db9-9312-00979e143469",
+     "book": "al-Suyuti, al-Durr al-Manthur",
+     "ref": "2/4",
+     "note": "Ubayy ibn Ka'b's report, narrated by an-Nasa'i, Ibn Hibban and al-Hakim, found on Qaf."
+    }
    }
   },
   "morning-sayyid-istighfar": {
@@ -229,7 +235,13 @@
   "evening-ya-hayyu-qayyum": {
    "t": "Calling on Allah's mercy for help",
    "text": {
-    "empty": "This full wording is narrated by al-Hakim and by an-Nasa'i in al-Sunan al-Kubra, which have no published English on sunnah.com. Not AI-translated."
+    "empty": "This full wording is narrated by al-Hakim and by an-Nasa'i in al-Sunan al-Kubra, which have no published English on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/5bb30ef9-a089-59a2-ad61-73bf6262127b",
+     "book": "al-Shawkani, Tuhfat al-Dhakirin",
+     "ref": "1/107",
+     "note": "Found on Qaf: narrated by an-Nasa'i and al-Hakim, who graded it sahih."
+    }
    },
    "v": {
     "text": "The Prophet ﷺ advised Fatimah, may Allah be pleased with her, to say it morning and evening.",
@@ -420,10 +432,22 @@
   "dua-hamm-huzn": {
    "t": "Dua for relief from worry and grief",
    "text": {
-    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated."
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/2538e1dc-1ad4-57c7-8b03-31d98fcf2c1a",
+     "book": "al-Haythami, Majma' al-Zawa'id",
+     "ref": "10/136, no. 17129",
+     "note": "Found on Qaf: narrated by Ahmad, Abu Ya'la, al-Bazzar and al-Tabarani."
+    }
    },
    "v": {
-    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated."
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/2538e1dc-1ad4-57c7-8b03-31d98fcf2c1a",
+     "book": "al-Haythami, Majma' al-Zawa'id",
+     "ref": "10/136, no. 17129",
+     "note": "Found on Qaf: narrated by Ahmad."
+    }
    }
   },
   "dua-rabbana-atina": {
@@ -631,7 +655,13 @@
   },
   {
    "text": {
-    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this wording on sunnah.com; only its second sentence appears, in Jami' at-Tirmidhi 1955. Not AI-translated."
+    "empty": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this wording on sunnah.com; only its second sentence appears, in Jami' at-Tirmidhi 1955. Not AI-translated.",
+    "qaf": {
+     "url": "https://qaf.ai/passages/d8d0cbff-8dc8-51cd-8ea1-2aa0b8d4dd34",
+     "book": "Ibn Kathir, Jami' al-Masanid wa al-Sunan",
+     "ref": "8/294, no. 10424",
+     "note": "Found on Qaf: narrated by Ahmad from al-Nu'man ibn Bashir."
+    }
    }
   },
   {
