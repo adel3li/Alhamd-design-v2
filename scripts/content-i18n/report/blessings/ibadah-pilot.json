@@ -1,0 +1,116 @@
+[
+ {
+  "id": "islam",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Sahih Muslim 34: matched by hand"
+ },
+ {
+  "id": "islam",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "Not found on Qaf as worded; only a related idea."
+ },
+ {
+  "id": "blessing_002",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "The last sentence is adapted (plural) from a prophetic dua (Sunan Abi Dawud 5090); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_002",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Sahih al-Bukhari 7405: matched by hand"
+ },
+ {
+  "id": "blessing_002",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "Second part («من وجد الله فما الذي فقد») not found on Qaf."
+ },
+ {
+  "id": "blessing_003",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from a prophetic dua (Musnad Ahmad, from Ibn Mas'ud); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_003",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Sahih al-Bukhari 5027: matched by hand"
+ },
+ {
+  "id": "blessing_003",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app names Madarij al-Salikin; Qaf finds the meaning in Shifa' al-'Alil."
+ },
+ {
+  "id": "blessing_005",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from Qur'an 14:40, so Saheeh International cannot be quoted verbatim; AI translation of the adapted wording."
+ },
+ {
+  "id": "blessing_005",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Echoes a prophetic hadith (Sunan an-Nasa'i 3940) and adapts (plural) a prophetic dua (Sunan Abi Dawud 1522); AI translation."
+ },
+ {
+  "id": "blessing_005",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Sahih al-Bukhari 528: matched by hand"
+ },
+ {
+  "id": "blessing_005",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app names Asrar al-Salah; Qaf finds it in al-Kalam 'ala Mas'alat al-Sama'. The second half «راحة لا تكليفا…» is not in the source."
+ },
+ {
+  "id": "blessing_006",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Quotes a prophetic dua (Jami' at-Tirmidhi 3524) in its published English."
+ },
+ {
+  "id": "blessing_006",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Jami' at-Tirmidhi 3247: matched by hand"
+ },
+ {
+  "id": "blessing_007",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Sayyid al-Istighfar, shortened as in the Arabic. Sahih al-Bukhari 6306 gives it in transliteration only, so the English is from Sunan an-Nasa'i 5522, the same dua narrated by Shaddad bin Aws."
+ },
+ {
+  "id": "blessing_007",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Sahih Muslim 2747a: matched in part only"
+ },
+ {
+  "id": "blessing_009",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Sunan Abi Dawud 1522) and a prophetic hadith (Jami' at-Tirmidhi 3375); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_009",
+  "field": "step4",
+  "issue": "adapted",
+  "note": "Refers to a prophetic hadith (Jami' at-Tirmidhi 3465); AI translation of our wording."
+ },
+ {
+  "id": "blessing_009",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Sahih al-Bukhari 6407: matched in part only"
+ }
+]

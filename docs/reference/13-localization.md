@@ -31,7 +31,7 @@ Phase 1 status: Every button, label, message, date and number is translated. Rel
 
 - Every element that shows Qur'an, hadith, adhkar, duas, blessing text, journey content or a scholar's words carries `{...AR_TEXT}` (`lang="ar" dir="rtl"`). In English, `html.lang-en [lang="ar"]` keeps those blocks right-to-left and isolated.
 - Nothing under `src/data/` was changed. No content was translated in Phase 1.
-- The share card image and the copied text stay Arabic in Phase 1; only the controls around them are translated.
+- The share card follows the language. In English the image and the copied text use the English title, opening line, reflection and duaa where a translation exists; the verse is always drawn in Arabic, right-to-left, with its Saheeh International English below it. The output strings are `share.out.*`.
 
 ## 4. Test
 
@@ -85,15 +85,14 @@ These are the choices made in Phase 1. They are easy to change: each lives in on
 | Journey focus areas | Worship, Health, Family and love, Provision and peace | `journey.themes` |
 | Reciters | Mishary Rashid Alafasy, Mahmoud Khalil Al-Hussary, Maher Al-Muaiqly, Muhammad Siddiq Al-Minshawi, Abdul Basit Abdul Samad | `tasbih.ts` `audio.reciters` |
 
-## 7. Not translated in Phase 1
+## 7. Not translated
 
-- `src/components/screens/PremiumPaywallScreen.tsx`: not rendered while `PAYWALL_ENABLED` is false.
 - The landing page (`src/landing/`), which is a separate site.
-- Content (see section 3).
+- The paywall (`PremiumPaywallScreen.tsx`) is translated (`paywall.ts`) but still not rendered while `PAYWALL_ENABLED` is false.
 
 ## 8. Content translations (Phase 2 onward)
 
-Content English lives in `src/content-i18n/en/`, one JSON file per section (pilot: `journey/stage_ibadah.json`). A batch only adds files. The Arabic in `src/data/` is never copied, edited or completed.
+Content English lives in `src/content-i18n/en/`: `blessings/<section>.json` (all blessings, in the sections listed in `scripts/content-i18n/sections.json`), `journey/stage_<id>.json` (stage and station text) and `adhkar.json` (Hisn al-Muslim, the daily dhikr list, the Home inspirations, the daily tips and the Tasbih header verse). A batch only adds files. The Arabic in `src/data/` is never copied, edited or completed.
 
 `src/i18n/content.ts` loads every file with `import.meta.glob`. A file with `"status": "draft"` shows only when `__SHOW_DRAFT_TRANSLATIONS__` is true: in `bun run dev`, in Vercel preview deployments (`VERCEL_ENV=preview`), or with `SHOW_DRAFT_TRANSLATIONS=1`. Production shows only files set to `"approved"`, which a reviewer does by setting `status`, `reviewedBy` and `reviewDate`.
 
@@ -130,5 +129,12 @@ Each field `F` is `{ kind, text, translation, cite?, note? }`:
 - Our own text (titles, opening line, reflection steps, tadabbur, prompts, actions, stage names) is replaced by its English.
 - Sacred and quoted text (verse, hadith, scholars' sayings, duas) keeps the Arabic, right-to-left, with the English below it.
 - Missing English shows a short "English translation pending" line, never a gap or a guess.
-- Every cited source is listed under the station details and on the last reflection step, with a "View on Qaf" link. A "Draft translation" badge shows while the file is a draft.
-- Components: `src/components/common/ContentTranslation.tsx` (`EnText`, `OurText`, `Cites`, `SourcesList`, `DraftBadge`).
+- Every cited source is listed under the station details and on the last reflection step, with a "View source" link (Qaf, quran.com or sunnah.com). A "Draft translation" badge shows while the file is a draft.
+- Components: `src/components/common/ContentTranslation.tsx` (`EnText`, `OurText`, `Cites`, `SourcesList`, `DraftBadge`). Hooks: `useContentEn()` for blessings and journey, `useAdhkarEn()` for `adhkar.json`.
+- Shown on: Home (today's blessing and inspiration), the reflection steps, the journey, Hisn al-Muslim (items, virtues, daily tip), Tasbih (dhikr, virtue, header verse), sourced duas and the share card.
+
+### Building the files
+
+The scripts are in `scripts/content-i18n/` (Python 3, no packages). `build.py blessings/<section>` reads `input/blessings/<section>.json` and writes the section file plus `report/blessings/<section>.json`; `build_adhkar.py` does the same for `input/adhkar.json`. The input holds our English and, for sacred text, only a pointer: a verse range with word offsets (`qx`) or a hadith in the sunnah.com mirror with offsets (`hx`, `hmatch`). The script cuts the published English verbatim, so no sacred English is typed by hand. `qaf.json` holds the Qaf passage found for each scholar saying or hadith that is not in the sunnah.com text; build.py cites it and reports any mismatch. The reports list every open question (adapted duas, mismatches, translators to confirm, hadith with no published English).
+
+The hadith English comes from local copies of the sunnah.com text (AhmedBaset/hadith-json, with fawazahmed0 as a second copy), because sunnah.com itself is not reachable from the build machine. Each hadith note says which copy it came from, and should be checked against sunnah.com before review.

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "blessing_016",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "A prophetic dua after eating (Jami' at-Tirmidhi 3458), in its published English."
+ },
+ {
+  "id": "blessing_016",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Quotes a prophetic dua for bedtime (Sahih Muslim 2715) in its published English."
+ },
+ {
+  "id": "blessing_028",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural, with an added line) from a prophetic dua (Jami' at-Tirmidhi 3563); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_028",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Jami' at-Tirmidhi 2344: matched in part only"
+ },
+ {
+  "id": "blessing_028",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app has «اشتغالك» where the source has «اجتهادك»."
+ },
+ {
+  "id": "blessing_030",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "A prophetic dua (Sunan Ibn Majah 925), in its published English."
+ },
+ {
+  "id": "blessing_030",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Sahih al-Bukhari 2072: matched in part only"
+ },
+ {
+  "id": "blessing_031",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3563), with an added line; AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_077",
+  "field": "duaaSourced",
+  "issue": "manual",
+  "note": "Sahih Muslim 2730a: matched by hand"
+ },
+ {
+  "id": "blessing_077",
+  "field": "duaaSourced",
+  "issue": "source",
+  "note": "app: صحيح البخاري; found: Sahih Muslim 2730a"
+ },
+ {
+  "id": "blessing_077",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sahih Muslim 2730a: The app cites Sahih al-Bukhari 6345, where the published English gives this dua in transliteration only; the English here is from Sahih Muslim 2730a, the same dua narrated by Ibn 'Abbas."
+ },
+ {
+  "id": "blessing_174",
+  "field": "duaaSourced",
+  "issue": "manual",
+  "note": "Sunan Abi Dawud 3849: matched by hand"
+ },
+ {
+  "id": "blessing_174",
+  "field": "duaaSourced",
+  "issue": "source",
+  "note": "app: صحيح البخاري; found: Sunan Abi Dawud 3849"
+ },
+ {
+  "id": "blessing_174",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sunan Abi Dawud 3849: The app cites Sahih al-Bukhari 5458, where the published English gives this dua in transliteration only; the English here is from Sunan Abi Dawud 3849, the same dua narrated by Abu Umamah."
+ },
+ {
+  "id": "blessing_176",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 80:27, quotes 80:27-28"
+ }
+]

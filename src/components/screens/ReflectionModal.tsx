@@ -10,6 +10,8 @@ import { SourcedDuaa } from '../common/SourcedDuaa';
 import { useLang, AR_TEXT } from '../../i18n';
 import { formatCountdown, formatNumber } from '../../i18n/format';
 import { trackEvent } from '../../lib/analytics';
+import { useContentEn, citedNumbers } from '../../i18n/content';
+import { EnText, EnCites, OurText, DraftBadge, SourcesList } from '../common/ContentTranslation';
 
 interface ReflectionModalProps {
   blessing: Blessing;
@@ -51,9 +53,16 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   const currentStep: IstisharStep | undefined = steps[currentStepIdx];
   const isJournalStep = currentStepIdx === steps.length;
 
+  // English replaces the Arabic of our own step text when it exists; otherwise the Arabic shows.
+  const enLoc = useContentEn().blessing(blessing.id);
+  const en = enLoc?.value;
+  const enSection = enLoc?.section;
+  const enStep = en?.istisharSteps?.[currentStepIdx];
+  const stepIsEn = Boolean(enStep?.text);
+
   // Split text into sentences for peaceful pacing
   const sentences = currentStep
-    ? currentStep.text
+    ? (stepIsEn ? enStep!.text : currentStep.text)
         .replace(/([.،؟!…])\s+/g, '$1\n')
         .split('\n')
         .map(s => s.trim())
@@ -467,10 +476,23 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             </span>
 
             {/* Step Sentence by Sentence Display */}
+            {enSection && currentStepIdx === 0 && (
+              <div>
+                <DraftBadge section={enSection} />
+              </div>
+            )}
             <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
-                {sentences.slice(0, sentenceIdx + 1).join(' ')}
-              </p>
+              {stepIsEn ? (
+                <p lang="en" dir="ltr" className="text-xl sm:text-2xl font-serif text-[#EDEDF5] leading-[1.7] font-medium transition-all duration-500">
+                  {sentences.slice(0, sentenceIdx + 1).join(' ')}
+                  {sentenceIdx >= sentences.length - 1 && enSection && <EnCites field={enStep} section={enSection} />}
+                </p>
+              ) : (
+                <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+                  {sentences.slice(0, sentenceIdx + 1).join(' ')}
+                </p>
+              )}
+              {!stepIsEn && enStep && enSection && <EnText field={enStep} section={enSection} />}
             </div>
 
             {/* Special Hamd Step: Sacred Duaa Display */}
@@ -480,9 +502,17 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
                 <p {...AR_TEXT} className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
                   «{blessing.duaa}»
                 </p>
+                {en?.duaa && enSection && (
+                  <div className="mt-2">
+                    <EnText field={en.duaa} section={enSection} quoted className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed" />
+                  </div>
+                )}
               </div>
             )}
-            {currentStep.type === 'hamd' && <SourcedDuaa duaa={blessing.duaaSourced} />}
+            {currentStep.type === 'hamd' && <SourcedDuaa duaa={blessing.duaaSourced} en={en?.duaaSourced} section={enSection} />}
+            {currentStep.type === 'hamd' && en && enSection && (
+              <SourcesList section={enSection} nums={citedNumbers([...(en.istisharSteps ?? []), en.duaa, en.duaaSourced])} />
+            )}
           </div>
         ) : (
           /* Step 6: Journal Step */
@@ -491,9 +521,11 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
                 {t('reflection.journalTitle')}
               </h3>
-              <p {...(blessing.journalPrompt ? AR_TEXT : {})} className="text-sm sm:text-base text-[#AEAECB]">
-                {blessing.journalPrompt || t('reflection.journalPromptDefault')}
-              </p>
+              <OurText field={blessing.journalPrompt ? en?.journalPrompt : undefined} section={enSection} className="text-sm sm:text-base text-[#AEAECB]">
+                <p {...(blessing.journalPrompt ? AR_TEXT : {})} className="text-sm sm:text-base text-[#AEAECB]">
+                  {blessing.journalPrompt || t('reflection.journalPromptDefault')}
+                </p>
+              </OurText>
             </div>
 
             {/* Textarea */}

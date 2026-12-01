@@ -1,0 +1,167 @@
+{
+ "_date": "2026-12-01",
+ "blessing_068": {
+  "t": "The Blessing of the Stars",
+  "st": "The stars",
+  "o": "Stars twinkling in the night: landmarks to guide you through the darkness of land and sea, and an adornment of the sky that opens your heart when you look at it.",
+  "s": [
+   "Breathe… and imagine a clear sky studded with stars on a desert night.",
+   "Imagine a night with no star in it… a deaf darkness, someone lost on land or sea with no landmark to guide them, and no beauty to raise their head towards.",
+   "Lost in the dark with no guide, and an empty, lonely sky… how many travellers of old would have perished but for a star that guided them.",
+   "Then reflect: the stars have been in their places since they were created; people are guided by them, and they adorn the sky: signs and landmarks Allah has set up.",
+   "So say: Praise be to Allah, who made the stars an adornment and landmarks by which we are guided."
+  ],
+  "td": "Allah said: {{Q 16:16|And landmarks|they are [also] guided.}} He made them guidance and adornment together. Reflect that people were guided by them on their journeys for centuries before any instrument, and they remain a sign bearing witness to the greatness of their Creator. {{Q 67:5|And We have certainly beautified|the nearest heaven with stars}}. Beauty and benefit hanging above you, which you look at for free.",
+  "du": "O Allah, all praise is Yours for adorning our sky with stars and making them a guidance; all praise is Yours for the beauty and wisdom of Your creation.",
+  "jp": "Write: when did you last look at the stars in the sky? What did your heart feel?",
+  "hx": [["The stars are a source of security", "plunge into darkness)."]],
+  "sq": "Allah created the stars for three things: as an adornment for the sky, as missiles against the devils, and as landmarks by which people are guided; whoever interprets them otherwise is mistaken."
+ },
+ "blessing_069": {
+  "t": "The Blessing of Shade",
+  "st": "Shade",
+  "o": "Shade that protects you from the heat of the sun, where you take refuge in the scorching day and rest… a comfort you do not notice until you stand in a burning sun.",
+  "s": [
+   "Breathe… and remember how you feel when you step into cool shade after walking in the sun.",
+   "Imagine a land without shade… a sun pouring down its heat with no refuge, no tree to shield you and no wall to block the blaze.",
+   "Heat with no escape, and a body burning in the open with no shelter… hardship pressing on every step.",
+   "Then reflect: you have shade to take refuge in, from a tree, a building or a cloud, breaking the heat for you and giving you rest.",
+   "So say: Praise be to Allah, who made shade for us from His creation, to shelter in."
+  ],
+  "td": "Allah said: {{Q 16:81|And Allah has made for you|shadows}}. He counted it among His blessings. Shade is a hidden blessing felt only in the heat; it shields you, rests you and tempers your heat. Reflect that the sky shades you with clouds, and the trees spread their shade over you, and you enjoy all of this mostly without giving thanks for it. {{Q 25:45|Have you not considered your Lord|how He extends the shadow}}.",
+  "du": {"text": "O Allah, all praise is Yours for giving us shade to take refuge in. O Allah, shade us on a Day when there is no shade but Yours.", "note": "Echoes the hadith of the seven whom Allah will shade (Sahih al-Bukhari 660); AI translation of our own wording."},
+  "jp": "Write: a small comfort in your day that is like shade, which you take refuge in and do not give thanks for. What is it?",
+  "sq": "Shade is one of the blessings the servant overlooks in times of ease and remembers in intense heat; and every comfort is a blessing."
+ },
+ "blessing_070": {
+  "t": "The Blessing of Fire",
+  "st": "Fire",
+  "o": "Fire Allah subjected to you: you cook your food with it, warm yourself with it in the cold, light your night with it, and it reminds you of the Fire of the Hereafter.",
+  "s": [
+   "Breathe… and imagine the warmth of a fire on a cold night, or food cooking over its flame.",
+   "Imagine a world without fire… raw food that cannot be cooked, cold with no warmth, darkness nothing can light, and no industry possible.",
+   "A primitive, dark and cold life… no civilisation built, no metal smelted, no food cooked… a lack that touches all of life.",
+   "Then reflect: you light a fire and cook, keep warm, see and make things: a tool Allah subjected to you that benefits you every day.",
+   "So say: Praise be to Allah, who made fire a provision and a reminder for us."
+  ],
+  "td": "Allah said: {{Q 56:73|We have made it a reminder|provision for the travelers}}. He joined two benefits in it: provision in this world, and a reminder of the Fire of the Hereafter. Reflect that it is a useful servant as long as it is kept in check by His command: it cooks, warms and smelts metals, and civilisations were built on it. A blessing in your hands that you use every day and rarely thank Him for, and it reminds you of what is greater: {{Q 56:71|And have you seen|the fire that you ignite?}}",
+  "du": "O Allah, all praise is Yours for subjecting fire to us for our benefit. O Allah, let us enjoy Your blessings, and protect us from the punishment of the Fire.",
+  "jp": "Write: a benefit of fire you use every day. Has it ever reminded you of something greater?",
+  "sq": "Allah made fire a provision in this world and an admonition for the Hereafter; whoever benefits from it and is not reminded by it of what comes after is heedless."
+ },
+ "blessing_071": {
+  "t": "The Blessing of Milk",
+  "st": "Milk",
+  "o": "A pure, palatable drink that comes out from between excretion and blood, clean and white with nothing mixed in… a lesson in a glass you drink every day.",
+  "s": [
+   "Breathe… and remember a glass of milk you drank, how it came out pure and palatable.",
+   "Imagine being deprived of this pure drink… a complete food for young and old; how would you replace it?",
+   "No milk to nourish the infant, no pure drink to strengthen the body… a lack in the very first of foods.",
+   "Then reflect: milk comes out of the bellies of livestock pure and palatable, a fine workmanship that separates the pure from what surrounds it.",
+   "So say: Praise be to Allah, who brought out for us pure milk from between excretion and blood."
+  ],
+  "td": "Allah said: {{Q 16:66|We give you drink|palatable to drinkers.}} He called it a lesson. Reflect on the miracle: from between waste and blood a white, pure and delicious drink is drawn, with no trace of what surrounds it. A precise factory in the bellies of livestock separates, filters and brings out a complete food, and you drink it without reflecting on how it became pure.",
+  "du": "O Allah, all praise is Yours for the pure, palatable drink You have provided us. O Allah, bless us in Your provision, and make us among the grateful.",
+  "jp": "Write: a simple blessing you drink or eat every day, and have never reflected on how it was made for you.",
+  "sq": "In drawing pure milk from between excretion and blood is a sign of the subtlety of Allah's workmanship and the precision of His arrangement in countless parts of His creation."
+ },
+ "blessing_072": {
+  "t": "The Blessing of Honey",
+  "st": "Honey",
+  "o": "A drink of varying colours in which there is healing for people, coming out of the bellies of a small bee that was inspired where to build and how to make it.",
+  "s": [
+   "Breathe… and imagine a drop of honey on your tongue, its sweetness and its clearness.",
+   "Imagine if this healing did not exist… a natural medicine, a sweetness and a food you are deprived of, and a bee that is not inspired and so makes nothing.",
+   "Reflect on the bee itself: how does it know where the flowers are, and how does it make wax and honey with such precision? Who taught it?",
+   "Then reflect: honey comes out of the bellies of bees with its colours and its healing, organised work in a hive for your own benefit.",
+   "So say: Praise be to Allah, who inspired the bee, and brought out for us a drink in which there is healing."
+  ],
+  "td": "Allah said: {{Q 16:69|in which there is healing|for people}}. He put healing in a delicious drink. Reflect that Allah inspired in a small bee a complex system: where to build its houses, how to gather nectar, and how to make honey and wax with wonderful engineering. {{Q 16:68|And your Lord inspired|to the bee}}: an instinctive inspiration that yields medicine and sweetness for you. Every spoonful of it is a testimony to a precise arrangement.",
+  "du": "O Allah, all praise is Yours for the healing You have put for us in Your creation. O Allah, heal our sick, and bless us in what You have provided us.",
+  "jp": "Write: reflect on a small creature (like the bee) that works with precision for your benefit. What does that tell you about its Creator?",
+  "sq": "In inspiring the bee to make honey in this wonderful order is a proof that behind the universe is a wise Arranger who overlooks nothing, small or great."
+ },
+ "blessing_073": {
+  "t": "The Blessing of a Perfectly Made Universe",
+  "st": "A perfect universe",
+  "o": "A universe without flaw or inconsistency, everything in it in precise measure; if the smallest balance faltered, all life would collapse.",
+  "s": [
+   "Breathe… and reflect that everything around you works by an order you do not see: gravity, air, heat, timing.",
+   "Imagine if a single balance faltered… the earth's distance from the sun, the proportion of the air, or the speed of its spin… life would end in an instant.",
+   "You live suspended on thousands of fine balances; if one of them changed a little, nothing would remain… and you are unaware.",
+   "Then reflect: the universe has worked since it was created without inconsistency or breaks, everything in measure, preserving your life without your feeling it.",
+   "So say: Praise be to Allah, who perfected His creation and established the universe on a balance that does not falter."
+  ],
+  "td": "Allah said: {{Q 67:3|You do not see|do you see any breaks?}} A challenge to find a flaw. Reflect that your life rests on countless fine balances: if the heat rose or fell by a few degrees we would perish, and if gravity faltered we would fly apart. All of it is set in a measure that does not deviate. {{Q 54:49|Indeed, all things|with predestination.}} A blessing that carries you every moment, and you do not feel it.",
+  "du": "O Allah, all praise is Yours for the perfection of Your creation. O Allah, as You have made the universe around us firm, set right our hearts and our deeds.",
+  "jp": "Write: reflect on one balance in the universe (like the air or the heat) your life depends on. How do you feel towards the One who preserves it?",
+  "dsx": [["Our Lord, You did not create this aimlessly", "the punishment of the Fire."]],
+  "sq": "Denying any inconsistency in the creation of the Most Merciful is a call to reflect on the precision of the cosmic order, which only the One, the Subduer, is capable of."
+ },
+ "blessing_074": {
+  "t": "The Blessing of the Heavens and Earth Held in Place",
+  "st": "The heavens held",
+  "o": "Heavens and earth that Allah holds every moment lest they cease; if He left them to themselves for the blink of an eye, they would cease.",
+  "s": [
+   "Breathe… and reflect that you are standing on an earth turning in space, carried by a force you do not see.",
+   "Imagine if the sky left its place for a moment, or the earth's orbit faltered… total annihilation in the blink of an eye.",
+   "You are suspended in a vast universe, with no steadiness of your own; your whole life rests on Allah's continuous holding.",
+   "Then reflect: the sky is steady above you, and the earth settled beneath you; Allah holds them in every moment of your life.",
+   "So say: Praise be to Allah, who holds the heavens and the earth lest they cease, and by whom everything stands."
+  ],
+  "td": "Allah said: {{Q 35:41|Indeed, Allah holds|[in place] after Him.}} A continuous holding that never stops. Reflect that the universe does not remain by itself; its remaining is Allah's act in every moment, and if His holding stopped for a moment, everything would cease. You sleep and wake while the universe is held for you: a great blessing it never occurs to you is a blessing.",
+  "du": "O Allah, all praise is Yours for holding the sky and the earth for us. O You in whose hand is the dominion of all things, hold our hearts firm upon Your religion.",
+  "jp": "Write: how do your feelings change when you realise that your remaining, and the stability of your world, depend on Allah's continuous holding?",
+  "sq": "The heavens and the earth remaining through Allah's ever-renewed holding is a proof that the whole universe needs Him in every moment of its existence."
+ },
+ "blessing_075": {
+  "t": "The Blessing of a Subjected Universe",
+  "st": "A subjected universe",
+  "o": "Everything in the heavens and the earth is subjected to you: the sun warms, the earth grows things, water quenches and air gives life… a universe that serves you.",
+  "s": [
+   "Breathe… and count for a moment how many things in the universe are working for you right now without your asking.",
+   "Imagine if the universe were against you, not with you… a sun that burns, an earth that swallows, water that drowns, and air that chokes.",
+   "Reflect: if none of this had been subjected to you, you could not live for a single moment… you are surrounded by forces greater than you.",
+   "Then reflect: all these vast forces are made to serve you, working in harmony to give you a possible life, subjected by Allah.",
+   "So say: Praise be to Allah, who subjected to us whatever is in the heavens and whatever is on the earth, all of it."
+  ],
+  "td": "Allah said: {{Q 45:13|And He has subjected to you|all from Him.}} A complete subjection. Reflect that weak man is surrounded by giant forces: a sun, winds, seas and a spinning earth, and all of them are made to serve his interests, not to work against him. {{Q 31:20|Do you not see|whatever is in the earth}}. If you were left to yourself to face a speck of these forces, you would be helpless. It is a blessing of subjection you do not notice because it surrounds you on every side.",
+  "du": "O Allah, all praise is Yours for subjecting Your universe to us. O Allah, make us among those grateful for Your blessings, and do not make us among those heedless of them.",
+  "jp": "Write: name three things in the universe that are working for you now without your asking. What if they were gone?",
+  "sq": "Subjecting the whole universe to man, despite his weakness, is among the greatest proofs of Allah's honouring of him, and the strongest reason for gratitude."
+ },
+ "blessing_096": {
+  "t": "The Blessing of Ships",
+  "st": "Ships",
+  "o": "To be carried on the sea on what Allah made for you; ships sailing over the water laden with people and provision, a sign cutting through the waves by His command.",
+  "s": [
+   "Breathe… and imagine a ship cutting through the sea, carrying its load over the water without sinking.",
+   "Imagine if travelling by sea had not been made possible for you… seas separating the continents, no crossing, no trade, no connection between people.",
+   "A world cut apart by seas, isolated nations that never meet, provision that never moves, and lands closed in on their people… total separation.",
+   "Then reflect: ships sail with you over the water by Allah's command, carrying your loads and your trade, and connecting you with the far ends of the earth.",
+   "So say: Praise be to Allah, who carried us in ships, and subjected the sea to us so we sail on it by His command."
+  ],
+  "td": "Allah said: {{Q 36:41-42|And a sign for them|that which they ride.}} He made the carrying of ships a sign. Reflect that water sinks what is heavy, and yet ships laden with people and goods sail on it without sinking, by laws Allah subjected for your benefit. {{Q 16:14|And you see the ships|plowing through it}}. Without this subjection the continents would have remained isolated. A blessing that carried trade, people and knowledge across the seas.",
+  "du": "O Allah, all praise is Yours for subjecting to us the ships that sail on the sea. O Allah, protect us on our journeys, and bless us in our provision.",
+  "jp": "Write: something that reached you across the sea (goods, travel, trade). Reflect on the blessing that carried it to you.",
+  "dsx": [["in the name of Allah is its course", "Forgiving and Merciful.\""]],
+  "sq": "The sailing of ships on the water, by the laws Allah placed in it, is a sign of His power, and a blessing by which parts of the earth are joined to one another."
+ },
+ "blessing_097": {
+  "t": "The Blessing of Riding and Travel",
+  "st": "Riding and travel",
+  "o": "That something has been subjected to you to ride and cover distances, an animal or a vehicle, carrying you and your load to where your feet could reach only with hardship.",
+  "s": [
+   "Breathe… and remember the last journey you made in comfort on a vehicle, which would have exhausted you on foot.",
+   "Imagine if nothing had been subjected to you to ride… covering every distance on foot, carrying your load yourself, and unable to go beyond your own neighbourhood.",
+   "Journeys made impossible, loads that cannot be carried, and an earth that shrinks around your slow steps… a small world the size of your feet.",
+   "Then reflect: you ride what carries you and your load, covering distances with ease, and reaching what you could only have reached with great difficulty.",
+   "So say: Praise be to Allah, who subjected to us what we ride, and commanded us to remember His favour when we settle upon it."
+  ],
+  "td": "Allah said: {{Q 43:13|That you may settle yourselves|subjected this to us}}. He commanded us to remember the blessing when riding. Reflect that He taught you to give thanks in a moment we overlook every day: the moment you settle on your vehicle. {{Q 43:13|and we could not have|[otherwise] subdued it.}} Had He not subjected it, you would have had no power over it. Being carried by something that covers distances for you is a blessing Allah has explicitly commanded us to remember, and how often we ride and forget.",
+  "du": {"text": "{{Q 43:13|Exalted is He who has subjected this to us|[otherwise] subdued it.}} O Allah, all praise is Yours; let our journeys be in obedience to You, and protect us on them.", "note": "Opens with the words of Qur'an 43:13 in Saheeh International; the rest is AI translation of our own wording."},
+  "jp": "Write: have you ever remembered Allah as you got into your car or vehicle? Try saying it on your next journey.",
+  "dsx": [["Hallowed is He Who subdued", "property and family on return."]],
+  "sq": "Allah commanded His servants to remember His blessing when riding, to point out that the most evident blessings are the most forgotten; gratitude for a blessing is what keeps it bound."
+ }
+}

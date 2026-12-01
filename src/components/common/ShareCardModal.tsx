@@ -4,6 +4,8 @@ import { Blessing } from '../../types';
 import { useStore } from '../../lib/store';
 import { toArabicNumerals } from '../../lib/arabic';
 import { useLang, AR_TEXT } from '../../i18n';
+import { categoryName } from '../../i18n/categories';
+import { useContentEn } from '../../i18n/content';
 
 interface ShareCardModalProps {
   blessing: Blessing;
@@ -18,6 +20,19 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
 }) => {
   const { theme, triggerHaptic } = useStore();
   const { t, dir } = useLang();
+  // In English, our own text is shared in English and every sacred text keeps its Arabic with the published English after it.
+  const en = useContentEn().blessing(blessing.id)?.value;
+  const E = Boolean(en);
+  const shareTitle = (E && en?.title?.text) || blessing.title;
+  const shareOpening = (E && en?.openingLine?.text) || blessing.openingLine;
+  const shareTadabbur = (E && en?.tadabbur?.text) || blessing.tadabbur;
+  const shareDuaa = (E && en?.duaa?.text) || blessing.duaa;
+  const shareCategory = E ? categoryName(blessing.categoryLabel) : blessing.categoryLabel;
+  const enVerse = E && en?.quran?.text ? en.quran.text : '';
+  const ayahRef =
+    E && en?.quran?.ref
+      ? `${en.quran.ref} · ${en.quran.translation ?? ''}`.replace(/ · $/, '')
+      : t('share.out.ayahRef', { surah: blessing.quran.surahName, n: toArabicNumerals(blessing.quran.ayahNumber) });
   const [activeTab, setActiveTab] = useState<'image' | 'text'>('image');
   const [cardTheme, setCardTheme] = useState<'dark' | 'light' | 'royal'>(theme === 'light' ? 'light' : 'dark');
   const [contentMode, setContentMode] = useState<'ayah' | 'tadabbur' | 'full'>(type === 'ayah' ? 'ayah' : 'tadabbur');
@@ -35,38 +50,44 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
   // Build richly formatted Arabic text for copying
   const buildFormattedBlessingText = (): string => {
     const lines: string[] = [
-      `✨ ━━━ « ${blessing.title} » ━━━ ✨`,
-      `🏷️ المحور: ${blessing.categoryLabel}`,
+      `✨ ━━━ « ${shareTitle} » ━━━ ✨`,
+      `🏷️ ${t('share.out.theme')}: ${shareCategory}`,
       '',
-      `${blessing.openingLine}`,
+      `${shareOpening}`,
       '',
-      `📖 الآية الكريمة:`,
+      `📖 ${t('share.out.verse')}:`,
       `﴿ ${blessing.quran.textUthmani} ﴾`,
-      `[سورة ${blessing.quran.surahName} · الآية ${toArabicNumerals(blessing.quran.ayahNumber)}]`
+      ...(enVerse ? [`“${enVerse}”`] : []),
+      `[${ayahRef}]`
     ];
 
     if (contentMode === 'tadabbur' || contentMode === 'full') {
-      if (blessing.tadabbur) {
-        lines.push('', `💭 وقفة تدبّر:`, `${blessing.tadabbur}`);
+      if (shareTadabbur) {
+        lines.push('', `💭 ${t('share.out.tadabbur')}:`, `${shareTadabbur}`);
       }
     }
 
+    const duaaLines = () => {
+      if (!blessing.duaa) return;
+      lines.push('', `🤲 ${t('share.out.duaa')}:`, E && en?.duaa?.text ? `“${shareDuaa}”` : `«${blessing.duaa}»`);
+    };
     if (contentMode === 'full') {
       if (blessing.hadith?.text) {
         lines.push(
           '',
-          `🌿 من الهدي النبوي:`,
+          `🌿 ${t('share.out.hadith')}:`,
           `«${blessing.hadith.text}» (${blessing.hadith.source})`
         );
+        if (E && en?.hadith?.text) {
+          lines.push(`“${en.hadith.text}” (${[en.hadith.source, en.hadith.translation].filter(Boolean).join(', ')})`);
+        }
       }
-      if (blessing.duaa) {
-        lines.push('', `🤲 دعاء النعمة:`, `«${blessing.duaa}»`);
-      }
-    } else if (blessing.duaa && contentMode === 'tadabbur') {
-      lines.push('', `🤲 دعاء النعمة:`, `«${blessing.duaa}»`);
+      duaaLines();
+    } else if (contentMode === 'tadabbur') {
+      duaaLines();
     }
 
-    lines.push('', `━━━━━━━━━━━━━━`, `— تطبيق «الحمد» لتأمل النعم`);
+    lines.push('', `━━━━━━━━━━━━━━`, t('share.out.signature'));
     return lines.join('\n');
   };
 
@@ -150,10 +171,10 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
     try {
       await Promise.all([
         document.fonts.load('44px "Amiri Quran"', blessing.quran.textUthmani),
-        document.fonts.load('bold 58px "Amiri"', blessing.title),
-        document.fonts.load('29px "IBM Plex Sans Arabic"', blessing.openingLine),
-        document.fonts.load('600 26px "IBM Plex Sans Arabic"', blessing.categoryLabel),
-        document.fonts.load('italic 32px "Amiri"', blessing.duaa)
+        document.fonts.load('bold 58px "Amiri"', shareTitle),
+        document.fonts.load('29px "IBM Plex Sans Arabic"', shareOpening),
+        document.fonts.load('600 26px "IBM Plex Sans Arabic"', shareCategory),
+        document.fonts.load('italic 32px "Amiri"', shareDuaa)
       ]);
     } catch {
       // Draw with whatever is available.
@@ -211,7 +232,9 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
     // 3. Typography & Content inside Card
     ctx.save();
     ctx.textAlign = 'center';
-    ctx.direction = 'rtl';
+    // Our own text follows the language; the verse is always Arabic.
+    const ownDir: CanvasDirection = E ? 'ltr' : 'rtl';
+    ctx.direction = ownDir;
 
     let cursorY = cardY + 95;
     const maxTextWidth = cardW - 140;
@@ -219,19 +242,23 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
     // Category badge
     ctx.font = '600 26px "IBM Plex Sans Arabic", sans-serif';
     ctx.fillStyle = isLight ? '#9E4A30' : '#E4C368';
-    ctx.fillText(`✦ ${blessing.categoryLabel} ✦`, width / 2, cursorY);
+    ctx.fillText(`✦ ${shareCategory} ✦`, width / 2, cursorY);
 
     // Blessing Title
     cursorY += 80;
-    ctx.font = 'bold 58px "Amiri", serif';
+    ctx.font = E ? 'bold 48px "Amiri", serif' : 'bold 58px "Amiri", serif';
     ctx.fillStyle = primaryText;
-    ctx.fillText(blessing.title, width / 2, cursorY);
+    const titleLines = E ? wrapCanvasText(ctx, shareTitle, maxTextWidth, 2) : [shareTitle];
+    titleLines.forEach((line, i) => {
+      ctx.fillText(line, width / 2, cursorY);
+      if (i < titleLines.length - 1) cursorY += 58;
+    });
 
     // Opening Line
     cursorY += 64;
     ctx.font = '29px "IBM Plex Sans Arabic", sans-serif';
     ctx.fillStyle = secondaryText;
-    const openingLines = wrapCanvasText(ctx, blessing.openingLine, maxTextWidth, 2);
+    const openingLines = wrapCanvasText(ctx, shareOpening, maxTextWidth, E ? 3 : 2);
     for (const line of openingLines) {
       ctx.fillText(line, width / 2, cursorY);
       cursorY += 46;
@@ -245,13 +272,18 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
 
     // The verse is never cut. Its font shrinks until the whole verse fits in the room left
     // for it; a verse too long to fit beside the reflection takes the reflection's room.
+    // In English the box also holds the Saheeh International translation under the Arabic.
+    ctx.font = '24px "IBM Plex Sans Arabic", sans-serif';
+    const enVerseLines = enVerse ? wrapCanvasText(ctx, `“${enVerse}”`, maxTextWidth - 60, 5) : [];
+    const enVerseHeight = enVerseLines.length ? enVerseLines.length * 34 + 14 : 0;
     const fitAyah = (availableHeight: number, sizes: number[]) => {
       let fitted = { size: sizes[0], step: 0, lines: [] as string[], boxHeight: 0, fits: false };
       for (const size of sizes) {
         ctx.font = `${size}px "Amiri Quran", "Amiri", serif`;
+        ctx.direction = 'rtl';
         const lines = wrapCanvasText(ctx, ayahString, maxTextWidth - 60, Infinity);
         const step = Math.round(size * 1.68);
-        const boxHeight = lines.length * (step + 2) + 52 + size;
+        const boxHeight = lines.length * (step + 2) + 52 + size + enVerseHeight;
         fitted = { size, step, lines, boxHeight, fits: boxHeight <= availableHeight };
         if (fitted.fits) break;
       }
@@ -282,19 +314,27 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
 
     let ayahCursorY = cursorY + 24 + ayahFit.size;
     ctx.fillStyle = ayahTextCol;
+    ctx.direction = 'rtl';
     for (const aLine of ayahLines) {
       ctx.fillText(aLine, width / 2, ayahCursorY);
       ayahCursorY += ayahFit.step;
+    }
+    ctx.direction = ownDir;
+    if (enVerseLines.length) {
+      ctx.font = '24px "IBM Plex Sans Arabic", sans-serif';
+      ctx.fillStyle = secondaryText;
+      ayahCursorY -= 6;
+      for (const eLine of enVerseLines) {
+        ctx.fillText(eLine, width / 2, ayahCursorY);
+        ayahCursorY += 34;
+      }
+      ayahCursorY += 14;
     }
 
     // Surah Reference inside Ayah Box
     ctx.font = '26px "IBM Plex Sans Arabic", sans-serif';
     ctx.fillStyle = mutedText;
-    ctx.fillText(
-      `سورة ${blessing.quran.surahName} · الآية ${toArabicNumerals(blessing.quran.ayahNumber)}`,
-      width / 2,
-      ayahCursorY + 8
-    );
+    ctx.fillText(ayahRef, width / 2, ayahCursorY + 8);
 
     cursorY += ayahBoxHeight + 58;
 
@@ -302,12 +342,12 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
     if (showTadabbur) {
       ctx.font = '600 25px "IBM Plex Sans Arabic", sans-serif';
       ctx.fillStyle = isLight ? '#9E4A30' : '#E4C368';
-      ctx.fillText('وقفة تدبّر', width / 2, cursorY);
+      ctx.fillText(t('share.out.tadabbur'), width / 2, cursorY);
       cursorY += 48;
 
       ctx.font = '28px "IBM Plex Sans Arabic", sans-serif';
       ctx.fillStyle = secondaryText;
-      const tLines = wrapCanvasText(ctx, blessing.tadabbur, maxTextWidth, maxTadabburLines);
+      const tLines = wrapCanvasText(ctx, shareTadabbur, maxTextWidth, maxTadabburLines);
       for (const tLine of tLines) {
         ctx.fillText(tLine, width / 2, cursorY);
         cursorY += 48;
@@ -319,7 +359,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
       cursorY += 20;
       ctx.font = 'italic 32px "Amiri", serif';
       ctx.fillStyle = primaryText;
-      const duaaLines = wrapCanvasText(ctx, `«${blessing.duaa}»`, maxTextWidth, 2);
+      const duaaLines = wrapCanvasText(ctx, E && en?.duaa?.text ? `“${shareDuaa}”` : `«${blessing.duaa}»`, maxTextWidth, E ? 3 : 2);
       for (const dLine of duaaLines) {
         ctx.fillText(dLine, width / 2, cursorY);
         cursorY += 50;
@@ -333,10 +373,10 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
     const signoffX = width / 2;
     const signoffY = height - 68;
     ctx.textAlign = 'center';
-    ctx.direction = 'rtl';
-    ctx.font = 'bold 42px "Amiri", serif';
+    ctx.direction = E ? 'ltr' : 'rtl';
+    ctx.font = E ? 'bold 38px "Amiri", serif' : 'bold 42px "Amiri", serif';
     ctx.fillStyle = isLight ? '#2A1F19' : '#E4C368';
-    ctx.fillText('الحمد · لتأمل النعم', signoffX, signoffY);
+    ctx.fillText(t('share.out.brand'), signoffX, signoffY);
 
     const threadW = 140;
     ctx.strokeStyle = accentStroke;
@@ -381,7 +421,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
           });
           if (navigator.canShare && navigator.canShare({ files: [file] })) {
             await navigator.share({
-              title: `نعمة: ${blessing.title}`,
+              title: `${t('share.out.titlePrefix')}${shareTitle}`,
               text: textToCopy,
               files: [file]
             });
@@ -390,7 +430,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
           }
         }
         await navigator.share({
-          title: `نعمة: ${blessing.title}`,
+          title: `${t('share.out.titlePrefix')}${shareTitle}`,
           text: textToCopy
         });
         triggerHaptic('success');
@@ -585,7 +625,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
           <div className="my-4 flex flex-col items-center">
             <div
               ref={cardRef}
-              {...AR_TEXT}
+              {...(E ? { lang: 'en', dir: 'ltr' as const } : AR_TEXT)}
               style={{
                 backgroundColor: isLight ? '#F4EDE3' : isRoyal ? '#0F1026' : '#15152A',
                 borderColor: isLight ? '#DCCFBE' : isRoyal ? 'rgba(228,195,104,0.4)' : '#2E2E4A'
@@ -613,19 +653,19 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                     backgroundColor: isLight ? 'rgba(185, 87, 59, 0.08)' : 'rgba(228, 195, 104, 0.1)'
                   }}
                 >
-                  ✦ {blessing.categoryLabel} ✦
+                  ✦ {shareCategory} ✦
                 </span>
                 <h3
                   className="text-xl sm:text-2xl font-serif font-bold mb-1.5"
                   style={{ color: isLight ? '#2A1F19' : '#EDEDF5' }}
                 >
-                  {blessing.title}
+                  {shareTitle}
                 </h3>
                 <p
                   className="text-xs leading-relaxed mb-3"
                   style={{ color: isLight ? '#4A3B32' : '#C7C4D8' }}
                 >
-                  {blessing.openingLine}
+                  {shareOpening}
                 </p>
 
                 {/* Quran ayah text */}
@@ -637,20 +677,26 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                   }}
                 >
                   <p
+                    {...AR_TEXT}
                     className="font-quran text-base sm:text-lg leading-[2.05]"
                     style={{ color: isLight ? '#2A1F19' : '#E4C368' }}
                   >
                     ﴿{blessing.quran.textUthmani}﴾
                   </p>
+                  {enVerse && (
+                    <p className="text-[11px] leading-relaxed mt-1.5" style={{ color: isLight ? '#4A3B32' : '#C7C4D8' }}>
+                      “{enVerse}”
+                    </p>
+                  )}
                   <span
                     className="text-[10px] block mt-1.5"
                     style={{ color: isLight ? '#6B5A4E' : '#AEAECB' }}
                   >
-                    سورة {blessing.quran.surahName} · الآية {toArabicNumerals(blessing.quran.ayahNumber)}
+                    {ayahRef}
                   </span>
                 </div>
 
-                {(contentMode === 'tadabbur' || contentMode === 'full') && blessing.tadabbur && (
+                {(contentMode === 'tadabbur' || contentMode === 'full') && shareTadabbur && (
                   <p
                     className="text-xs leading-relaxed mt-3 border-t pt-2.5 line-clamp-3"
                     style={{
@@ -658,7 +704,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                       borderColor: isLight ? '#DCCFBE' : '#2E2E4A'
                     }}
                   >
-                    {blessing.tadabbur}
+                    {shareTadabbur}
                   </p>
                 )}
 
@@ -670,7 +716,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                       borderColor: isLight ? '#DCCFBE' : '#2E2E4A'
                     }}
                   >
-                    «{blessing.duaa}»
+                    {E && en?.duaa?.text ? `“${shareDuaa}”` : `«${blessing.duaa}»`}
                   </p>
                 )}
               </div>
@@ -681,7 +727,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
                   className="font-serif text-base font-bold leading-none"
                   style={{ color: isLight ? '#2A1F19' : '#E4C368' }}
                 >
-                  الحمد · لتأمل النعم
+                  {t('share.out.brand')}
                 </span>
                 <div
                   className="w-20 h-[1.5px] rounded-full"
@@ -703,7 +749,7 @@ export const ShareCardModal: React.FC<ShareCardModalProps> = ({
               <span>{t('share.textPreview')}</span>
               <span className="text-[11px] text-[#E4C368]">{t('share.textStyle')}</span>
             </div>
-            <pre {...AR_TEXT} className="w-full p-4 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-xs sm:text-sm text-[#EDEDF5] font-sans whitespace-pre-wrap leading-relaxed max-h-[280px] overflow-y-auto text-right select-all">
+            <pre {...(E ? { lang: 'en', dir: 'auto' as const } : AR_TEXT)} className={`w-full p-4 rounded-2xl bg-[#1E1E38] border border-[#2E2E4A] text-xs sm:text-sm text-[#EDEDF5] font-sans whitespace-pre-wrap leading-relaxed max-h-[280px] overflow-y-auto select-all ${E ? 'text-start' : 'text-right'}`}>
               {textToCopy}
             </pre>
           </div>

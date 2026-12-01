@@ -1,0 +1,1066 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/afiyah-04",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_311": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Sweat",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Sweat",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Drops that leave your body in times of effort and heat, cooling it and protecting it, and bearing witness to your toil.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “We have certainly created man into hardship.” Life is struggle, and the body is made ready for it. Sweat is the sign of effort, and it is itself a blessing that protects the body from heat. Reflect that the sweat of earning what is lawful is an honour, and that real rest after tiredness is in obeying Allah.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the strength You created in us. O Allah, let our effort be in Your path.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what effort did you make today that you hope Allah will reward?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the sweat on your brow after a tiring job you finished.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a body that does not sweat… heating up with every effort, and nothing to cool it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Heat building up inside… until everything stops.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: We have certainly created man into hardship; into toil and struggle, and Allah helped him with it through what He created in him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for a body that helps me through tiredness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "We have certainly created man into hardship.",
+    "ref": "Al-Balad 90:4",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Verily I saw the Prophet (ﷺ) being inspired divinely on a very cold day and noticed the sweat dropping from his forehead (as the Inspiration was over).",
+    "source": "Sahih al-Bukhari 2",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "We have created man in the best of forms and the most upright of builds, able to act and to do strenuous work.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_312": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Saliva",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Saliva",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Water in your mouth that helps you speak, swallow and taste, and protects your teeth.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Moses, peace be upon him, prayed: “And untie the knot from my tongue That they may understand my speech.” He asked for speech to be made easy for him. And you speak every day with ease, because Allah prepared your mouth for it. Reflect on small blessings you do not recognise until you lose them.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for making speech easy for us. O Allah, keep our tongues moist with Your remembrance.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what kind word do you want your tongue to say today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and swallow slowly, and feel how easy it is.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a mouth that is always dry… speaking is hard, swallowing hurts, and food has no taste.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A thirst that is never quenched… and every mouthful takes effort.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Moses prayed: untie the knot from my tongue that they may understand my speech; ease of speech is a blessing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for a mouth that helps me speak and eat.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And untie the knot from my tongue That they may understand my speech.",
+    "ref": "Taa-Haa 20:27–28",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Aisha: The Prophet (ﷺ) used to say to the patient, \"In the Name of Allah The earth of our land and the saliva of some of us cure our patient.\"",
+    "source": "Sahih al-Bukhari 5745",
+    "translation": "Muhsin Khan",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So he asked Allah to untie a knot from it, so that they would understand what he said.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     6
+    ]
+   }
+  },
+  "blessing_313": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Appetite",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Appetite",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A desire for food that calls you to eat, so you eat with pleasure, and your body grows strong.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says of the people of Paradise: “And We will provide them with fruit and meat from whatever they desire.” He made fulfilling desire part of the bliss. Appetite in this world is a blessing too, calling you to what sustains your body. Reflect on eating in the name of Allah, with your right hand, from what is in front of you.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for food and appetite. O Allah, bless us in what You have provided us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how will you make your food an act of worship today, by saying Bismillah and giving thanks?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the gentle hunger before a meal you love.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you had lost your appetite… food in front of you and you do not want it, and your body growing weak.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "The sick who desire nothing… and food becomes a burden, not a pleasure.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and We will provide them with fruit and meat from whatever they desire; lawful desire is part of Allah's bliss.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me desire food.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We will provide them with fruit and meat from whatever they desire.",
+    "ref": "At-Tur 52:22",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Umar bin Abi Salama: I was a boy under the care of Allah's Messenger (ﷺ) and my hand used to go around the dish while I was eating. So Allah's Messenger (ﷺ) said to me, 'O boy! Mention the Name of Allah and eat with your right hand, and eat of the dish what is nearer to you.\" Since then I have applied those instructions when eating.",
+    "source": "Sahih al-Bukhari 5376",
+    "translation": "Muhsin Khan",
+    "cite": [
+     8
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "We provided the people of Paradise from Our vast bounty and Our abundant provision.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     9
+    ]
+   }
+  },
+  "blessing_314": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Healing Wounds",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Healing wounds",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A wound that bleeds then stops, then heals by itself, as if there were a doctor in your body you cannot see.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We send down of the Qur'an that which is healing and mercy for the believers”. Healing is from Allah: in the body, through the power to heal He created in it, and in the heart, through the Qur'an He sent down. Reflect that the wounds in your heart may heal too, as the wounds of your body have healed.",
+    "translation": "AI",
+    "cite": [
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for healing. O Allah, heal the wounds of our bodies and our hearts.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what wound in your life has healed, that you thank Allah for healing?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember an old wound that healed, leaving only a small mark.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every wound staying open… the bleeding never stopping, the skin never closing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Fear of every scratch… and a fragile life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and We send down of the Qur'an that which is healing and mercy; Allah heals the wounds that show and the wounds within.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who heals my wounds.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We send down of the Qur'an that which is healing and mercy for the believers, but it does not increase the wrongdoers except in loss.",
+    "ref": "Al-Israa 17:82",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"If Allah wants to do good to somebody, He afflicts him with trials.\"",
+    "source": "Sahih al-Bukhari 5645",
+    "translation": "Muhsin Khan",
+    "cite": [
+     11
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Narrated `Aisha: The Prophet (ﷺ) used to treat some of his wives by passing his right hand over the place of ailment and used to say, \"O Lord of the people! Remove the difficulty and bring about healing as You are the Healer. There is no healing but Your Healing, a healing that will leave no ailment.\"",
+    "source": "Sahih al-Bukhari 5750",
+    "translation": "Muhsin Khan",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So the Qur'an contains healing and mercy.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_315": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Pregnancy and Birth",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Pregnancy and birth",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A life that grows within three darknesses, then comes out into the light: a miracle repeated every day.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “He creates you in the wombs of your mothers, creation after creation, within three darknesses. That is Allah, your Lord”. Stage after stage, in darknesses no one can reach, and Allah shapes you and cares for you. Reflect that your mother carried you in those darknesses, and that Allah was arranging your affairs before you knew yourself.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for creating us in our mothers' wombs. O Allah, grant everyone who has been deprived good offspring.",
+    "translation": "AI",
+    "note": "Echoes Zechariah's dua in the Qur'an (Al 'Imran 3:38); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what will you say to your mother today in thanks for what she carried for you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that you were once a foetus in the darkness of your mother's womb.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no pregnancy and no birth… no children, no new generations, and no joy at a newborn.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Silent homes and barren wombs… and life cut short.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: He creates you in the wombs of your mothers, creation after creation, within three darknesses.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who created me in my mother's womb and then brought me out.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He created you from one soul. Then He made from it its mate, and He produced for you from the grazing livestock eight mates. He creates you in the wombs of your mothers, creation after creation, within three darknesses. That is Allah, your Lord; to Him belongs dominion. There is no deity except Him, so how are you averted?",
+    "ref": "Az-Zumar 39:6",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "(The matter of the Creation of) a human being is put together in the womb of the mother in forty days, and then he becomes a clot of thick blood for a similar period, and then a piece of flesh for a similar period. Then Allah sends an angel who is ordered to write four things. He is ordered to write down his (i.e. the new creature's) deeds, his livelihood, his (date of) death, and whether he will be blessed or wretched (in religion).",
+    "source": "Sahih al-Bukhari 3208",
+    "translation": "Muhsin Khan",
+    "cite": [
+     15
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "My Lord, grant me from Yourself a good offspring. Indeed, You are the Hearer of supplication.",
+    "ref": "Aal-i-Imraan 3:38",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He creates you in the wombs of your mothers, stage after stage of creation, in the darknesses of the belly, the womb and the placenta.",
+    "attribution": "A selection of scholars, al-Tafsir al-Muyassar",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_316": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Growth",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Growth",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "You were small and then you grew, as a seed sprouts until it becomes a tree, by the power of Allah.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And Allah has caused you to grow from the earth a [progressive] growth.” He likened the creation and growth of man to the sprouting of plants. A small seed becomes a tree, and a weak child becomes a man. Reflect that growth does not stop at the body: your soul and your knowledge can keep growing as long as you live.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for making us grow. O Allah, make us grow well in Your religion.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: in which part of your life do you want to grow this year?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a picture of yourself as a child, then look at yourself now.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine staying in one state… not growing, not changing, not getting older.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Children who never grow up, bodies that never develop… and a life at a standstill.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and Allah has caused you to grow from the earth a progressive growth; your growth is like a plant's growth, by Allah's command.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me grow.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And Allah has caused you to grow from the earth a [progressive] growth.",
+    "ref": "Nooh 71:17",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "When He created your father Adam while you were in his loins.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     18
+    ]
+   }
+  },
+  "blessing_317": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Energy and Vitality",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Energy",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Energy in the morning that pushes you to work, and a vitality that makes your day fruitful.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And made the day for livelihood”. He made the day for striving and working, after a night for rest. Energy in the day is a blessing that begins with waking up and remembering Allah. Reflect that whoever begins their day with the remembrance of Allah begins it energetic and in good spirits.",
+    "translation": "AI",
+    "cite": [
+     19
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for energy and strength. O Allah, bless us in our time.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what gives you energy in your day? And how do you keep it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the energy of the morning after a peaceful sleep.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine constant sluggishness… waking tired, dragging through your day, unable to do anything.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Tasks put off, dreams on hold… because the body will not rise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and made the day for livelihood; the day is the time for movement and striving.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me energy.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And made the day for livelihood",
+    "ref": "An-Naba 78:11",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Satan puts three knots at the back of the head of any of you if he is asleep. On every knot he reads and exhales the following words, 'The night is long, so stay asleep.' When one wakes up and remembers Allah, one knot is undone; and when one performs ablution, the second knot is undone, and when one prays the third knot is undone and one gets up energetic with a good heart in the morning; otherwise one gets up lazy and with a mischievous heart.\"",
+    "source": "Sahih al-Bukhari 1142",
+    "translation": "Muhsin Khan",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And We made the day a means of livelihood, in which you spread out for your living and strive for your interests.",
+    "attribution": "A selection of scholars, al-Tafsir al-Muyassar",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_318": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Mental Health",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Mental health",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A soul at peace, a calm heart and a settled mind, with which you live your days in peace.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “O mankind, there has to come to you instruction from your Lord and healing for what is in the breasts and guidance and mercy for the believers.” Hearts have illnesses as bodies do, and the Qur'an is a healing for them. Reflect that caring for yourself is worship, and that asking for help when you need it is not weakness.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the wellbeing of our souls. O Allah, heal our hearts, and take away from us worry and sorrow.",
+    "translation": "AI",
+    "note": "Echoes a prophetic dua seeking refuge from worry and sorrow (Sahih al-Bukhari 2893); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what eases your soul when it is troubled?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and gently ask yourself: how are you on the inside?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a soul that is always troubled… anxiety that never settles, sadness without reason, and exhausting thoughts.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Heavy days even when the body is healthy… because the inside is not well.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: there has come to you instruction from your Lord and healing for what is in the breasts; Allah sent down healing for souls.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the wellbeing of my soul.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O mankind, there has to come to you instruction from your Lord and healing for what is in the breasts and guidance and mercy for the believers.",
+    "ref": "Yunus 10:57",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Salamah bin 'Ubaidullah bin Mihsan Al-Khatmi narrated from his father -and he was a Companion- who said: \"The Messenger of Allah (s.a.w) said: \"Whoever among you wakes up in the morning secured in his dwelling, healthy in his body, having his food for the day,then it is as if the world has been gathered for him.'\"",
+    "source": "Jami' at-Tirmidhi 2346",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     22
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "O Allah! I seek refuge with You from distress and sorrow, from helplessness and laziness, from miserliness and cowardice, from being heavily in debt and from being overcome by men.\"",
+    "source": "Sahih al-Bukhari 2893",
+    "translation": "Muhsin Khan",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And it is this Qur'an: a healing for what is in the hearts, from the illnesses of desires that turn one away from submitting to the Law, and the illnesses of doubts.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  },
+  "blessing_319": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Hair and Nails",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Hair and nails",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Adornment and protection, growing without pain and cut without pain, which Allah made part of the natural ways of the fitrah.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “He created the heavens and earth in truth and formed you and perfected your forms; and to Him is the [final] destination.” A beautiful form includes all its details. And caring for hair and nails is part of the fitrah the Prophet ﷺ taught. Reflect that cleanliness and moderate adornment are thanks for a beautiful form.",
+    "translation": "AI",
+    "cite": [
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for our beautiful forms. O Allah, make our character beautiful, as You made our form beautiful by Your grace.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Musnad Ahmad); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you care for your appearance out of gratitude, not pride?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and touch your hair, and bring to mind that it grows every day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine cutting your hair and nails hurt… every time a wound and bleeding.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Or that they never grew… and nothing renewed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and formed you and perfected your forms; even your hair and nails are part of your fine form.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made my form beautiful.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He created the heavens and earth in truth and formed you and perfected your forms; and to Him is the [final] destination.",
+    "ref": "At-Taghaabun 64:3",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Five practices are characteristics of the Fitra: circumcision, shaving the pubic region, clipping the nails and cutting the moustaches short.\"",
+    "source": "Sahih al-Bukhari 5889",
+    "translation": "Muhsin Khan",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Man is the most beautiful of creatures in form, and the most splendid in appearance.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     27
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 90:4 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Balad 90:4",
+   "url": "https://quran.com/90/4"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «وَلَقَدْ رَأَيْتُهُ يَنْزِلُ عَلَيْهِ الْوَحْىُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2 (sunnah.com); Book 1, Hadith 2",
+   "url": "https://sunnah.com/bukhari:2",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 90:4",
+   "url": "https://quran.com/90:4/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 20:27–28 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:27–28",
+   "url": "https://quran.com/20/27-28"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «بِسْمِ اللَّهِ، تُرْبَةُ أَرْضِنَا. بِرِيقَةِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5745 (sunnah.com); Book 76, Hadith 60",
+   "url": "https://sunnah.com/bukhari:5745",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 20:27",
+   "url": "https://quran.com/20:27/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 52:22 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Tur 52:22",
+   "url": "https://quran.com/52/22"
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «يَا غُلاَمُ سَمِّ اللَّهَ، وَكُلْ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5376 (sunnah.com); Book 70, Hadith 4",
+   "url": "https://sunnah.com/bukhari:5376",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 52:22",
+   "url": "https://quran.com/52:22/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 17:82 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Israa 17:82",
+   "url": "https://quran.com/17/82"
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5645 (sunnah.com); Book 75, Hadith 5",
+   "url": "https://sunnah.com/bukhari:5645",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «أَذْهِبِ الْبَاسَ رَبَّ النَّاسِ، وَاشْفِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5750 (sunnah.com); Book 76, Hadith 65",
+   "url": "https://sunnah.com/bukhari:5750",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 17:82",
+   "url": "https://quran.com/17:82/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 39:6 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Az-Zumar 39:6",
+   "url": "https://quran.com/39/6"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «إِنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 3208 (sunnah.com); Book 59, Hadith 19",
+   "url": "https://sunnah.com/bukhari:3208",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 3:38",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:38",
+   "url": "https://quran.com/3/38",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 71:17 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Nooh 71:17",
+   "url": "https://quran.com/71/17"
+  },
+  {
+   "n": 18,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 71:17",
+   "url": "https://quran.com/71:17/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 78:11 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naba 78:11",
+   "url": "https://quran.com/78/11"
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «يَعْقِدُ الشَّيْطَانُ عَلَى قَافِيَةِ رَأْسِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1142 (sunnah.com); Book 19, Hadith 23",
+   "url": "https://sunnah.com/bukhari:1142",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 10:57 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yunus 10:57",
+   "url": "https://quran.com/10/57"
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «مَنْ أَصْبَحَ مِنْكُمْ آمِنًا فِي…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2346 (sunnah.com); Book 36, Hadith 43",
+   "url": "https://sunnah.com/tirmidhi:2346",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2893 (sunnah.com); Book 56, Hadith 108",
+   "url": "https://sunnah.com/bukhari:2893",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 10:57",
+   "url": "https://quran.com/10:57/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 64:3 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Taghaabun 64:3",
+   "url": "https://quran.com/64/3"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «الْفِطْرَةُ خَمْسٌ ـ أَوْ خَمْسٌ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5889 (sunnah.com); Book 77, Hadith 106",
+   "url": "https://sunnah.com/bukhari:5889",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 27,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 64:3",
+   "url": "https://quran.com/64:3/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -461,10 +461,10 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             {currentStep.type === 'hamd' && en && enSection && (
               <SourcesList
                 section={enSection}
-                nums={citedNumbers([en.quran, ...(en.istisharSteps ?? []), en.duaa])}
+                nums={citedNumbers([en.quran, ...(en.istisharSteps ?? []), en.duaa, en.duaaSourced])}
               />
             )}
-            {currentStep.type === 'hamd' && <SourcedDuaa duaa={blessing.duaaSourced} />}
+            {currentStep.type === 'hamd' && <SourcedDuaa duaa={blessing.duaaSourced} en={en?.duaaSourced} section={enSection} />}
           </div>
         )}
 

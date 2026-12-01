@@ -28,6 +28,8 @@ import i18n from 'i18next';
 import { useLang, AR_TEXT } from '../../i18n';
 import { formatNumber, formatPercent } from '../../i18n/format';
 import { useLocalDay } from '../../lib/dates';
+import { useAdhkarEn, citedNumbers } from '../../i18n/content';
+import { EnText, SourcesList } from '../common/ContentTranslation';
 
 interface HisnScreenProps {
   triggerHaptic: (type?: 'light' | 'medium' | 'heavy' | 'success') => void;
@@ -86,6 +88,9 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
   const { t, dir } = useLang();
   const recommended = useMemo(() => getRecommendedCategoryForCurrentTime(), []);
   const { tip: dailyTip } = useMemo(() => getDailyHisnTip(), []);
+  const adhkarEn = useAdhkarEn();
+  const enItem = adhkarEn.item;
+  const enTip = adhkarEn.tip(dailyTip.id);
   const [selectedCategory, setSelectedCategory] = useState<HisnCategoryId>(
     initialCategory || recommended.categoryId
   );
@@ -372,9 +377,15 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
               <span className="text-[11px] font-bold text-[#E4C368] block">
                 {t('hisn.tipLabel')}
               </span>
-              <h2 {...AR_TEXT} className="text-sm font-serif font-bold text-[#EDEDF5]">
-                {dailyTip.title}
-              </h2>
+              {enTip?.title?.text ? (
+                <h2 lang="en" className="text-sm font-serif font-bold text-[#EDEDF5]">
+                  {enTip.title.text}
+                </h2>
+              ) : (
+                <h2 {...AR_TEXT} className="text-sm font-serif font-bold text-[#EDEDF5]">
+                  {dailyTip.title}
+                </h2>
+              )}
             </div>
           </div>
 
@@ -401,9 +412,15 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
           </button>
         </div>
 
-        <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed">
-          {dailyTip.content}
-        </p>
+        {enTip?.content?.text ? (
+          <p lang="en" dir="ltr" className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed text-start">
+            {enTip.content.text}
+          </p>
+        ) : (
+          <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed">
+            {dailyTip.content}
+          </p>
+        )}
 
         <div
           {...AR_TEXT}
@@ -420,6 +437,18 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
             {dailyTip.source}
           </span>
         </div>
+        {enTip?.evidence && adhkarEn.section && (
+          <div className="space-y-1">
+            <EnText field={enTip.evidence} section={adhkarEn.section} quoted className="text-xs text-[#E4C368] leading-relaxed" />
+            {enTip.evidence.kind === 'hadith' && enTip.evidence.text && (
+              <p lang="en" dir="ltr" className="text-[11px] text-[#AEAECB] text-start">
+                {enTip.evidence.source}
+                {enTip.evidence.translation ? ` · ${enTip.evidence.translation}` : ''}
+              </p>
+            )}
+            <SourcesList section={adhkarEn.section} nums={citedNumbers([enTip.evidence])} />
+          </div>
+        )}
       </GlassCard>
 
       {/* Daily Time-Divided Wirds (أذكار الصباح · أذكار المساء · أذكار الصلاة) with Progress Indicators */}
@@ -734,7 +763,7 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                         backgroundColor: 'var(--bg-sunken)'
                       }}
                     >
-                      {item.title}
+                      {enItem(item.id)?.title?.text ? <span lang="en">{enItem(item.id)!.title!.text}</span> : item.title}
                     </span>
                   </div>
 
@@ -802,6 +831,17 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                     {item.isQuran ? `﴿${item.text}﴾` : item.text}
                   </p>
                 </div>
+                {enItem(item.id)?.text && adhkarEn.section && (
+                  <div className="px-1 -mt-1 space-y-1" onClick={(e) => e.stopPropagation()}>
+                    <EnText field={enItem(item.id)!.text} section={adhkarEn.section} quoted className="text-sm text-[#EDEDF5] leading-relaxed" />
+                    {enItem(item.id)!.text!.kind === 'hadith' && enItem(item.id)!.text!.text && (
+                      <p lang="en" dir="ltr" className="text-[11px] text-[#AEAECB] text-start">
+                        {enItem(item.id)!.text!.source}
+                        {enItem(item.id)!.text!.translation ? ` · ${enItem(item.id)!.text!.translation}` : ''}
+                      </p>
+                    )}
+                  </div>
+                )}
 
                 {/* Virtue & Source */}
                 {item.virtue && (
@@ -809,6 +849,17 @@ export const HisnScreen: React.FC<HisnScreenProps> = ({
                     <span className="font-semibold text-[#C8A951]">{t('hisn.virtue')}</span>
                     <span {...AR_TEXT}>{item.virtue}</span>
                   </p>
+                )}
+                {enItem(item.id)?.virtue && adhkarEn.section && (
+                  <div className="px-1 space-y-1" onClick={(e) => e.stopPropagation()}>
+                    <EnText field={enItem(item.id)!.virtue} section={adhkarEn.section} className="text-xs text-[#AEAECB] leading-relaxed" />
+                    <SourcesList section={adhkarEn.section} nums={citedNumbers([enItem(item.id)!.text, enItem(item.id)!.virtue])} />
+                  </div>
+                )}
+                {enItem(item.id) && !enItem(item.id)!.virtue && adhkarEn.section && (
+                  <div className="px-1" onClick={(e) => e.stopPropagation()}>
+                    <SourcesList section={adhkarEn.section} nums={citedNumbers([enItem(item.id)!.text])} />
+                  </div>
                 )}
 
                 {/* Bottom Interactive Counter Bar */}

@@ -1,4 +1,16 @@
 export const share = {
+  out: {
+    theme: 'Theme',
+    verse: 'The verse',
+    ayahRef: '{{ref}}',
+    tadabbur: 'A pause to reflect',
+    hadith: 'From the guidance of the Prophet ﷺ',
+    duaa: 'Dua for this blessing',
+    signature: '— Alhamd, an app for reflecting on blessings',
+    brand: 'Alhamd · reflecting on blessings',
+    titlePrefix: 'Blessing: ',
+    translation: 'English'
+  },
   title: 'Share and keep this blessing',
   subtitle: 'Copy the blessing as nicely formatted text, or create a custom image to keep',
   close: 'Close sharing',
@@ -14,7 +26,7 @@ export const share = {
   themeDay: 'Day',
   imageSavedNote: 'Your image has been created and downloaded to your device',
   textPreview: 'Preview of the text, ready to copy:',
-  textStyle: 'Decorated Arabic layout',
+  textStyle: 'Decorated layout',
   imageSaved: 'Image saved',
   generating: 'Creating the image...',
   saveImage: 'Create and save an image',

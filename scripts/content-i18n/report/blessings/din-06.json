@@ -1,0 +1,32 @@
+[
+ {
+  "id": "blessing_216",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from a prophetic dua (Jami' at-Tirmidhi 3513); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_216",
+  "field": "duaaSourced",
+  "issue": "second-copy",
+  "note": "Jami' at-Tirmidhi 3513: English from fawazahmed0/hadith-api (a second copy of sunnah.com)"
+ },
+ {
+  "id": "blessing_216",
+  "field": "duaaSourced",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3513: translator to confirm"
+ },
+ {
+  "id": "blessing_221",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 108:1, quotes 108:1-2"
+ },
+ {
+  "id": "blessing_224",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 79:40, quotes 79:40-41"
+ }
+]

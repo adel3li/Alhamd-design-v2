@@ -2,7 +2,7 @@
 export const content = {
   draftBadge: 'ترجمة مسودة · لم تُراجع بعد',
   sources: 'المصادر',
-  viewOnQaf: 'عرض في قاف',
+  viewOnQaf: 'عرض المصدر',
   saheeh: 'صحيح إنترناشونال',
   partOfVerse: 'جزء من الآية',
   hadithPending: 'الترجمة الإنجليزية بانتظار ترجمة منشورة لمترجم معروف.',

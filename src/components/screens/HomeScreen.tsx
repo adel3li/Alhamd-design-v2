@@ -8,6 +8,9 @@ import { ShareCardModal } from '../common/ShareCardModal';
 import { HisnCategoryId } from '../../data/hisnAlMuslim';
 import { useLang, AR_TEXT } from '../../i18n';
 import { categoryName } from '../../i18n/categories';
+import { useContentEn, useAdhkarEn, citedNumbers } from '../../i18n/content';
+import { EnText, OurText, DraftBadge, SourcesList } from '../common/ContentTranslation';
+import { inspirations } from '../../data/inspirations';
 
 interface HomeScreenProps {
   blessing: Blessing;
@@ -36,6 +39,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
   const { t, dir } = useLang();
   const hijriToday = getFormattedHijriDate();
+  const enLoc = useContentEn().blessing(blessing.id);
+  const en = enLoc?.value;
+  const enSection = enLoc?.section;
+  const adhkarEn = useAdhkarEn();
+  const enInspiration = adhkarEn.inspiration(inspirations.indexOf(inspiration))?.text;
 
   // Scholar name display rule from A4: only show if not generic starting with مستفاد / مأثور / إشارة
   const showScholarName = blessing.scholarQuote.scholar && 
@@ -148,6 +156,18 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
           </div>
         )}
+        {showInspiration && enInspiration && adhkarEn.section && (
+          <div className="mt-3 px-2 space-y-2">
+            <EnText field={enInspiration} section={adhkarEn.section} quoted className="text-sm sm:text-base text-[#EDEDF5] leading-relaxed" />
+            {enInspiration.kind === 'hadith' && enInspiration.text && (
+              <p lang="en" dir="ltr" className="text-[11px] text-[#AEAECB] text-start">
+                {enInspiration.source}
+                {enInspiration.translation ? ` · ${enInspiration.translation}` : ''}
+              </p>
+            )}
+            <SourcesList section={adhkarEn.section} nums={citedNumbers([enInspiration])} />
+          </div>
+        )}
       </GlassCard>
 
       {/* 3. Divider with "نعمة اليوم" Badge */}
@@ -210,15 +230,25 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
           </div>
 
+          {enSection && (
+            <div className="mb-2">
+              <DraftBadge section={enSection} />
+            </div>
+          )}
+
           {/* Blessing Title */}
-          <h1 {...AR_TEXT} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
-            {blessing.title}
-          </h1>
+          <OurText field={en?.title} section={enSection} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
+            <h1 {...AR_TEXT} className="text-2xl sm:text-3xl md:text-4xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-3 leading-[1.45]">
+              {blessing.title}
+            </h1>
+          </OurText>
 
           {/* Opening Line */}
-          <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
-            {blessing.openingLine}
-          </p>
+          <OurText field={en?.openingLine} section={enSection} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
+            <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.9] max-w-md mx-auto mb-6">
+              {blessing.openingLine}
+            </p>
+          </OurText>
 
           {/* Sacred Quran Ayah Block (Sunken surface, Amiri Quran font, Gold in Layl / Ink #2A1F19 in Nahar) */}
           <div
@@ -241,6 +271,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </span>
             </div>
           </div>
+          {en?.quran && enSection && (
+            <div className="w-full -mt-3 mb-6 px-1">
+              <EnText field={en.quran} section={enSection} quoted className="text-sm sm:text-base text-[#EDEDF5] leading-relaxed" />
+            </div>
+          )}
 
           {/* Collapsible «تدبّر النعمة» (Tadabbur section) */}
           <div className="w-full border-t border-[#2E2E4A]/80 pt-4 mb-6">
@@ -267,6 +302,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     <span {...AR_TEXT} className="text-xs sm:text-sm text-[#AEAECB] block pt-0.5">
                       {blessing.hadith.source} {blessing.hadith.grade ? `(${blessing.hadith.grade})` : ''}
                     </span>
+                    {en?.hadith && enSection && <EnText field={en.hadith} section={enSection} />}
                   </div>
                 )}
 
@@ -274,9 +310,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 {blessing.tadabbur && (
                   <div className={`space-y-2 ${blessing.hadith?.text ? 'border-t border-[#2E2E4A]/50 pt-4' : ''}`}>
                     <span className="text-sm font-bold text-[#C8A951] block">{t('home.tadabburLabel')}</span>
-                    <p {...AR_TEXT} className="text-base sm:text-lg text-[#C7C4D8] leading-[1.95]">
-                      {blessing.tadabbur}
-                    </p>
+                    <OurText field={en?.tadabbur} section={enSection} className="text-base sm:text-lg text-[#C7C4D8] leading-[1.8]">
+                      <p {...AR_TEXT} className="text-base sm:text-lg text-[#C7C4D8] leading-[1.95]">
+                        {blessing.tadabbur}
+                      </p>
+                    </OurText>
                   </div>
                 )}
 
@@ -292,6 +330,9 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                       </span>
                     )}
                   </div>
+                )}
+                {en?.scholarQuote && enSection && blessing.scholarQuote?.text && (
+                  <EnText field={en.scholarQuote} section={enSection} quoted className="text-sm text-[#C7C4D8] italic leading-relaxed" />
                 )}
 
                 {/* Share Tadabbur Button */}
@@ -310,6 +351,15 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
             )}
           </div>
+
+          {en && enSection && (
+            <div className="w-full mb-4">
+              <SourcesList
+                section={enSection}
+                nums={citedNumbers([en.title, en.openingLine, en.quran, ...(showTadabbur ? [en.hadith, en.tadabbur, en.scholarQuote] : [])])}
+              />
+            </div>
+          )}
 
           {/* Primary CTA Button: «استشعر النعمة» */}
           {isCompletedToday ? (

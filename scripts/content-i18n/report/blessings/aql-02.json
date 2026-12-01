@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blessing_363",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 94:5, quotes 94:5-6"
+ },
+ {
+  "id": "blessing_363",
+  "field": "duaaSourced",
+  "issue": "manual",
+  "note": "Sahih Muslim 2730a: matched by hand"
+ },
+ {
+  "id": "blessing_363",
+  "field": "duaaSourced",
+  "issue": "source",
+  "note": "app: صحيح البخاري; found: Sahih Muslim 2730a"
+ },
+ {
+  "id": "blessing_363",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sahih Muslim 2730a: The app cites Sahih al-Bukhari 6345, where the published English gives this dua in transliteration only; the English here is from Sahih Muslim 2730a, the same dua narrated by Ibn 'Abbas."
+ }
+]

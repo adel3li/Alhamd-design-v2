@@ -1,0 +1,242 @@
+[
+ {
+  "id": "morning-ayat-kursi",
+  "field": "virtue",
+  "issue": "not-found",
+  "note": "This virtue is narrated by an-Nasa'i in al-Sunan al-Kubra and by al-Hakim, which have no published English on sunnah.com. Not AI-translated."
+ },
+ {
+  "id": "morning-sayyid-istighfar",
+  "field": "text",
+  "issue": "translator",
+  "note": "Sunan an-Nasa'i 5522: translator to confirm"
+ },
+ {
+  "id": "morning-sayyid-istighfar",
+  "field": "text",
+  "issue": "english-note",
+  "note": "Sahih al-Bukhari 6306 gives this dua in transliteration only; the English is from Sunan an-Nasa'i 5522, the same dua narrated by Shaddad bin Aws."
+ },
+ {
+  "id": "morning-asbahna-mulk",
+  "field": "text",
+  "issue": "english-note",
+  "note": "The published English gives the full wording only for the evening version (see the evening adhkar). The morning version is the same, with morning in place of evening and day in place of night."
+ },
+ {
+  "id": "morning-asbahna-mulk",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "morning-niamah-shukr",
+  "field": "text",
+  "issue": "english-note",
+  "note": "The published English does not render the words «or to any of Your creation» (أو بأحد من خلقك)."
+ },
+ {
+  "id": "morning-radhitu-billah",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3389: translator to confirm"
+ },
+ {
+  "id": "morning-radhitu-billah",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3389: translator to confirm"
+ },
+ {
+  "id": "evening-amsayna-mulk",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "evening-niamah-shukr",
+  "field": "text",
+  "issue": "not-found",
+  "note": "The published English (Sunan Abi Dawud 5073) gives only the morning wording, and says the same is said in the evening. There is no separate published English for the evening wording. Not AI-translated."
+ },
+ {
+  "id": "evening-afiyah",
+  "field": "text",
+  "issue": "translator",
+  "note": "Sunan Ibn Majah 3871: translator to confirm"
+ },
+ {
+  "id": "evening-ya-hayyu-qayyum",
+  "field": "text",
+  "issue": "not-found",
+  "note": "This full wording is narrated by al-Hakim and by an-Nasa'i in al-Sunan al-Kubra, which have no published English on sunnah.com. Not AI-translated."
+ },
+ {
+  "id": "evening-ya-hayyu-qayyum",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "prayer-istighfar-salam",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "prayer-tahlil",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "sleep-bismika-rabbi",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3401: translator to confirm"
+ },
+ {
+  "id": "sleep-bismika-rabbi",
+  "field": "text",
+  "issue": "english-note",
+  "note": "The app cites al-Bukhari and Muslim; the English is from Jami' at-Tirmidhi 3401, the same dua narrated by Abu Hurairah."
+ },
+ {
+  "id": "sleep-bismika-rabbi",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "sleep-alhamdulillah-kafani",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "sleep-waking-up",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "home-entering",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary of the virtue; AI translation."
+ },
+ {
+  "id": "dua-yunus",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3505: translator to confirm"
+ },
+ {
+  "id": "dua-hamm-huzn",
+  "field": "text",
+  "issue": "not-found",
+  "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated."
+ },
+ {
+  "id": "dua-hamm-huzn",
+  "field": "virtue",
+  "issue": "not-found",
+  "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this hadith on sunnah.com. Not AI-translated."
+ },
+ {
+  "id": "dua-rabbana-atina",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary; that it was his most frequent dua is reported in Sahih al-Bukhari 6389. AI translation."
+ },
+ {
+  "id": "dhikr1",
+  "field": "text",
+  "issue": "adapted",
+  "note": "A common formula of blessings on the Prophet ﷺ; AI translation."
+ },
+ {
+  "id": "dhikr2",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3601: translator to confirm"
+ },
+ {
+  "id": "dhikr2",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3601: translator to confirm"
+ },
+ {
+  "id": "dhikr3",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Sunan Ibn Majah 3818: translator to confirm"
+ },
+ {
+  "id": "dhikr4",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3465: translator to confirm"
+ },
+ {
+  "id": "dhikr4",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3465: translator to confirm"
+ },
+ {
+  "id": "dhikr5",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3505: translator to confirm"
+ },
+ {
+  "id": "dhikr6",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3524: translator to confirm"
+ },
+ {
+  "id": "dhikr6",
+  "field": "virtue",
+  "issue": "adapted",
+  "note": "Our summary; AI translation."
+ },
+ {
+  "id": "dhikr7",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3383: translator to confirm"
+ },
+ {
+  "id": "dhikr8",
+  "field": "text",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3389: translator to confirm"
+ },
+ {
+  "id": "dhikr8",
+  "field": "virtue",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3389: translator to confirm"
+ },
+ {
+  "id": "inspiration3",
+  "field": "text",
+  "issue": "not-found",
+  "note": "Narrated by Ahmad (Musnad Ahmad), which has no published English for this wording on sunnah.com; only its second sentence appears, in Jami' at-Tirmidhi 1955. Not AI-translated."
+ },
+ {
+  "id": "tip-3",
+  "field": "evidence",
+  "issue": "english-note",
+  "note": "The app cites al-Bukhari and Muslim; the English is from Sahih Muslim 783b."
+ },
+ {
+  "id": "tip-5",
+  "field": "evidence",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3375: translator to confirm"
+ }
+]

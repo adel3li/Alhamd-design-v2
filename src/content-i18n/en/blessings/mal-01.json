@@ -1,0 +1,1279 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/mal-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_029": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Wealth",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Wealth",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The money in your hand, little or much, is a trust and a test… and a blessing if you know its door.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The Prophet ﷺ did not condemn wealth outright; he praised good wealth in the hands of a good person. Wealth is a great servant and a bad master. And the promise of the verse is clear: “But whatever thing you spend [in His cause] - He will compensate it; and He is the best of providers.” A guarantee of replacement from the best of providers, for charity does not decrease wealth, as the truthful one ﷺ told us. And thank Allah for a hidden blessing inside the blessing of wealth: the blessing of not needing to face people… for the dignity of a face cannot be bought back once it is spilled.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, bless us in what You have provided us, protect us from the stinginess of our souls, and make us among those who spend in ease and in hardship.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what was the last charity you gave? And what did you feel after it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and remember that today you paid for what you needed and did not hold out your hand to anyone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine all your money gone in one night… an empty pocket, a zero balance, and debts knocking at the door.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You need medicine and cannot find its price… you are too ashamed to ask… and your dignity is tested every day at every need.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… in your hand today is what suffices you; you eat from it, clothe your family and give charity. And your true wealth is that you have no need of people.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me independent of His creation… O Allah, put wealth in our hands, not in our hearts.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "But whatever thing you spend [in His cause] - He will compensate it; and He is the best of providers.",
+    "ref": "Saba 34:39",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "",
+    "source": "Musnad Ahmad (as cited by Ibn Rajab)",
+    "translation": null,
+    "cite": [
+     2
+    ],
+    "note": "No published English translation was found for this wording. Not AI-translated."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Keep wealth in your hand, not in your heart; if it is in your hand you will spend it in obedience, and if it settles in your heart it will own you.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_078": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Sufficiency",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Sufficiency",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That Allah makes you self-sufficient so you have no need to ask people; richness of the soul before richness of the hand, so you eat from your own toil and hold out your hand to no one.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “And He found you poor and made [you] self-sufficient.” He reminded His Prophet of the blessing of sufficiency after poverty. Reflect that the greatest richness is richness of the soul. That Allah protects your face from asking people, and puts your provision in His hand and not theirs, is a blessing whose worth is known to whoever has tasted the bitterness of need. And contentment is a treasure that never runs out. Imagine the weight of needing someone who has no power to harm or benefit you.",
+    "translation": "AI",
+    "cite": [
+     3
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You made me self-sufficient by Your bounty. O Allah, suffice me with what You have made lawful against what You have forbidden, and make me independent by Your bounty of all besides You.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3563); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: the blessing of not needing to ask people: how do you feel when you eat from the toil of your own hand?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember that today you eat from provision Allah drove to you, not from anyone's favour over you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if you were in need, asking people every day… the humiliation of need, the brokenness of asking, and waiting for a gift that may be withheld.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "To stand at the doors of creation, poor, waiting for what is in their hands, swallowing their reminders of favour… what weight on the soul is greater?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made you self-sufficient with what He allotted you, put in your hand what suffices you, and protected your face from the humiliation of asking.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me independent of His creation, and by His bounty sufficed me against all besides Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And He found you poor and made [you] self-sufficient.",
+    "ref": "Ad-Dhuhaa 93:8",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     3
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Wealth is not in having many possessions, but rather (true) wealth is feeling sufficiency in the soul.\"",
+    "source": "Sahih al-Bukhari 6446",
+    "translation": "Muhsin Khan",
+    "cite": [
+     4
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Abdullah reported that Allah's Messenger (ﷺ) used to supplicate (in these words): \" O Allah. I beg of Thee the right guidance, safeguard against evils, chastity and freedom from want.\"",
+    "source": "Sahih Muslim 2721a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Richness is not having many possessions; richness is richness of the soul. And whoever is content with Allah, Allah makes him independent of all besides Him.",
+    "attribution": "An allusion to an agreed-upon hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_196": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Spending in Good",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Spending",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Money you give from your hand by night or by day, secretly or openly, whose reward stays with you when everything else passes away.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes those who spend: “Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.” Spending takes away fear and grief, not only money. Reflect that the money you spend is the money that truly remains yours.",
+    "translation": "AI",
+    "cite": [
+     6
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have provided us. O Allah, make us among those who spend in Your way, and replace it for us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which door of good do you want to spend in regularly?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the last time you spent in good with a calm heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine wealth spent only on oneself… piling up and never given out, guarded and never blessed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A heart afraid for every coin… that does not know the joy of giving.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: those who spend their wealth by night and by day, secretly and publicly, will have their reward with their Lord, and no fear will there be concerning them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who provided me with something to spend from.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Those who spend their wealth [in Allah 's way] by night and by day, secretly and publicly - they will have their reward with their Lord. And no fear will there be concerning them, nor will they grieve.",
+    "ref": "Al-Baqara 2:274",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     6
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Every day two angels come down from Heaven and one of them says, 'O Allah! Compensate every person who spends in Your Cause,' and the other (angel) says, 'O Allah! Destroy every miser.' \"",
+    "source": "Sahih al-Bukhari 1442",
+    "translation": "Muhsin Khan",
+    "cite": [
+     7
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So they won what was sought and desired, and were saved from evils and what is feared.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     8
+    ]
+   }
+  },
+  "blessing_197": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Paying Off a Debt",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Paying off debt",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A weight lifted from your chest on the day you pay off your last debt, so you sleep lightly as you have not slept in a long time.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.” A mercy to the debtor, and an opportunity for the creditor. Reflect that paying off a debt is a blessing, and that giving time to someone in hardship, or forgiving them, is worship Allah loves.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every debt You have paid off for us. O Allah, pay off the debts of those in debt, and suffice us with what You have made lawful.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: do you have a debt? And what step brings you closer to paying it? And is someone in debt to you whom you could give more time?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the relief you felt when you paid off a debt.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a debt you cannot pay… worry by night, humiliation by day, and fear of every phone call.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You carry a burden that grows every month… and wait for a relief you do not know when it will come.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah commanded giving the one in hardship time until ease, and made giving it up as charity better; a mercy to debtor and creditor together.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who paid off my debt.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.",
+    "ref": "Al-Baqara 2:280",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Whoever takes the money of the people with the intention of repaying it, Allah will repay it on his behalf, and whoever takes it in order to spoil it, then Allah will spoil him.\"",
+    "source": "Sahih al-Bukhari 2387",
+    "translation": "Muhsin Khan",
+    "cite": [
+     10
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Ali [may Allah be pleased with him] narrated:that a Mukatib came to him and said: “Indeed I am not capable of my Kitabah so aid me.” He said: “Should I not teach you words that the Messenger of Allah (ﷺ) taught me? If you had a debt upon you similar to the mountain of Sir, Allah would fulfill it for you. He said: ‘Say: O Allah, suffice me with Your lawful against Your prohibited, and make me independent of all those besides You (Allāhummakfinī biḥalālika `an ḥarāmika, wa aghninī bi faḍlika `amman siwāka).’”",
+    "source": "Jami' at-Tirmidhi 3563",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     11
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And it is obligatory on him to give him time until he finds what to repay with.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     12
+    ]
+   }
+  },
+  "blessing_198": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Trade",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Trade",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A market where you buy and sell, and provision that comes to you from work and exchange both sides are pleased with.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says after the Friday prayer: “And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.” He called earning a bounty from Allah, and joined it with remembrance. Reflect that honest trade is worship, and that remembering Allah in the market protects the heart from heedlessness.",
+    "translation": "AI",
+    "cite": [
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have provided us from Your bounty. O Allah, bless our trade, and make us among the truthful in it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how can you make your work or trade a means to Allah's pleasure?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a deal whose blessing came from trustworthiness and honesty.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without trade… everyone making everything for himself, and no market bringing people together.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Needs not met, provision not moving… and a narrow life for everyone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us livelihoods on the earth.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And when the prayer has been concluded, disperse within the land and seek from the bounty of Allah, and remember Allah often that you may succeed.",
+    "ref": "Al-Jumu'a 62:10",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     13
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Hakim bin Hizam: Allah's Messenger (ﷺ) said, \"The seller and the buyer have the right to keep or return goods as long as they have not parted or till they part; and if both the parties spoke the truth and described the defects and qualities (of the goods), then they would be blessed in their transaction, and if they told lies or hid something, then the blessings of their transaction would be lost.\"",
+    "source": "Sahih al-Bukhari 2079",
+    "translation": "Muhsin Khan",
+    "cite": [
+     14
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And since being busy in trade is likely to make one heedless of the remembrance of Allah, Allah commanded remembering Him much.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     15
+    ]
+   }
+  },
+  "blessing_199": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Trustworthiness with Money",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Trustworthiness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That people trust you with their money and you keep it safe, and that you trust others and they keep your money safe.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice.” Trust covers money, secrets and work. Reflect that trust between people is a blessing that life stands upon, and that every trust you fulfil builds this trust.",
+    "translation": "AI",
+    "cite": [
+     16
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of trustworthiness. O Allah, make us among the trustworthy, and help us to fulfil the rights of others.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what trust is in your hands now that you need to fulfil?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone you trusted with something, who kept it safe.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without trustworthiness… all money stolen, every promise betrayed, and no one you can trust.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Trade stopping, relationships collapsing… because trust is gone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: indeed, Allah commands you to render trusts to whom they are due; trustworthiness is the foundation of every dealing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me trustworthiness and those who keep trusts.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, Allah commands you to render trusts to whom they are due and when you judge between people to judge with justice. Excellent is that which Allah instructs you. Indeed, Allah is ever Hearing and Seeing.",
+    "ref": "An-Nisaa 4:58",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Yusuf ibn Malik al-Makki: I used to write (the account of) the expenditure incurred on orphans who were under the guardianship of so-and-so. They cheated him by one thousand dirhams and he paid these (this amount) to them. I then got double the property which they deserved. I said (to the man: Take one thousand (dirhams) which they have taken from you (by cheating). He said: No, my father has told me that he heard the Messenger of Allah (ﷺ) say: Pay the deposit to him who deposited it with you, and do not betray him who betrays you.",
+    "source": "Sunan Abi Dawud 3534",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Trusts are everything a person has been entrusted with and commanded to carry out.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     18
+    ]
+   }
+  },
+  "blessing_200": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Inheritance",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Inheritance",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Wealth left by someone who has departed, which reaches you by a right Allah ordained, as a mercy to those who remain after them.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse says: “For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.” Allah ordained inheritance Himself, and did not leave it to people's whims. Reflect that this justice protected the weak, and that loyalty to the departed is through praying for them and making good use of what they left.",
+    "translation": "AI",
+    "cite": [
+     19
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the rights You have ordained. O Allah, have mercy on those who went before us, and make what they left us a blessing.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what did those before you leave you, whether wealth, knowledge or character? And how do you pray for them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that some of what you own today may be a trace of those who came before you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine parents departing and nothing reaching their children… the strong taking everything, and the weak deprived.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Widows and orphans without rights… and disputes that never end.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: for men is a share of what the parents and close relatives leave, and for women is a share; an obligatory share in which no one is wronged.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave everyone with a right their right.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "For men is a share of what the parents and close relatives leave, and for women is a share of what the parents and close relatives leave, be it little or much - an obligatory share.",
+    "ref": "An-Nisaa 4:7",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "You'd better leave your inheritors wealthy rather than leaving them poor, begging others.",
+    "source": "Sahih al-Bukhari 1295",
+    "translation": "Muhsin Khan",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So the Merciful, Wise Lord willed to lay down for His servants a law in which their men and women, their strong and their weak, are equal.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     21
+    ]
+   }
+  },
+  "blessing_387": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Saving",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Saving",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A little money you put aside every month, so it becomes a support for you in time of need.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And do not give the weak-minded your property, which Allah has made a means of sustenance for you”. Allah made wealth a means of upholding the interests of religion and the world, so looking after it is required. And the Prophet ﷺ used to set aside for his family their provision for a year. Reflect that moderate saving is not stinginess, but management that protects your dignity and your family's.",
+    "translation": "AI",
+    "cite": [
+     22
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for provision. O Allah, bless us in what You have given us, and free us from needing anyone but You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what small amount could you save every month?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the calm of knowing you have enough for times of hardship.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine spending everything that comes to you… then an illness or a need comes, and you find nothing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Debts piling up… and needing people at the hardest times.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: your property, which Allah has made a means of sustenance for you; wealth is a support for your life, so look after it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for what He helped me to save.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And do not give the weak-minded your property, which Allah has made a means of sustenance for you, but provide for them with it and clothe them and speak to them words of appropriate kindness.",
+    "ref": "An-Nisaa 4:5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Umar: The Prophet (ﷺ) used to sell the dates of the garden of Bani An-Nadir and store for his family so much food as would cover their needs for a whole year.",
+    "source": "Sahih al-Bukhari 5357",
+    "translation": "Muhsin Khan",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Because Allah made wealth a means of sustaining His servants in the interests of their religion and their world.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  },
+  "blessing_388": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Providing for Your Family",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Providing for family",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "What you spend on your home and your children is not only a duty, but a charity and a great reward.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it.” Each according to his ability. And the dinar with the greatest reward is a dinar you spend on your family. Reflect that every mouthful you put in your family's mouths is worship.",
+    "translation": "AI",
+    "cite": [
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what we spend on our families. O Allah, replace it for us, and bless us in it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how will you make your spending on your family this week with the intention of reward?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the last thing you bought for your family and saw the joy in their faces.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having nothing to spend on those you love… they ask and you are unable.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Heartache… and eyes waiting for what you cannot give.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: let a man of wealth spend from his wealth, and he whose provision is restricted, let him spend from what Allah has given him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who enabled me to provide for my family.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Let a man of wealth spend from his wealth, and he whose provision is restricted - let him spend from what Allah has given him. Allah does not charge a soul except [according to] what He has given it. Allah will bring about, after hardship, ease.",
+    "ref": "At-Talaaq 65:7",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: Of the dinar you spend as a contribution in Allah's path, or to set free a slave, or as a sadaqa given to a needy, or to support your family, the one yielding the greatest reward is that which you spent on your family.",
+    "source": "Sahih Muslim 995",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And this suits divine wisdom and mercy, since He made each according to his means, and lightened it for the one in hardship.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     27
+    ]
+   }
+  },
+  "blessing_389": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Goodly Loan",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "A goodly loan",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A brother who lends to you in your time of need, and does not press you if you are late, seeking by it the face of Allah.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.” Giving time to one in hardship is obligatory, and letting it go is better. And Allah overlooked the faults of a trader who used to overlook the debts of those in hardship. Reflect that a goodly loan is a door of mercy Allah opens between people.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those who helped us. O Allah, pay off our debts for us, and help us to give time to those in hardship.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: is someone in hardship in debt to you, whom you could give more time or forgive?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone who lent to you in a time of need, or whom you lent to.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no one lending to you except with interest… or with humiliation, or with conditions that strangle you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Debts multiplying… and dignity insulted.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and if someone is in hardship, then let there be postponement until ease, and if you give it as charity, it is better for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the goodly loan.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And if someone is in hardship, then [let there be] postponement until [a time of] ease. But if you give [from your right as] charity, then it is better for you, if you only knew.",
+    "ref": "Al-Baqara 2:280",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"There was a merchant who used to lend the people, and whenever his debtor was in straitened circumstances, he would say to his employees, 'Forgive him so that Allah may forgive us.' So, Allah forgave him.\"",
+    "source": "Sahih al-Bukhari 2078",
+    "translation": "Muhsin Khan",
+    "cite": [
+     28
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And it is obligatory on him to give him time until he finds what to repay with.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     12
+    ]
+   }
+  },
+  "blessing_390": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Endowment",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Endowment",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A well, a mosque or a book that you set aside for Allah, whose reward keeps flowing after your death.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love.” Righteousness is attained by giving what the soul loves. And when a person dies his deeds end except for three, the first of them an ongoing charity. Reflect that an endowment, even a small one like a Mushaf or a tree, keeps working for you after you have gone.",
+    "translation": "AI",
+    "cite": [
+     29
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the doors of good. O Allah, grant us ongoing charities whose reward never ends.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what ongoing charity could you start, even a small one?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine something you left that benefits people after you, and whose reward reaches you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine all your deeds ending with your death… nothing remaining, and no reward flowing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A record folded shut… and a trace wiped out.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: never will you attain the good until you spend from that which you love.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me a door to a reward that never ends.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Never will you attain the good [reward] until you spend [in the way of Allah] from that which you love. And whatever you spend - indeed, Allah is Knowing of it.",
+    "ref": "Aal-i-Imraan 3:92",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     29
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira (Allah be pleased with him) reported Allah's Messenger (ﷺ) as saying: When a man dies, his acts come to an end, but three, recurring charity, or knowledge (by which people) benefit, or a pious son, who prays for him (for the deceased).",
+    "source": "Sahih Muslim 1631",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     30
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "For if you put the love of Allah before the love of wealth and spend it in what pleases Him, that shows your true faith, the righteousness of your hearts and the certainty of your God-consciousness.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     31
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 34:39 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Saba 34:39",
+   "url": "https://quran.com/34/39"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «نِعمَ المالُ الصالحُ للمرءِ الصالح…»",
+   "book": "Musnad Ahmad (as cited by Ibn Rajab)",
+   "ref": "Lata'if al-Ma'arif 1/678",
+   "url": "https://qaf.ai/passages/cebe3356-10bc-5e30-bc10-15261ceb0b5b",
+   "note": "Arabic found on Qaf: «نعم المال الصالح للرجل الصالح», cited from Ahmad."
+  },
+  {
+   "n": 3,
+   "verifies": "Qur'an 93:8 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ad-Dhuhaa 93:8",
+   "url": "https://quran.com/93/8"
+  },
+  {
+   "n": 4,
+   "verifies": "Hadith «لَيْسَ الْغِنَى عَنْ كَثْرَةِ الْعَرَضِ،…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6446 (sunnah.com); Book 81, Hadith 35",
+   "url": "https://sunnah.com/bukhari:6446",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «اللَّهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2721a (sunnah.com); Book 48, Hadith 97",
+   "url": "https://sunnah.com/muslim:2721a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 2:274 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:274",
+   "url": "https://quran.com/2/274"
+  },
+  {
+   "n": 7,
+   "verifies": "Hadith «مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1442 (sunnah.com); Book 24, Hadith 45",
+   "url": "https://sunnah.com/bukhari:1442",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 8,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:274",
+   "url": "https://quran.com/2:274/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 2:280 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:280",
+   "url": "https://quran.com/2/280"
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «مَنْ أَخَذَ أَمْوَالَ النَّاسِ يُرِيدُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2387 (sunnah.com); Book 43, Hadith 3",
+   "url": "https://sunnah.com/bukhari:2387",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3563 (sunnah.com); Book 48, Hadith 194",
+   "url": "https://sunnah.com/tirmidhi:3563",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed. The English is copied from fawazahmed0/hadith-api (a second copy of sunnah.com), because the first copy had dropped part of this text."
+  },
+  {
+   "n": 12,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:280",
+   "url": "https://quran.com/2:280/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 62:10 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Jumu'a 62:10",
+   "url": "https://quran.com/62/10"
+  },
+  {
+   "n": 14,
+   "verifies": "Hadith «الْبَيِّعَانِ بِالْخِيَارِ مَا لَمْ يَتَفَرَّقَا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2079 (sunnah.com); Book 34, Hadith 32",
+   "url": "https://sunnah.com/bukhari:2079",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 15,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 62:10",
+   "url": "https://quran.com/62:10/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 4:58 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:58",
+   "url": "https://quran.com/4/58"
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith «أَدِّ الأَمَانَةَ إِلَى مَنِ ائْتَمَنَكَ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 3534 (sunnah.com); Book 24, Hadith 119",
+   "url": "https://sunnah.com/abudawud:3534",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 18,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 4:58",
+   "url": "https://quran.com/4:58/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 4:7 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:7",
+   "url": "https://quran.com/4/7"
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «إِنَّكَ أَنْ تَذَرَ وَرَثَتَكَ أَغْنِيَاءَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1295 (sunnah.com); Book 23, Hadith 53",
+   "url": "https://sunnah.com/bukhari:1295",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 4:7",
+   "url": "https://quran.com/4:7/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 4:5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:5",
+   "url": "https://quran.com/4/5"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «أَنَّ النَّبِيَّ صلى الله عليه…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5357 (sunnah.com); Book 69, Hadith 7",
+   "url": "https://sunnah.com/bukhari:5357",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 4:5",
+   "url": "https://quran.com/4:5/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 65:7 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Talaaq 65:7",
+   "url": "https://quran.com/65/7"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «دِينَارٌ أَنْفَقْتَهُ فِي سَبِيلِ اللَّهِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 995 (sunnah.com); Book 12, Hadith 48",
+   "url": "https://sunnah.com/muslim:995",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 27,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 65:7",
+   "url": "https://quran.com/65:7/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 28,
+   "verifies": "Hadith «كَانَ تَاجِرٌ يُدَايِنُ النَّاسَ، فَإِذَا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2078 (sunnah.com); Book 34, Hadith 31",
+   "url": "https://sunnah.com/bukhari:2078",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 29,
+   "verifies": "Qur'an 3:92 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:92",
+   "url": "https://quran.com/3/92"
+  },
+  {
+   "n": 30,
+   "verifies": "Hadith «إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1631 (sunnah.com); Book 25, Hadith 20",
+   "url": "https://sunnah.com/muslim:1631",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 31,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 3:92",
+   "url": "https://quran.com/3:92/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

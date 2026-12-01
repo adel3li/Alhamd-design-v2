@@ -8,6 +8,8 @@ import { HisnScreen } from './HisnScreen';
 import { HisnCategoryId } from '../../data/hisnAlMuslim';
 import { TasbihIcon } from '../layout/BottomTabBar';
 import { TasbihAudioPlayer } from './TasbihAudioPlayer';
+import { useAdhkarEn, citedNumbers } from '../../i18n/content';
+import { EnText, SourcesList } from '../common/ContentTranslation';
 
 export type TasbihSubView = 'counter' | 'hisn';
 
@@ -53,6 +55,9 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
 
   // Today's dhikr card with virtue
   const todayDhikr = dailyDhikrs[0];
+  const adhkarEn = useAdhkarEn();
+  const enDhikr = adhkarEn.dhikr(0);
+  const enHeader = adhkarEn.extra('tasbih-header')?.text;
 
   const handleTap = () => {
     setSessionCount(c => {
@@ -193,6 +198,13 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
                 {todayDhikr.virtue}
               </p>
             )}
+            {enDhikr && adhkarEn.section && (
+              <div className="pt-1 space-y-1">
+                <EnText field={enDhikr.text} section={adhkarEn.section} quoted className="text-xs sm:text-sm text-[#EDEDF5]" />
+                <EnText field={enDhikr.virtue} section={adhkarEn.section} className="text-[11px] text-[#AEAECB] leading-relaxed" />
+                <SourcesList section={adhkarEn.section} nums={citedNumbers([enDhikr.text, enDhikr.virtue])} />
+              </div>
+            )}
           </GlassCard>
         )}
       </div>
@@ -211,6 +223,11 @@ export const TasbihModal: React.FC<TasbihModalProps> = ({
             <p {...AR_TEXT} className="text-xs sm:text-sm text-[#AEAECB]">
               أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ
             </p>
+            {enHeader?.text && (
+              <p lang="en" dir="ltr" className="text-[11px] text-[#AEAECB] italic text-start">
+                “{enHeader.text}” ({enHeader.ref})
+              </p>
+            )}
           </div>
         ) : (
           <>

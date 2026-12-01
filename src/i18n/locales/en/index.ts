@@ -14,5 +14,6 @@ import * as charts from './charts';
 import * as info from './info';
 import * as journey from './journey';
 import * as content from './content';
+import * as paywall from './paywall';
 
-export const en: Messages<typeof ar> = { ...core, ...onboarding, ...journal, ...home, ...reflection, ...tasbih, ...hisn, ...settings, ...consistency, ...share, ...charts, ...info, ...journey, ...content };
+export const en: Messages<typeof ar> = { ...core, ...onboarding, ...journal, ...home, ...reflection, ...tasbih, ...hisn, ...settings, ...consistency, ...share, ...charts, ...info, ...journey, ...content, ...paywall };

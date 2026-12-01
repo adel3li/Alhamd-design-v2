@@ -53,6 +53,8 @@ export interface BlessingTranslation {
   istisharSteps?: ContentField[];
   tadabbur?: ContentField;
   duaa?: ContentField;
+  /** The verbatim Qur'an or hadith dua shown beside our own dua. */
+  duaaSourced?: ContentField;
   journalPrompt?: ContentField;
 }
 
@@ -89,7 +91,7 @@ export interface Located<T> {
   section: SectionFile;
 }
 
-const files = import.meta.glob<SectionFile>('../content-i18n/en/**/*.json', { eager: true, import: 'default' });
+const files = import.meta.glob<SectionFile>('../content-i18n/en/{blessings,journey}/*.json', { eager: true, import: 'default' });
 
 const visible = Object.values(files).filter(
   (f) => f && f.lang === 'en' && (f.status === 'approved' || __SHOW_DRAFT_TRANSLATIONS__)
@@ -129,5 +131,49 @@ export function citedNumbers(fields: Array<ContentField | undefined>): number[] 
 }
 
 export function allFields(b: BlessingTranslation): Array<ContentField | undefined> {
-  return [b.title, b.openingLine, b.quran, b.hadith, b.tadabbur, b.scholarQuote, ...(b.istisharSteps ?? []), b.duaa, b.journalPrompt];
+  return [b.title, b.openingLine, b.quran, b.hadith, b.tadabbur, b.scholarQuote, ...(b.istisharSteps ?? []), b.duaa, b.duaaSourced, b.journalPrompt];
+}
+
+/* ---------- Adhkar: Hisn al-Muslim, the daily dhikr list, Home inspirations ---------- */
+
+export interface AdhkarItemTranslation {
+  title?: ContentField;
+  /** The dhikr itself: Saheeh International or a published hadith translation. */
+  text?: ContentField;
+  virtue?: ContentField;
+}
+
+export interface AdhkarFile extends SectionFile {
+  hisn: {
+    categories: Record<string, { title?: ContentField; subtitle?: ContentField; badge?: ContentField }>;
+    items: Record<string, AdhkarItemTranslation>;
+  };
+  /** Same order as dailyDhikrs in src/data/dhikr.ts. */
+  dhikr: AdhkarItemTranslation[];
+  /** Same order as inspirations in src/data/inspirations.ts. */
+  inspirations: AdhkarItemTranslation[];
+  /** Hisn daily tips by id: title and content are ours, evidence is Qur'an or hadith. */
+  tips: Record<string, { title?: ContentField; content?: ContentField; evidence?: ContentField }>;
+  /** Other sacred lines on these screens, by key (e.g. "tasbih-header"). */
+  extra: Record<string, AdhkarItemTranslation>;
+}
+
+const adhkarFiles = import.meta.glob<AdhkarFile>('../content-i18n/en/adhkar.json', { eager: true, import: 'default' });
+const adhkar = Object.values(adhkarFiles).find(
+  (f) => f && f.lang === 'en' && (f.status === 'approved' || __SHOW_DRAFT_TRANSLATIONS__)
+);
+
+/** English for the adhkar screens; every getter returns undefined in Arabic or when no visible file covers it. */
+export function useAdhkarEn() {
+  const { isEn } = useLang();
+  const on = isEn && adhkar ? adhkar : undefined;
+  return {
+    section: on as SectionFile | undefined,
+    category: (id: string) => on?.hisn.categories[id],
+    item: (id: string) => on?.hisn.items[id],
+    dhikr: (i: number) => (i >= 0 ? on?.dhikr[i] : undefined),
+    inspiration: (i: number) => (i >= 0 ? on?.inspirations[i] : undefined),
+    extra: (key: string) => on?.extra?.[key],
+    tip: (id: string) => on?.tips?.[id]
+  };
 }

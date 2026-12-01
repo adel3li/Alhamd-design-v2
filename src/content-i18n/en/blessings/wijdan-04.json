@@ -1,0 +1,1199 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/wijdan-04",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_290": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Praiseworthy Protectiveness",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Protectiveness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A protective jealousy for what Allah has made sacred, and for your honour and your family, which guards the home and society from corruption.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them.” Guarding the gaze and one's honour is part of praiseworthy protectiveness. Reflect that protectiveness, when it is for Allah, preserves; and when it goes beyond its limit, it wrongs; so keep it in its place.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for protectiveness over what You have made sacred. O Allah, purify our hearts, and protect our honour.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you protect your home and your heart with a balanced protectiveness?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring your family to mind, and how keen you are to protect them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that is protective of nothing… not of its religion, nor its family, nor what Allah has made sacred.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Limits violated and no one caring… and homes losing their cover.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: tell the believing men to reduce some of their vision and guard their private parts; that is purer for them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who put in my heart a protectiveness for what He loves.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Tell the believing men to reduce [some] of their vision and guard their private parts. That is purer for them. Indeed, Allah is Acquainted with what they do.",
+    "ref": "An-Noor 24:30",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet; said, \"Allah has a sense of Ghira, and Allah's sense of Ghira is provoked when a believer does something which Allah has prohibited.\"",
+    "source": "Sahih al-Bukhari 5223",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Purer and better, and more fruitful for their deeds.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_291": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Fairness",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Fairness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To be just even with those you dislike, and to say what is true even against yourself.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness.” Fairness means being just even with those you dislike. Reflect that this is the hardest kind of justice, and that is why Allah made it nearer to righteousness.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for justice. O Allah, make us fair when we are pleased and when we are angry.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you need to be fair to despite your disagreement with them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a situation in which you were fair to someone you do not like.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine people being just only with those they love… every dispute an injustice, and every dislike an aggression.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Rights lost because of feelings… and no one safe if they disagree with another.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: do not let the hatred of a people prevent you from being just; be just, that is nearer to righteousness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who guided me to fairness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O you who have believed, be persistently standing firm for Allah, witnesses in justice, and do not let the hatred of a people prevent you from being just. Be just; that is nearer to righteousness. And fear Allah; indeed, Allah is Acquainted with what you do.",
+    "ref": "Al-Maaida 5:8",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas bin Malik: Allah's Messenger (ﷺ) said, \"Help your brother, whether he is an oppressor or he is an oppressed one.\"",
+    "source": "Sahih al-Bukhari 2443",
+    "translation": "Muhsin Khan",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And uphold that with the near and the far, the friend and the enemy.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     6
+    ]
+   }
+  },
+  "blessing_292": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Gratitude",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Gratitude",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To see the blessings around you, so your heart fills with thanks, and not to count them, because you know they cannot be counted.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And He gave you from all you asked of Him. And if you should count the favor of Allah, you could not enumerate them. Indeed, mankind is [generally] most unjust and ungrateful.” Blessings are too many to count, but man forgets them. Reflect that this app itself is a small attempt to count what cannot be counted.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your blessings that cannot be counted. O Allah, help us to remember You and thank You.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Sunan Abi Dawud 1522); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what blessing are you most grateful for today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and silently count five blessings you did not notice today.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that sees only what it lacks… every blessing ordinary, and every gift a right it has earned.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Constant complaint, and endless discontent… although blessings surround you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and if you should count the favour of Allah, you could not enumerate them; gratitude begins when you try to count and cannot.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for blessings I cannot count.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And He gave you from all you asked of Him. And if you should count the favor of Allah, you could not enumerate them. Indeed, mankind is [generally] most unjust and ungrateful.",
+    "ref": "Ibrahim 14:34",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Al-Mughira: The Prophet (ﷺ) used to stand (in the prayer) or pray till both his feet or legs swelled. He was asked why (he offered such an unbearable prayer) and he said, \"should I not be a thankful slave.\"",
+    "source": "Sahih al-Bukhari 1130",
+    "translation": "Muhsin Khan",
+    "cite": [
+     8
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Mu'adh b. Jabal reported that the Messenger of Allah (ﷺ) caught his hand and said: By Allah, I love you, Mu'adh. I give some instruction to you. Never leave to recite this supplication after every (prescribed) prayer: \"O Allah, help me in remembering You, in giving You thanks, and worshipping You well.\" Mu'adh willed this supplication to the narrator al-Sunabihi and al-Sunabihi to 'Abu Abd al-Rahman.",
+    "source": "Sunan Abi Dawud 1522",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     9
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He gave you of everything your wishes and your needs were attached to.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     10
+    ]
+   }
+  },
+  "blessing_293": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Enthusiasm",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Enthusiasm",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "An energy in the heart that drives you towards good, so you race towards it and do not put it off.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says, after describing the bliss of the righteous: “So for this let the competitors compete.” He directed enthusiasm towards what deserves it. Competing for this world exhausts, and competing for the Hereafter raises you. Reflect on where you are putting your enthusiasm today.",
+    "translation": "AI",
+    "cite": [
+     11
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for enthusiasm for good. O Allah, make us among those who hasten to good deeds.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what good deed do you want to compete in this month?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a good deed you took up with enthusiasm.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart lukewarm towards every good… putting off, idling, and moved by nothing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Chances passing, deeds left undone… and a life spent waiting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: so for this let the competitors compete; the real competition is for the bliss of the Hereafter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who put enthusiasm for good in my heart.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The last of it is musk. So for this let the competitors compete.",
+    "ref": "Al-Mutaffifin 83:26",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     11
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: A strong believer is better and is more lovable to Allah than a weak believer, and there is good in everyone, (but) cherish that which gives you benefit (in the Hereafter) and seek help from Allah and do not lose heart, and if anything (in the form of trouble) comes to you, don't say: If I had not done that, it would not have happened so and so, but say: Allah did that what He had ordained to do and your\" if\" opens the (gate) for the Satan.",
+    "source": "Sahih Muslim 2664",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This is the most worthy thing on which precious breaths are spent, and the most fitting thing that the greatest of men crowd one another to reach.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_294": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of High Aspiration",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Aspiration",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To aim for the highest, so you are not content with little in your religion, and ask for al-Firdaus and nothing less.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And hasten to forgiveness from your Lord and a garden as wide as the heavens and earth, prepared for the righteous”. A garden as wide as the heavens and earth is worth hastening to. Reflect that high aspiration makes a long road short.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for high aspiration. O Allah, we ask You for the highest Firdaus.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what great goal in your religion do you want to strive for?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the highest thing you aspire to in the Hereafter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a low aspiration… content with little, aiming for nothing, and satisfied with just enough.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A life spent on small things… and nothing great achieved.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and hasten to forgiveness from your Lord and a garden as wide as the heavens and earth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who raised my aspiration.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And hasten to forgiveness from your Lord and a garden as wide as the heavens and earth, prepared for the righteous",
+    "ref": "Aal-i-Imraan 3:133",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "So, when you ask Allah (for something), ask for Al-firdaus which is the best and highest part of Paradise.\"",
+    "source": "Sahih al-Bukhari 2790",
+    "translation": "Muhsin Khan",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Then the Exalted commanded them to hasten to His forgiveness and to attain His Paradise.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     16
+    ]
+   }
+  },
+  "blessing_295": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Optimism",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Optimism",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To see in hardship the beginning of ease, and in darkness a promise of light.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “For indeed, with hardship [will be] ease.” He did not say after hardship, but with hardship. Ease accompanies hardship and keeps it company. Reflect that optimism is not wishful thinking but believing Allah's promise, and that a good word is an optimism the Prophet ﷺ loved.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your promise of ease. O Allah, make for us a relief from every worry.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what ease can you see now inside the hardship you are going through?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind something hard you are going through, and say: ease comes with it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that is always pessimistic… seeing evil in everything, and expecting the worst.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Fear of the future, and sluggishness about work… because everything looks dark.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: for indeed, with hardship will be ease; not after it, but with it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who placed ease with hardship.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "For indeed, with hardship [will be] ease.",
+    "ref": "Ash-Sharh 94:5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas: The Prophet (ﷺ) said, \"No 'Adwa (no contagious disease is conveyed to others without Allah's permission), nor Tiyara, but I like the good Fal, i.e., the good word.\"",
+    "source": "Sahih al-Bukhari 5756",
+    "translation": "Muhsin Khan",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Great good news: that whenever there is hardship and difficulty, ease is joined to it and accompanies it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_296": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Pure Heart",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Purity of heart",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A clear heart that carries no rancour or envy, and sees people with eyes of love.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes the people of Paradise: “And We will remove whatever is in their breasts of resentment, [so they will be] brothers, on thrones facing each other.” Complete clarity, face to face without rancour. Reflect that striving for a clear heart in this world is a preparation for that state.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for clear hearts. O Allah, remove whatever rancour is in our breasts.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what murkiness do you want to remove from your heart?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine your heart as clear water with no murkiness in it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart full of murkiness… old grudges, hidden envy and bad assumptions.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Every meeting heavy… because the heart carries what it does not say.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and We will remove whatever is in their breasts of resentment, brothers on thrones facing each other; such are the hearts of the people of Paradise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who makes my heart clear.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We will remove whatever is in their breasts of resentment, [so they will be] brothers, on thrones facing each other.",
+    "ref": "Al-Hijr 15:47",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It was narrated that ‘Abdullah bin ‘Amr said: “It was said to the Messenger of Allah (ﷺ): ‘Which of the people is best?’ He said: ‘Everyone who is pure of heart and sincere in speech.’ They said: ‘Sincere in speech, we know what this is, but what is pure of heart?’ He said: ‘It is (the heart) that is pious and pure, with no sin, injustice, rancor or envy in it.’”",
+    "source": "Sunan Ibn Majah 4216",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     21
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "Our Lord, forgive us and our brothers who preceded us in faith and put not in our hearts [any] resentment toward those who have believed. Our Lord, indeed You are Kind and Merciful.\"",
+    "ref": "Al-Hashr 59:10",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So their hearts remain free of all rancour and envy, clear with one another and loving one another.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     23
+    ]
+   }
+  },
+  "blessing_297": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Companionship with People",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Companionship",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To find rest and affection in people, so you know them and they know you, and you are patient with what is in them.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you.” Difference is for knowing one another, not for driving each other away. Reflect that mixing with people and being patient with them brings a greater reward than withdrawing from them.",
+    "translation": "AI",
+    "cite": [
+     24
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for companionship with people. O Allah, grant us righteous company to find comfort in.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you feel at home with? And how can you be a comfort to others?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a gathering with those you love in which you felt at home.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living completely isolated… no one to feel at home with, and no conversation to share.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A heavy loneliness… and a heart that withers because it finds no one who understands it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and made you peoples and tribes that you may know one another; we were created different so that we may know one another.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for companionship with people.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted.",
+    "ref": "Al-Hujuraat 49:13",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Yahya bin Wath-thab narrated: \"From a Shaikh among the Companions of the Prophet (s.a.w) , I think it is from the Prophet(s.a.w), who said: 'The Muslim who mixes with the people and he is patient with their harm is better than the Muslim who does not mix with the people and is not patient with their harm.'\"",
+    "source": "Jami' at-Tirmidhi 2507",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     25
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "That is so that they may know one another; for if each of them were on his own, the knowing of one another, from which mutual support and cooperation follow, would not come about.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     26
+    ]
+   }
+  },
+  "blessing_298": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Belonging",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Belonging",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To know that you are part of one nation, praying towards one qibla, and worshipping one Lord.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed this, your religion, is one religion, and I am your Lord, so worship Me.” One nation, one Lord and one religion. Reflect that your belonging to this nation makes you a brother or sister to every Muslim, in any land and in any language.",
+    "translation": "AI",
+    "cite": [
+     27
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for making us part of the nation of Your Prophet. O Allah, unite the word of the Muslims.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you feel your belonging to the nation? And what do you offer it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind millions of Muslims praying with you towards the same qibla.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine having no belonging… no nation you belong to, and no community to protect you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A stranger everywhere… and no one feeling that you are one of them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: indeed this, your religion, is one religion, and I am your Lord, so worship Me.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made me one of this nation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed this, your religion, is one religion, and I am your Lord, so worship Me.",
+    "ref": "Al-Anbiyaa 21:92",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     27
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas bin Malik: Allah's Messenger (ﷺ) said, \"Whoever prays like us and faces our Qibla and eats our slaughtered animals is a Muslim and is under Allah's and His Apostle's protection. So do not betray Allah by betraying those who are in His protection.\"",
+    "source": "Sahih al-Bukhari 391",
+    "translation": "Muhsin Khan",
+    "cite": [
+     28
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "All of them are on one religion and one path, and the Lord too is One.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     29
+    ]
+   }
+  },
+  "blessing_299": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Sincere Regret",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Regret",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A pain in the heart after a mistake that drives you to repentance, so it becomes a beginning, not an end.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Moses, peace be upon him, said after his mistake: \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Sincere regret, admission, then forgiveness. Reflect that regret itself is a sign of a living heart, and the first step of repentance.",
+    "translation": "AI",
+    "cite": [
+     30
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the regret that brings us back to You. O Allah, accept our repentance and forgive us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you regret that you want to turn into a new beginning?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a mistake you regretted and changed after.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that never regrets… erring and moving on, never stopping and never learning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Sins piling up without pain… and a heart dying little by little.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Moses said: My Lord, indeed I have wronged myself, so forgive me; and He forgave him; indeed, He is the Forgiving, the Merciful.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made regret a road to forgiveness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He said, \"My Lord, indeed I have wronged myself, so forgive me,\" and He forgave him. Indeed, He is the Forgiving, the Merciful.",
+    "ref": "Al-Qasas 28:16",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     30
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It was narrated that Ibn Ma’qil said: “I entered with my father upon ‘Abdullah, and I heard him say: ‘The messenger of Allah (ﷺ) said: “Regret is repentance.” My father said: ‘Did you hear the Prophet (ﷺ) say: “Regret is repentance?” He said: ‘Yes.’”",
+    "source": "Sunan Ibn Majah 4252",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     31
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Especially for the humble, who hasten to turn back and repent.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     32
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 24:30 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Noor 24:30",
+   "url": "https://quran.com/24/30"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «إِنَّ اللَّهَ يَغَارُ وَغَيْرَةُ اللَّهِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5223 (sunnah.com); Book 67, Hadith 156",
+   "url": "https://sunnah.com/bukhari:5223",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 24:30",
+   "url": "https://quran.com/24:30/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 5:8 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Maaida 5:8",
+   "url": "https://quran.com/5/8"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «انْصُرْ أَخَاكَ ظَالِمًا أَوْ مَظْلُومًا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2443 (sunnah.com); Book 46, Hadith 4",
+   "url": "https://sunnah.com/bukhari:2443",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 5:8",
+   "url": "https://quran.com/5:8/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 14:34 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ibrahim 14:34",
+   "url": "https://quran.com/14/34"
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «إِنْ كَانَ النَّبِيُّ صلى الله…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1130 (sunnah.com); Book 19, Hadith 10",
+   "url": "https://sunnah.com/bukhari:1130",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith «اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 1522 (sunnah.com); Book 8, Hadith 107",
+   "url": "https://sunnah.com/abudawud:1522",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 10,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 14:34",
+   "url": "https://quran.com/14:34/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 83:26 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Mutaffifin 83:26",
+   "url": "https://quran.com/83/26"
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2664 (sunnah.com); Book 46, Hadith 52",
+   "url": "https://sunnah.com/muslim:2664",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 83:26",
+   "url": "https://quran.com/83:26/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 3:133 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:133",
+   "url": "https://quran.com/3/133"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «فَإِذَا سَأَلْتُمُ اللَّهَ فَاسْأَلُوهُ الْفِرْدَوْسَ،…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2790 (sunnah.com); Book 56, Hadith 8",
+   "url": "https://sunnah.com/bukhari:2790",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 3:133",
+   "url": "https://quran.com/3:133/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 94:5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Sharh 94:5",
+   "url": "https://quran.com/94/5"
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «لاَ عَدْوَى وَلاَ طِيَرَةَ، وَيُعْجِبُنِي…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5756 (sunnah.com); Book 76, Hadith 71",
+   "url": "https://sunnah.com/bukhari:5756",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 94:5",
+   "url": "https://quran.com/94:5/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 15:47 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hijr 15:47",
+   "url": "https://quran.com/15/47"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith «أَىُّ النَّاسِ أَفْضَلُ قَالَ كُلُّ…»",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 4216 (sunnah.com); Book 37, Hadith 117",
+   "url": "https://sunnah.com/ibnmajah:4216",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 59:10",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hashr 59:10",
+   "url": "https://quran.com/59/10",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 23,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 15:47",
+   "url": "https://quran.com/15:47/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 49:13 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hujuraat 49:13",
+   "url": "https://quran.com/49/13"
+  },
+  {
+   "n": 25,
+   "verifies": "Hadith «الْمُسْلِمَ إِذَا كَانَ يُخَالِطَ النَّاسَ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2507 (sunnah.com); Book 37, Hadith 93",
+   "url": "https://sunnah.com/tirmidhi:2507",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 26,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 49:13",
+   "url": "https://quran.com/49:13/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 27,
+   "verifies": "Qur'an 21:92 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anbiyaa 21:92",
+   "url": "https://quran.com/21/92"
+  },
+  {
+   "n": 28,
+   "verifies": "Hadith «مَنْ صَلَّى صَلاَتَنَا، وَاسْتَقْبَلَ قِبْلَتَنَا،…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 391 (sunnah.com); Book 8, Hadith 43",
+   "url": "https://sunnah.com/bukhari:391",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 29,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 21:92",
+   "url": "https://quran.com/21:92/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 30,
+   "verifies": "Qur'an 28:16 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qasas 28:16",
+   "url": "https://quran.com/28/16"
+  },
+  {
+   "n": 31,
+   "verifies": "Hadith «النَّدَمُ تَوْبَةٌ…»",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 4252 (sunnah.com); Book 37, Hadith 153",
+   "url": "https://sunnah.com/ibnmajah:4252",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 32,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 28:16",
+   "url": "https://quran.com/28:16/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

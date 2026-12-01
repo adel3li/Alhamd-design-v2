@@ -17,7 +17,9 @@ import { test, expect, type Page } from '@playwright/test';
  */
 
 const SMALL_PHONE = { width: 320, height: 568 };
-const ARABIC = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/;
+// U+FDFA (ﷺ, the honorific after the Prophet's name) is left out on purpose: English Islamic
+// text and the published hadith translations use it, so it is not Arabic UI text.
+const ARABIC = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-ﷹﷻ-﷿ﹰ-﻿]/;
 
 type Theme = 'light' | 'dark';
 

@@ -1,0 +1,1099 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/nafs-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_013": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Life",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Life",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "You are alive right now… and that alone means every door is still open.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Every morning you open your eyes is a new divine decision to extend your chance. And the verse reveals the whole secret of life: “to test you [as to] which of you is best in deed”. He did not say «most in deed» but «best». Life is not a race of quantity but a field of excellence, and this day of yours, however ordinary it seems, is the raw material from which your Paradise is made.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make life an increase for us in every good, and death a rest for us from every evil, and make the best of our deeds their endings.",
+    "translation": "AI",
+    "note": "Adapted (plural) from a prophetic dua (Sahih Muslim 2720), with an added line; AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: if you knew this was your last day… what is the first thing you would do? And why not do it today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a deep breath… and feel that you are here, now, alive.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your appointed time had been yesterday… everything over, and your record folded shut on whatever it held.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No rak'ah to add… no seeking of forgiveness to be written… no kind word you put off saying to your mother or your child that can still be said.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… you are alive. The record is open, the pen is in your hand, and all the respite the people of the graves wished for… you have it now.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: “All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection”.",
+     "translation": "AI",
+     "cite": [
+      2
+     ],
+     "note": "Quotes a prophetic dua for waking (Sahih al-Bukhari 6324) in its published English."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[He] who created death and life to test you [as to] which of you is best in deed",
+    "ref": "Al-Mulk 67:2",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "",
+    "source": "al-Mustadrak of al-Hakim (as cited by al-Zabidi)",
+    "translation": null,
+    "cite": [
+     3
+    ],
+    "note": "No published English translation was found for this wording. Not AI-translated."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A person should know the honour of his time and the worth of his moments, and not waste a single instant of it in anything but drawing near to Allah.",
+    "attribution": "Ibn al-Jawzi, Sayd al-Khatir (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_014": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Sleep",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Sleep",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Every night you die a lesser death… and Allah returns you with the dawn, as if nothing had happened.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The richest people on earth cannot buy an hour of peaceful sleep with all their wealth, and you receive it every night as a free gift. In those hours of your absence your body works by your Lord's command: a heart pumping, wounds healing, memory being put in order; a whole kingdom run while you sleep. So who runs it? “And it is He who takes your souls by night”… then He raises you every dawn in a new raising.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“In Your Name, my Lord, I lay my side down, and in Your Name I raise it. And if You take my soul, then have mercy upon it, and if You release it, then protect it with that which You protect Your righteous worshipers”.",
+    "translation": "AI",
+    "cite": [
+     6
+    ],
+    "note": "A prophetic dua for sleep (Jami' at-Tirmidhi 3401), in its published English."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what does it mean to you to hand your soul to Allah every night… and have Him return it to you every morning?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe deeply… and relax your body as if you were getting ready to sleep.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine sleep had left you completely… the first night, then the second, then the third, and your eyes will not close.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Your body screaming with tiredness, your mind blurring, and everything you want in the world has become one thing: to sleep.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… tonight you will lay down your head and sleep will come to you at no cost, and Allah will take charge of guarding you and repairing your body while you are gone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made our sleep a rest… praise be to Allah, who gave us life after He had caused us to die.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And made your sleep [a means for] rest",
+    "ref": "An-Naba 78:9",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Hudhaifa: Whenever the Prophet (ﷺ) intended to go to bed, he would recite: \"Bismika Allahumma amutu wa ahya (With Your name, O Allah, I die and I live).\" And when he woke up from his sleep, he would say: \"Al-hamdu lil-lahil-ladhi ahyana ba'da ma amatana; wa ilaihi an-nushur (All the Praises are for Allah Who has made us alive after He made us die (sleep) and unto Him is the Resurrection). \"",
+    "source": "Sahih al-Bukhari 6324",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Sleep is a lesser death, in which Allah holds the souls and then releases them; so waking every morning is a small resurrection, and a daily lesson in the raising of the dead.",
+    "attribution": "Ibn al-Qayyim, Zad al-Ma'ad (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     8
+    ]
+   }
+  },
+  "blessing_015": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Water",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Water",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The cheapest thing in your home… and the first thing the Qur'an asks about in a challenge: who could bring it to you?",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "This is the verse this whole app is built on: “Say, \"Have you considered: if your water was to become sunken [into the earth], then who could bring you flowing water?\"” The Qur'an's way of waking the heart is to ask you the question of loss. And it did not say «if your water were cut off» but «sunken»: sunk into the earth, still there but out of reach. How many blessings around you are like this: close and within reach today, and your Lord is able to make them sink away in a moment. So drink… and remember who made it flow to you.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every drink of water. O Allah, let us drink from the Pool of Your Prophet ﷺ a pleasant drink after which we will never thirst again.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: before your next drink, pause for two seconds… then write what changed in that drink.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and remember the last drink of water you had today.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine waking to find the tap dry… the wells sunk away, and not a drop in the whole city.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "The thirst growing hour after hour… and all your money cannot buy one cup, because water, quite simply, no longer exists.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… open your tap now; the water runs by Allah's command, fresh and cool, reaching your home without effort.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us fresh, sweet water to drink by His mercy, and did not make it salty and bitter because of our sins.",
+     "translation": "AI",
+     "note": "A traditional dua after drinking; not found in the hadith collections checked here. AI translation."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"Have you considered: if your water was to become sunken [into the earth], then who could bring you flowing water?\"",
+    "ref": "Al-Mulk 67:30",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It was narrated that Sa'd bin 'Ubadah said: \"I said: 'O Messenger of Allah, what kind of charity is best?' He said: 'Providing drinking water.'\"",
+    "source": "Sunan an-Nasa'i 3665",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Consider how Allah ended Surat al-Mulk with the question of water: the most visible blessings are the most hidden from hearts, and their worth is seen only when they are lost.",
+    "attribution": "Drawn from the words of the exegetes (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_017": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Breath",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Breath",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Every minute you take in air you pay nothing for… and in every breath there are two blessings.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "You breathe some twenty thousand times a day, and it has not stopped for a moment since your first cry. So who runs it while you are asleep, heedless and forgetful? “And whatever you have of favor - it is from Allah.” A rule that settles every attribution: there is no breath and no heartbeat but from Him. If you wanted to thank Him for the blessing of breath alone, you would need thanks in every breath… and the thanks itself needs a breath. So glory be to the One whose praise His servants cannot count.",
+    "translation": "AI",
+    "cite": [
+     11
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours, as many as our breaths, filling what You have created, as much as pleases You, the weight of Your Throne, and the ink of Your words.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dhikr (Sahih Muslim 2726), with «as many as our breaths» added; AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: take three slow, mindful breaths… then describe what you felt.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a deep breath… slowly… and notice it as it comes in.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your chest suddenly tightening… you try to take in air and it will only come with great struggle.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Every breath has become a battle… and the thing you did twenty thousand times a day without noticing has become your dearest wish.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… take a breath now, deep, full, without pain. The air came in and went out in peace… two blessings in a second.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, filling every breath… and praise of Allah fills the scale.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And whatever you have of favor - it is from Allah. Then when adversity touches you, to Him you cry for help.",
+    "ref": "An-Nahl 16:53",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     11
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale",
+    "source": "Sahih Muslim 223",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     12
+    ],
+    "note": "The app quotes only the opening words; the English shown is the matching part of the published translation."
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In every breath there are two blessings: a blessing in its coming in, for by it is your life, and a blessing in its going out, for by it is your relief; so in every breath you owe two thanks.",
+    "attribution": "Reported from the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_018": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Night and Day",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Night and day",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A cosmic clock turning for your sake: night so you can rest, and day so you can strive… and you never paid for the turning.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah called it a mercy: “And out of His mercy He made for you the night and the day”, then ended with the aim: “perhaps you will be grateful.” And the Qur'an asked the question of loss outright: “Say, \"Have you considered: if Allah should make for you the night continuous until the Day of Resurrection”… “Say, \"Have you considered: if Allah should make for you the day continuous until the Day of Resurrection”. The same way of feeling a blessing's worth, from the Book of Allah. Every sunset you see is the time of your rest, and every sunrise the time of your provision… and both turn without any fee from you.",
+    "translation": "AI",
+    "cite": [
+     13,
+     14,
+     15
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, give us rest in our night, a blessed striving in our day, and bless us in our early mornings.",
+    "translation": "AI",
+    "note": "The last phrase is adapted from a prophetic dua (Sunan Abi Dawud 2606); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: at what time of day do you feel especially close to Allah? And why?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and look out of your window at the light at this time of day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the sun had stopped… an endless day with no night after it, heat that never breaks, and eyes that do not know when to sleep.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Or an endless night… darkness with no dawn, cold creeping in, crops dying, and the clock in your body breaking down.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the sun set yesterday on time, and will rise tomorrow on time, with a precision that has not failed since it was created, for your sake.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who makes the night enter the day and the day enter the night… out of mercy to us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And out of His mercy He made for you the night and the day that you may rest therein and [by day] seek from His bounty and [that] perhaps you will be grateful.",
+    "ref": "Al-Qasas 28:73",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     13
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Sakhr al-Ghamidi: The Prophet (ﷺ) said: \"O Allah, bless my people in their early mornings.\" When he sent out a detachment or an army, he sent them at the beginning of the day. Sakhr was a merchant, and he would send off his merchandise at the beginning of the day; and he became rich and had much wealth. Abu Dawud said: He is Sakhr b. Wada'ah.",
+    "source": "Sunan Abi Dawud 2606",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The succession of night and day is two treasuries; so look at what you deposit in them, for they will be shown to you on the Day of Resurrection.",
+    "attribution": "Ibn al-Jawzi, Sayd al-Khatir (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     17
+    ]
+   }
+  },
+  "blessing_039": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Time and Free Time",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Time",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Your real capital is not in your account… it is in the hours passing from you right now.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah swore by time itself, “By time”, then judged that man is in loss except one who fills his time with four things: faith, deeds, urging one another to truth and urging one another to patience. The Prophet ﷺ called the one who squanders free time «maghbun», cheated: the word for a trader who sold his most precious goods for a pittance. This very app rests on this blessing: two minutes of your free time every day… turned by intention into praise that stays on your scale when everything else perishes.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, bless us in our time, help us fill it with obedience to You, and do not make us among those who are cheated of it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: if one of the hours you wasted were given back to you… where would you put it? Put today's hour there.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and notice: this minute you are living now will never come back.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your days suddenly filled to the brim… illness or crushing work, and not a single free hour left that you own.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You wish for a quiet hour to read the Qur'an… or to sit with your family… and you cannot find it, and you remember how many free hours you had and wasted.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… today you have free hours you can place wherever you wish, and this is exactly what the Prophet ﷺ described as a blessing that people are cheated of.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the blessing of time… O Allah, bless us in our lives and make them a proof for us, not against us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "By time, Indeed, mankind is in loss, Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+    "ref": "Al-Asr 103:1–3",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Ibn `Abbas: The Prophet (ﷺ) said: \"There are two blessings that many people are deceived into losing: health and free time.\"",
+    "source": "Sahih al-Bukhari 6412",
+    "translation": "Muhsin Khan",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Time is your real life, and it is the material of your eternal life; so wasting it is wasting the whole capital.",
+    "attribution": "Ibn al-Qayyim, al-Jawab al-Kafi (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     21
+    ]
+   }
+  },
+  "blessing_164": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Childhood",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Childhood",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Days when you were small, carried by others, happy with the simplest things, carrying no worry.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse mentions the stages of your life: “It is He who created you from dust, then from a sperm-drop, then from a clinging clot; then He brings you out as a child; then [He develops you] that you reach your [time of] maturity, then [further] that you become elders.” Childhood is the first of these stages and the weakest, and yet you were kept safe in it. Reflect on how many hands carried you before you could walk.",
+    "translation": "AI",
+    "cite": [
+     22
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for our childhood and for those who cared for us in it. O Allah, protect our children and make them happy.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what memory from your childhood makes you smile? And who was in it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a game or a place from your childhood.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine being born grown up… with no childhood, no hands to carry you, and no innocent laughter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No memories to return to when you are tired… and no innocence to learn simplicity from.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah brought you out as a child, then brought you to your maturity, and cared for you in every stage of your life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who cared for me when I was small.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "It is He who created you from dust, then from a sperm-drop, then from a clinging clot; then He brings you out as a child; then [He develops you] that you reach your [time of] maturity, then [further] that you become elders. And among you is he who is taken in death before [that], so that you reach a specified term; and perhaps you will use reason.",
+    "ref": "Ghafir 40:67",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas bin Malik: The Prophet (ﷺ) used to mix with us to the extent that he would say to a younger brother of mine, 'O Aba `Umair! What did the Nughair (a kind of bird) do?\"",
+    "source": "Sahih al-Bukhari 6129",
+    "translation": "Muhsin Khan",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He is in the age of childhood, and at that time he is utterly weak, without strength or ability.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  },
+  "blessing_165": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Youth",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Youth",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Strength in the body, eagerness in the heart, and a life ahead of you that you can fill with good.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse says: “Allah is the one who created you from weakness, then made after weakness strength, then made after strength weakness and white hair.” Strength is surrounded by two weaknesses, so it is a stage that does not last. Reflect on how you are using your strength today, before the weakness that must come.",
+    "translation": "AI",
+    "cite": [
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the strength of youth. O Allah, place it in obedience to You, and let us enjoy it as long as You keep us alive.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you want to accomplish while you are strong, before a time comes when you cannot?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind your energy and your ability to move and work.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine passing straight from childhood to old age… with no years of strength in which to build your life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Dreams that find no body to carry them… and chances passing that you have no strength to seize.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah made strength after weakness, then weakness and white hair after strength; the strength between the two weaknesses is a trust.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who granted me the strength of youth.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Allah is the one who created you from weakness, then made after weakness strength, then made after strength weakness and white hair. He creates what He wills, and He is the Knowing, the Competent.",
+    "ref": "Ar-Room 30:54",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Allah will give shade, to seven, on the Day when there will be no shade but His. (These seven persons are) a just ruler, a youth who has been brought up in the worship of Allah (i.e. worships Allah sincerely from childhood), a man whose heart is attached to the mosques (i.e. to pray the compulsory prayers in the mosque in congregation), two persons who love each other only for Allah's sake and they meet and part in Allah's cause only, a man who refuses the call of a charming woman of noble birth for illicit intercourse with her and says: I am afraid of Allah, a man who gives charitable gifts so secretly that his left hand does not know what his right hand has given (i.e. nobody knows how much he has given in charity), and a person who remembers Allah in seclusion and his eyes are then flooded with tears.\"",
+    "source": "Sahih al-Bukhari 660",
+    "translation": "Muhsin Khan",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Then Allah keeps increasing his strength little by little until he reaches the age of youth, his strength is set straight, and his outward and inward powers are complete.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     27
+    ]
+   }
+  },
+  "blessing_166": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Long Life",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "A long life",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Extra days Allah grants you, in which you repent, put things right, and increase in good.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse says: “And no aged person is granted [additional] life nor is his lifespan lessened but that it is in a register. Indeed, that for Allah is easy.” Your lifespan is known and written, and every day in it is a chance. Reflect that a long life is a blessing when it is filled with good deeds.",
+    "translation": "AI",
+    "cite": [
+     28
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every day You have added to our lives. O Allah, make our lives in obedience to You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: if you knew one year remained of your life, what would you begin with?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that this very day is an addition to your life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your life ended yesterday… everything you put off is no longer possible.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A repentance not completed, a word not said, a family tie not mended… and the chance is over.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: no aged person is granted more life, nor is his lifespan lessened, but that it is in a register; every day you live is written for you as a gift.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who lengthened my life so that I can make amends.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And Allah created you from dust, then from a sperm-drop; then He made you mates. And no female conceives nor does she give birth except with His knowledge. And no aged person is granted [additional] life nor is his lifespan lessened but that it is in a register. Indeed, that for Allah is easy.",
+    "ref": "Faatir 35:11",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     28
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'Abdullah bin Busr narrated that a Bedouin said: \"O Messenger of Allah! Who is the best of the people?\" He said: \"He whose life is long and his deeds are good.\"There are narrations on this topic from Abu Hurairah and Jabir.",
+    "source": "Jami' at-Tirmidhi 2329",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     29
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported that Allah's Messenger (ﷺ) used to supplicate (in these words): \" O Allah, set right for me my religion which is the safeguard of my affairs. And set right for me the affairs of my world wherein is my living. And set right for me my Hereafter on which depends my after-life. And make the life for me (a source) of abundance for every good and make my death a source of comfort for me protecting me against every evil.\"",
+    "source": "Sahih Muslim 2720",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     30
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Likewise the stages of the human being: all of them are by His knowledge and decree.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     31
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 67:2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Mulk 67:2",
+   "url": "https://quran.com/67/2"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6324 (sunnah.com); Book 80, Hadith 21",
+   "url": "https://sunnah.com/bukhari:6324",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «اغتنم خمسًا قبل خمس: شبابَك…»",
+   "book": "al-Mustadrak of al-Hakim (as cited by al-Zabidi)",
+   "ref": "Takhrij Ahadith al-Ihya' 6/2488",
+   "url": "https://qaf.ai/passages/629eaf40-3ea0-5d86-9ff3-dbad11272cdb",
+   "note": "Arabic found on Qaf; al-Hakim graded it sahih on the conditions of al-Bukhari and Muslim."
+  },
+  {
+   "n": 4,
+   "verifies": "Ibn al-Jawzi's words",
+   "book": "Ibn al-Jawzi, Sayd al-Khatir",
+   "ref": "Quoted passage",
+   "url": "https://qaf.ai/passages/47761b86-78db-5744-aac0-bebea8197708",
+   "note": "Found word for word on Qaf."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 6:60 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-An'aam 6:60",
+   "url": "https://quran.com/6/60"
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3401 (sunnah.com); Book 48, Hadith 32",
+   "url": "https://sunnah.com/tirmidhi:3401",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 78:9",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naba 78:9",
+   "url": "https://quran.com/78/9",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 8,
+   "verifies": "Ibn al-Qayyim's meaning",
+   "book": "Ibn al-Qayyim, Kitab al-Ruh, as quoted in Sifat Rabb al-'Alamin",
+   "ref": "1/264",
+   "url": "https://qaf.ai/passages/e3135c9b-cf16-558c-bba3-ff49e1849a06",
+   "note": "The meaning (sleep is the lesser death; souls are held and sent back) is found on Qaf."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 67:30 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Mulk 67:30",
+   "url": "https://quran.com/67/30"
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «سُئل النبيُّ ﷺ: أيُّ الصدقةِ…»",
+   "book": "Sunan an-Nasa'i",
+   "ref": "no. 3665 (sunnah.com); Book 30, Hadith 55",
+   "url": "https://sunnah.com/nasai:3665",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 16:53 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:53",
+   "url": "https://quran.com/16/53"
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «الطُّهورُ شطرُ الإيمان، والحمدُ لله…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 223 (sunnah.com); Book 2, Hadith 1",
+   "url": "https://sunnah.com/muslim:223",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 28:73 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qasas 28:73",
+   "url": "https://quran.com/28/73"
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 28:71 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qasas 28:71",
+   "url": "https://quran.com/28/71"
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 28:72 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qasas 28:72",
+   "url": "https://quran.com/28/72"
+  },
+  {
+   "n": 16,
+   "verifies": "Hadith «اللهم بارك لأمتي في بُكورها…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 2606 (sunnah.com); Book 15, Hadith 130",
+   "url": "https://sunnah.com/abudawud:2606",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 17,
+   "verifies": "The saying",
+   "book": "Ibn Rajab, Lata'if al-Ma'arif",
+   "ref": "Quoted passage",
+   "url": "https://qaf.ai/passages/76c40424-b15c-51ed-98e3-c3def6c26f33",
+   "note": "On Qaf, «الليل والنهار خزانتان» is a saying attributed to 'Isa (peace be upon him), quoted by Ibn Rajab."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 103:1 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Asr 103:1",
+   "url": "https://quran.com/103/1"
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 103:1–3",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Asr 103:1–3",
+   "url": "https://quran.com/103/1-3",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text. The app cites 103:1 but quotes 103:1–3."
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «نعمتانِ مغبونٌ فيهما كثيرٌ من…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6412 (sunnah.com); Book 81, Hadith 1",
+   "url": "https://sunnah.com/bukhari:6412",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "Ibn al-Qayyim's words",
+   "book": "Ibn al-Qayyim, al-Jawab al-Kafi",
+   "ref": "1/358",
+   "url": "https://qaf.ai/passages/457c8c04-97a2-5867-b9ac-9f721eb97a91",
+   "note": "Found on Qaf in the book named by the app."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 40:67 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ghafir 40:67",
+   "url": "https://quran.com/40/67"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «إِنْ كَانَ النَّبِيُّ صلى الله…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6129 (sunnah.com); Book 78, Hadith 156",
+   "url": "https://sunnah.com/bukhari:6129",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "1/644, on 30:54",
+   "url": "https://qaf.ai/passages/689e6ac4-bc8d-5572-99e9-040b23d5da5b",
+   "note": "Found word for word on Qaf."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 30:54 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Room 30:54",
+   "url": "https://quran.com/30/54"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «سَبْعَةٌ يُظِلُّهُمُ اللَّهُ فِي ظِلِّهِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 660 (sunnah.com); Book 10, Hadith 54",
+   "url": "https://sunnah.com/bukhari:660",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 27,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 30:54",
+   "url": "https://quran.com/30:54/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 35:11 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Faatir 35:11",
+   "url": "https://quran.com/35/11"
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «يَا رَسُولَ اللَّهِ مَنْ خَيْرُ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2329 (sunnah.com); Book 36, Hadith 26",
+   "url": "https://sunnah.com/tirmidhi:2329",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 30,
+   "verifies": "Hadith «اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2720 (sunnah.com); Book 48, Hadith 96",
+   "url": "https://sunnah.com/muslim:2720",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 31,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 35:11",
+   "url": "https://quran.com/35:11/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

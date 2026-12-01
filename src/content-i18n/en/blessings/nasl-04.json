@@ -1,0 +1,1089 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/nasl-04",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_269": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Reconciling People",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Reconciliation",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That Allah brings together through you two hearts that had parted, so affection returns after the quarrel.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people. And whoever does that seeking means to the approval of Allah - then We are going to give him a great reward.” He made reconciliation among the greatest things people may speak of in private. Reflect on being the one who walks between people to make peace.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for reconciliation and harmony. O Allah, set right what is between us, and bring our hearts together.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: between whom can you make peace? And what is the first step?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a quarrel that ended in a reconciliation that relieved everyone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every quarrel lasting forever… families cutting each other off, and friends parting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Estrangement handed down through generations… and no one walking between them to make peace.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: no good is there in much of their private conversation, except for those who enjoin charity or what is right or conciliation between people.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gives reconciliation its people.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "No good is there in much of their private conversation, except for those who enjoin charity or that which is right or conciliation between people. And whoever does that seeking means to the approval of Allah - then We are going to give him a great reward.",
+    "ref": "An-Nisaa 4:114",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated AbudDarda': The Prophet (ﷺ) said: Shall I not inform you of something more excellent in degree than fasting, prayer and almsgiving (sadaqah)? The people replied: Yes, Prophet of Allah! He said: It is putting things right between people, spoiling them is the shaver (destructive).",
+    "source": "Sunan Abi Dawud 4919",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "That is why the Lawgiver urged reconciling people in matters of blood, wealth and honour.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_270": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Visiting",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Visiting",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That those you love knock at your door, or you knock at theirs, so affection is renewed and hearts grow clear.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “do not enter houses other than your own houses until you ascertain welcome and greet their inhabitants.” He taught you the manners of visiting before you visit. Visiting is a blessing, and its manners preserve it. Reflect that visiting for the sake of Allah is a deed Allah loves, and that the road to your brother may be a road to His love.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those we love. O Allah, make our visiting one another in You and for You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you want to visit soon for the sake of Allah?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a visit that made you happy, or one in which you visited someone you love.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no one visiting anyone… only messages, and faces never seen.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Closed houses, and hearts drifting apart little by little.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah taught you the manners of visiting: to ascertain welcome and greet before you enter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for visits and those who make them.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O you who have believed, do not enter houses other than your own houses until you ascertain welcome and greet their inhabitants. That is best for you; perhaps you will be reminded.",
+    "ref": "An-Noor 24:27",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Apostle (ﷺ) as saying: A person visited his brother in another town and Allah deputed an Angel to wait for him on his way and when he came to him he said: Where do you intend to go? He said: I intend to go to my brother in this town. He said: Have you done any favour to him (the repayment of which you intend to get)? He said: No, excepting this that I love Mm for the sake of Allah, the Exalted and Glorious. Thereupon he said: I am a meesenger to you from, Allah: (to inform you) that Allah loves you as you love him (for His sake).",
+    "source": "Sahih Muslim 2567a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "For a house is to a person, in covering what is behind it, like a garment in covering the body.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     6
+    ]
+   }
+  },
+  "blessing_271": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Visiting the Sick",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Visiting the sick",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That someone visits you when you are ill, so your pain eases, or you visit someone ill and ease theirs.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Abraham said: “And when I am ill, it is He who cures me”. Healing is from Allah, and visiting is a means that brings joy to the sick person and reminds him of his Lord. Reflect that visiting the sick is worship, and that the road to him is a road to Paradise.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for well-being. O Allah, heal our sick, and make us among those who visit the sick.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which sick person can you visit or call today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember who visited you when you were ill.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine falling ill and no one visiting you… pain and loneliness together.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A silent room, long days… and no face to reassure you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and when I am ill, it is He who cures me; the visitor reminds you of the Healer, and prays for your healing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for those who visited me, and for those I visit.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And when I am ill, it is He who cures me",
+    "ref": "Ash-Shu'araa 26:80",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Rabi' reported directly from Allah's Apostle (may peace upon him) as saying: The one who visits the sick is in fact like one who is in the fruit garden of Paradise so long as he does not return.",
+    "source": "Sahih Muslim 2568a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     8
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Narrated Abdullah ibn Abbas: The Prophet (ﷺ) said: If anyone visits a sick whose time (of death) has not come, and says with him seven times: I ask Allah, the Mighty, the Lord of the mighty Throne, to cure you, Allah will cure him from that disease.",
+    "source": "Sunan Abi Dawud 3106",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     9
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And when an illness strikes me, it is He who heals me and restores me to health from it.",
+    "attribution": "A selection of scholars, al-Tafsir al-Muyassar",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_272": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Condolence",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Condolence",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Words said in a calamity, reminding the grieving that what was taken belongs to Allah, and that the reward is with Allah.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient, Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"” A word that puts the heart back in order at a calamity. Reflect that condolence is a reminder of this word, and that saying it to others is a charity.",
+    "translation": "AI",
+    "cite": [
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for patience. O Allah, reward us in our calamities, and replace them for us with something better.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who has recently lost someone dear, whom you can console?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember who consoled you in a calamity that struck you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a calamity with no one to console… grief carried alone, and no word of patience.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Tears no one wipes away… and loneliness in the hardest moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: who, when disaster strikes them, say: indeed we belong to Allah, and indeed to Him we will return.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for patience and for those who console.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient, Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"",
+    "ref": "Al-Baqara 2:155–156",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Whatever Allah takes is for Him and whatever He gives, is for Him, and everything with Him has a limited fixed term (in this world) and so she should be patient and hope for Allah's reward.",
+    "source": "Sahih al-Bukhari 1284",
+    "translation": "Muhsin Khan",
+    "cite": [
+     11
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "We belong to Allah and to Him shall we return; O Allah, reward me for my affliction and give me something better than it in exchange for it",
+    "source": "Sahih Muslim 918a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     12
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "For if we are patient and hope for reward, we will find our reward in full with Him.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     13
+    ]
+   }
+  },
+  "blessing_273": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Smile",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "A smile",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small movement in your face that brings joy to others, and is written for you as a charity.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "When Solomon heard what the ant said: “So [Solomon] smiled, amused at her speech, and said, \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents”. A smile followed by gratitude. Reflect that smiling is a prophetic trait, and that your smiling face may be the most beautiful thing someone sees today.",
+    "translation": "AI",
+    "cite": [
+     14
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for cheerfulness. O Allah, make our faces smiling to Your servants.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you want to smile at today, even if you are tired?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and smile now, even if you are alone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine faces that never smile… constant frowning, and coldness at every meeting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Heavy days, closed hearts… because no one smiled.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: so Solomon smiled, amused at her speech; with all his great kingdom, he smiled at the words of an ant.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made a smile a charity.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So [Solomon] smiled, amused at her speech, and said, \"My Lord, enable me to be grateful for Your favor which You have bestowed upon me and upon my parents and to do righteousness of which You approve. And admit me by Your mercy into [the ranks of] Your righteous servants.\"",
+    "ref": "An-Naml 27:19",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Dharr narrated that the Messenger of Allah said : \"Your smiling in the face of your brother is charity, commanding good and forbidding evil is charity, your giving directions to a man lost in the land is charity for you. Your seeing for a man with bad sight is a charity for you, your removal of a rock, a thorn or a bone from the road is charity for you. Your pouring what remains from your bucket into the bucket of your brother is charity for you.\"",
+    "source": "Jami' at-Tirmidhi 1956",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Just as most of the Messenger's laughter, peace and blessings be upon him, was smiling.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     16
+    ]
+   }
+  },
+  "blessing_274": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Counsel",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Counsel",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To find someone to consult in your affairs, who sees what you do not, and lights up the way for you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes the believers: “And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend.” He placed consultation between prayer and spending among their qualities. Counsel is worship, and wisdom. Reflect that the one consulted holds a trust, so if someone consults you, advise them sincerely.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for counsel and those who give it. O Allah, guide us to what is right in our affairs.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: in what matter do you need to consult someone you trust?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember advice from a trustworthy adviser that spared you a mistake.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine deciding everything alone… no other opinion, and no eye to see what you missed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hasty decisions, repeated regret… because no one was consulted.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and whose affair is determined by consultation among themselves; it is a quality of the believers that they consult one another.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for those I consult and those who consult me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And those who have responded to their lord and established prayer and whose affair is [determined by] consultation among themselves, and from what We have provided them, they spend.",
+    "ref": "Ash-Shura 42:38",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Indeed the one consulted is entrusted.",
+    "source": "Jami' at-Tirmidhi 2369",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "None of them acts on his own opinion alone in any matter they share.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_275": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Family Gatherings",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Family gatherings",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That the family meets after an absence, the father embraces his son, and homes are full of voices again.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "After years of separation, Jacob's family came to Joseph: “And when they entered upon Joseph, he took his parents to himself and said, \"Enter Egypt, Allah willing, safe [and secure].\"” A meeting that ended a long sorrow. Reflect that a family gathering is a blessing whose worth is known only to one who has tasted separation.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for gathering with family. O Allah, gather us together in obeying You in this world and the next.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did your family last gather? And how can you make it happen more?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a day the whole family gathered.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a scattered family that never meets… each in a different country, with no day to gather them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Longing without end… and Eids passing without a meeting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: when they entered upon Joseph, he took his parents to himself and said: enter Egypt, Allah willing, safe.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gathers us together after separation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And when they entered upon Joseph, he took his parents to himself and said, \"Enter Egypt, Allah willing, safe [and secure].\"",
+    "ref": "Yusuf 12:99",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So they entered in this happy state; tiredness and the hardship of living left them, and joy and delight came.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     21
+    ]
+   }
+  },
+  "blessing_276": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Remembering the Departed",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The departed",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Loved ones who have passed away and whose memory remains; you pray for them and your dua reaches them, and the bond between you never breaks.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Abraham, peace be upon him, prayed: “Our Lord, forgive me and my parents and the believers the Day the account is established.\"” A dua that includes the living and the dead. Death does not cut the bond, but turns it into dua, charity and good remembrance. Reflect that remembering the departed is a blessing that reminds you of the Hereafter, and opens a door of dutifulness for you.",
+    "translation": "AI",
+    "cite": [
+     22
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those we knew and loved. O Allah, forgive our dead and have mercy on them, and gather us with them in Your Paradise.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which departed person do you want to pray for tonight? And what do you remember about them?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the face of a loved one who has passed away, and smile at their memory.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine death cutting everything off… no dua reaching them, no charity benefiting them, and no memory remaining.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A complete parting with no bond after it… and grief that finds nothing to do.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Abraham prayed: Our Lord, forgive me and my parents and the believers the Day the account is established; dua reaches those who have departed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made my dua reach those I love.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Our Lord, forgive me and my parents and the believers the Day the account is established.\"",
+    "ref": "Ibrahim 14:41",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Ibn Buraida reported on the authority of his father that the Messenger of Allah (ﷺ) said: I forbade you to visit graves, but you may now visit them; I forbade you to eat the flesh of sacrificial animals after three days, but you way now keep it as along as you feel inclined; and I forbade you nabidh except in a water-skin, you may drink it from all kinds of water-skins, but you must not drink anything intoxicating.",
+    "source": "Sahih Muslim 977a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     23
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Peace be upon you, the inhabitants of the city, among the believers, and Muslims, and God willing we shall join you. I beg of Allah peace for us and for you.",
+    "source": "Sahih Muslim 975",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So Allah answered him in all of that.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     25
+    ]
+   }
+  },
+  "blessing_277": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Thanking People",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Thanking people",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The words «may Allah reward you with good» that you say to whoever was good to you, completing your thanks to Allah for the one He sent you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Be grateful to Me and to your parents; to Me is the [final] destination.” He joined gratitude to parents with gratitude to Him, so thanking the people who were good to you is part of thanking Allah. Reflect that one sincere word of thanks may be the greatest thing received by someone who worked hard for you.",
+    "translation": "AI",
+    "cite": [
+     26
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those You have sent to us. O Allah, reward them on our behalf with good, and make us among the grateful.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you want to say «may Allah reward you with good» to today? And why?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone who thanked you one day, so you felt the value of what you had done.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no one thanking anyone… kindness forgotten, and effort no one notices.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hearts growing slack in giving… because no one said to them: thank you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: be grateful to Me and to your parents; Allah joined gratitude to parents with gratitude to Him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, and may Allah reward with good everyone who has been good to me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We have enjoined upon man [care] for his parents. His mother carried him, [increasing her] in weakness upon weakness, and his weaning is in two years. Be grateful to Me and to your parents; to Me is the [final] destination.",
+    "ref": "Luqman 31:14",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     26
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Hurayrah: The Prophet (ﷺ) said: He who does not thank the people is not thankful to Allah.",
+    "source": "Sunan Abi Dawud 4811",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     27
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Usamah bin Zaid narrated that the Messenger of Allah (s.a.w) said: \"Whoever some good was done to him, and he says: 'May Allah reward you in goodness' then he has done the most that he can of praise.\"",
+    "source": "Jami' at-Tirmidhi 2035",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     28
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "By being good to them with gentle words, kind speech and beautiful deeds.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     29
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 4:114 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nisaa 4:114",
+   "url": "https://quran.com/4/114"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «أَلاَ أُخْبِرُكُمْ بِأَفْضَلَ مِنْ دَرَجَةِ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 4919 (sunnah.com); Book 43, Hadith 147",
+   "url": "https://sunnah.com/abudawud:4919",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 4:114",
+   "url": "https://quran.com/4:114/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 24:27 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Noor 24:27",
+   "url": "https://quran.com/24/27"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «أَنَّ رَجُلاً زَارَ أَخًا لَهُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2567a (sunnah.com); Book 45, Hadith 47",
+   "url": "https://sunnah.com/muslim:2567a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 24:27",
+   "url": "https://quran.com/24:27/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 26:80 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shu'araa 26:80",
+   "url": "https://quran.com/26/80"
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «عَائِدُ الْمَرِيضِ فِي مَخْرَفَةِ الْجَنَّةِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2568a (sunnah.com); Book 45, Hadith 49",
+   "url": "https://sunnah.com/muslim:2568a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith «أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 3106 (sunnah.com); Book 21, Hadith 18",
+   "url": "https://sunnah.com/abudawud:3106",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 2:155–156 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:155–156",
+   "url": "https://quran.com/2/155-156"
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «إِنَّ لِلَّهِ مَا أَخَذَ وَلَهُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1284 (sunnah.com); Book 23, Hadith 44",
+   "url": "https://sunnah.com/bukhari:1284",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "Hadith «إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 918a (sunnah.com); Book 11, Hadith 4",
+   "url": "https://sunnah.com/muslim:918a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 13,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:156",
+   "url": "https://quran.com/2:156/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 27:19 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naml 27:19",
+   "url": "https://quran.com/27/19"
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 1956 (sunnah.com); Book 27, Hadith 62",
+   "url": "https://sunnah.com/tirmidhi:1956",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 16,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 27:19",
+   "url": "https://quran.com/27:19/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 42:38 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shura 42:38",
+   "url": "https://quran.com/42/38"
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «إِنَّ الْمُسْتَشَارَ مُؤْتَمَنٌ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2369 (sunnah.com); Book 36, Hadith 66",
+   "url": "https://sunnah.com/tirmidhi:2369",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 42:38",
+   "url": "https://quran.com/42:38/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 12:99 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:99",
+   "url": "https://quran.com/12/99"
+  },
+  {
+   "n": 21,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:99",
+   "url": "https://quran.com/12:99/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 14:41 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ibrahim 14:41",
+   "url": "https://quran.com/14/41"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «نَهَيْتُكُمْ عَنْ زِيَارَةِ الْقُبُورِ فَزُورُوهَا…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 977a (sunnah.com); Book 11, Hadith 136",
+   "url": "https://sunnah.com/muslim:977a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "Hadith «السَّلاَمُ عَلَيْكُمْ أَهْلَ الدِّيَارِ مِنَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 975 (sunnah.com); Book 11, Hadith 133",
+   "url": "https://sunnah.com/muslim:975",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 25,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 14:40",
+   "url": "https://quran.com/14:40/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 26,
+   "verifies": "Qur'an 31:14 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Luqman 31:14",
+   "url": "https://quran.com/31/14"
+  },
+  {
+   "n": 27,
+   "verifies": "Hadith «لاَ يَشْكُرُ اللَّهَ مَنْ لاَ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 4811 (sunnah.com); Book 43, Hadith 39",
+   "url": "https://sunnah.com/abudawud:4811",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 28,
+   "verifies": "Hadith «جَزَاكَ اللَّهُ خَيْرًا…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2035 (sunnah.com); Book 27, Hadith 141",
+   "url": "https://sunnah.com/tirmidhi:2035",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 29,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 31:14",
+   "url": "https://quran.com/31:14/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "section": "journey/stage_ahl",
+ "notes": "Journey stage text. Arabic stays in src/data/journey_content.json. All fields here are our own text, AI-translated; the blessings themselves are translated in src/content-i18n/en/blessings/.",
+ "stage": {
+  "id": "stage_ahl",
+  "title": {
+   "kind": "ours",
+   "text": "The Blessing of Family",
+   "translation": "AI"
+  },
+  "focusLabel": {
+   "kind": "ours",
+   "text": "Family and affection",
+   "translation": "AI"
+  },
+  "focusDescription": {
+   "kind": "ours",
+   "text": "Reflect on the blessings of parents, the tranquillity of marriage, children, family ties and good companions",
+   "translation": "AI"
+  },
+  "intention": {
+   "kind": "ours",
+   "text": "In this stage we reflect on the hearts through which Allah eased our loneliness, and which He made a dwelling of tranquillity and affection.",
+   "translation": "AI"
+  }
+ },
+ "stations": [
+  {
+   "blessingId": "blessing_022",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Remember a time you felt the warmth of your mother's dua or her tenderness towards you.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Make a sincere dua for your mother today, or gladden her heart with a kind word or call.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_023",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What mark has your father left on your character or your life whose worth you feel today?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Give a small charity or make a good dua today with the intention of honouring your parents.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_024",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "How has the meaning of tranquillity and affection shown itself to you in your home and family?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Today, say a sincere word of gratitude to the one who shares your home and your life.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_025",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What moment did the little ones in your family bring joy and mercy into your heart?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Stroke the head of a little one in your family today, and pray for blessing and goodness for them.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_026",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Which relative do you feel peace and blessing with whenever you keep in touch with them?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Send a message of greeting and concern to a relative you have not been in touch with for a while.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_027",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Mention a good friend who helped you towards good, or lightened the load of a heavy day.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Pray for your good friend in their absence, or tell them you are grateful they are in your life.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_033",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What feeling fills you when you close your front door and return to your home in safety?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Say the dua for entering the home, with a present heart, when you return home today.",
+    "translation": "AI"
+   }
+  }
+ ],
+ "sources": []
+}
