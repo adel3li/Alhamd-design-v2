@@ -1,18 +1,17 @@
 import React, { useCallback, useState } from 'react';
 import { Blessing } from '../../types';
-import { getBlessingById } from '../../data/loader';
+import { getBlessingById, getAllBlessings } from '../../data/loader';
+import { hasExhibitPiece } from './ExhibitPiece';
 
 // PREVIEW ONLY. Lets the owner try «المعرض» on the blessings that already have a drawn piece,
 // by opening the app with ?piece=<blessing order> (e.g. ?piece=174). It changes what Home shows
 // and nothing else is stored differently. Remove before this ships.
 
-const PIECES: { order: number; id: string; label: string }[] = [
-  { order: 15, id: 'blessing_015', label: 'الماء' },
-  { order: 174, id: 'blessing_174', label: 'الخبز' },
-  { order: 335, id: 'blessing_335', label: 'الضوء' },
-  { order: 22, id: 'blessing_022', label: 'الأم' },
-  { order: 92, id: 'blessing_092', label: 'انشراح الصدر' },
-];
+// Every blessing that already has its drawn piece, in order.
+const PIECES: { order: number; id: string; label: string }[] = getAllBlessings()
+  .filter(b => hasExhibitPiece(b.id))
+  .sort((x, y) => x.order - y.order)
+  .map(b => ({ order: b.order, id: b.id, label: b.shortTitle || b.title }));
 
 const readParam = (): string | null => {
   try {
