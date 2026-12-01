@@ -51,6 +51,8 @@ import { JourneyMuhasabaScreen } from './JourneyMuhasabaScreen';
 import { PremiumPaywallScreen } from './PremiumPaywallScreen';
 import { JourneyWeeklyProgressChart } from './JourneyWeeklyProgressChart';
 import { ReflectionCategoryCharts } from '../common/ReflectionCategoryCharts';
+import { EnText, OurText, DraftBadge, SourcesList } from '../common/ContentTranslation';
+import { useContentEn, citedNumbers } from '../../i18n/content';
 
 interface CurvedPathConnectorProps {
   /** Horizontal offset (px) of the upper node */
@@ -190,6 +192,7 @@ const CurvedPathConnector: React.FC<CurvedPathConnectorProps> = ({
 
 export const JourneyPathScreen: React.FC = () => {
   const { t, dir } = useLang();
+  const contentEn = useContentEn();
   const {
     journeyState: state,
     completeJourneyOnboardingState,
@@ -646,7 +649,7 @@ export const JourneyPathScreen: React.FC = () => {
       <div className="flex items-center justify-between gap-2 flex-wrap bg-[#1E1E38]/90 border border-[#2E2E4A] rounded-2xl px-3.5 py-2.5">
         <div className="flex items-center gap-2 min-w-0">
           <span className="text-xs sm:text-sm font-bold text-[#EDEDF5] truncate">
-            {t('journey.stationOf', { n: formatNumber(currentPointer.stationNumber), total: formatNumber(currentPointer.stage.stationBlessingIds.length) })} · <span {...AR_TEXT}>{currentPointer.stage.title}</span>
+            {t('journey.stationOf', { n: formatNumber(currentPointer.stationNumber), total: formatNumber(currentPointer.stage.stationBlessingIds.length) })} · {contentEn.stage(currentPointer.stage.id)?.value.title?.text ? <span lang="en">{contentEn.stage(currentPointer.stage.id)?.value.title?.text}</span> : <span {...AR_TEXT}>{currentPointer.stage.title}</span>}
           </span>
           <span className="hidden sm:inline text-[11px] text-[#AEAECB]">
             ({activeThemesSummary})
@@ -709,7 +712,12 @@ export const JourneyPathScreen: React.FC = () => {
                     : 'bg-[#1E1E38]/70 border-[#2E2E4A] text-[#AEAECB] hover:text-[#EDEDF5]'
                 }`}
               >
-                {formatNumber(idx + 1)}. <span {...AR_TEXT}>{stg.title}</span>
+                {formatNumber(idx + 1)}.{' '}
+                {contentEn.stage(stg.id)?.value.title?.text ? (
+                  <span lang="en">{contentEn.stage(stg.id)?.value.title?.text}</span>
+                ) : (
+                  <span {...AR_TEXT}>{stg.title}</span>
+                )}
               </button>
             );
           })}
@@ -720,8 +728,10 @@ export const JourneyPathScreen: React.FC = () => {
       {journeyTab === 'path' && displayedStage && (() => {
         const stage = displayedStage;
         const stageContent = getStageContent(stage.id, stage.theme);
-        const intentionFromContent = stageContent?.intention.text;
-        const intentionText = intentionFromContent || t('journey.intentionFallback');
+        const stageEn = contentEn.stage(stage.id)?.value;
+        const intentionEn = stageEn?.intention?.text;
+        const intentionFromContent = intentionEn ? undefined : stageContent?.intention.text;
+        const intentionText = intentionEn || intentionFromContent || t('journey.intentionFallback');
 
         const completedInStage = stage.stationBlessingIds.filter((_, idx) =>
           Boolean(state.completed[makeStationId(stage.id, idx)])
@@ -739,7 +749,11 @@ export const JourneyPathScreen: React.FC = () => {
             <header className="pb-3 border-b border-[#2E2E4A]/80 flex items-center justify-between gap-3 flex-wrap">
               <div className="text-start min-w-0 flex-1">
                 <div className="flex items-center gap-2 text-[11px] text-[#AEAECB]">
-                  <span {...AR_TEXT} className="font-semibold text-[#E4C368]">{stage.title}</span>
+                  {stageEn?.title?.text ? (
+                    <span lang="en" className="font-semibold text-[#E4C368]">{stageEn.title.text}</span>
+                  ) : (
+                    <span {...AR_TEXT} className="font-semibold text-[#E4C368]">{stage.title}</span>
+                  )}
                   <span aria-hidden="true">·</span>
                   <span>
                     {t('journey.completedCount', { done: formatNumber(completedInStage), total: formatNumber(stage.stationBlessingIds.length) })}
@@ -788,7 +802,7 @@ export const JourneyPathScreen: React.FC = () => {
               >
                 <div className="flex items-center justify-center gap-1.5 text-xs font-bold">
                   {muhasabaSaved && <Check size={13} className="text-[#EDEDF5]" />}
-                  <span>{t('journey.muhasaba')} · <span {...AR_TEXT}>{stage.title}</span></span>
+                  <span>{t('journey.muhasaba')} · {stageEn?.title?.text ? <span lang="en">{stageEn.title.text}</span> : <span {...AR_TEXT}>{stage.title}</span>}</span>
                   <span className="text-[10px] font-normal text-[#AEAECB]">
                     ({muhasabaSaved ? t('journey.statusCompleted') : all7Completed ? t('journey.muhasabaStartNow') : t('journey.muhasabaAfterSeven')})
                   </span>
@@ -886,7 +900,9 @@ export const JourneyPathScreen: React.FC = () => {
                         {/* Inline Title & Status */}
                         <div className="text-start min-w-[130px] sm:min-w-[155px]">
                           <div className="text-xs sm:text-sm font-bold text-[#EDEDF5] leading-tight">
-                            {blessing?.shortTitle || blessing?.title ? (
+                            {contentEn.blessing(blessingId)?.value.shortTitle?.text ? (
+                              <span lang="en">{contentEn.blessing(blessingId)?.value.shortTitle?.text}</span>
+                            ) : blessing?.shortTitle || blessing?.title ? (
                               <span {...AR_TEXT}>{blessing?.shortTitle || blessing?.title}</span>
                             ) : (
                               t('journey.stationN', { n: formatNumber(stationNumber) })
@@ -951,6 +967,7 @@ export const JourneyPathScreen: React.FC = () => {
             stationNumber={activeSession.stationIndex + 1}
             totalStationsInStage={navInfo.totalStations}
             stageTitle={activeSession.stageTitle}
+            stageId={activeSession.stageId}
             stationContent={stContent}
             initialJournalText={getStationDraft(activeSession.stationId) ?? state.journal[activeSession.stationId] ?? ''}
             onDraftChange={(text) => setStationDraft(activeSession.stationId, text)}
@@ -997,6 +1014,9 @@ export const JourneyPathScreen: React.FC = () => {
       {/* Station & Blessing Details Popup Modal — Compact & Fits Viewport Like HomeScreen Card */}
       {inspectedStation && (() => {
         const blessing = getBlessingById(inspectedStation.blessingId);
+        const enLoc = contentEn.blessing(inspectedStation.blessingId);
+        const en = enLoc?.value;
+        const enSection = enLoc?.section;
         const savedJournal = state.journal[inspectedStation.stationId];
         const stageObj = state.stages.find((s) => s.id === inspectedStation.stageId);
         const totalStationsInInspectedStage = stageObj?.stationBlessingIds.length || 7;
@@ -1074,7 +1094,7 @@ export const JourneyPathScreen: React.FC = () => {
                   <div className="w-full flex items-center justify-between gap-2 pb-3 mb-4 border-b border-[#2E2E4A]/80">
                     <div className="flex items-center gap-2 min-w-0">
                       <span className="text-xs font-semibold text-[#AEAECB] truncate">
-                        <span {...AR_TEXT}>{inspectedStation.stageTitle}</span> · {t('journey.stationOf', { n: formatNumber(inspectedStation.stationIndex + 1), total: formatNumber(totalStationsInInspectedStage) })}
+                        {contentEn.stage(inspectedStation.stageId)?.value.title?.text ? <span lang="en">{contentEn.stage(inspectedStation.stageId)?.value.title?.text}</span> : <span {...AR_TEXT}>{inspectedStation.stageTitle}</span>} · {t('journey.stationOf', { n: formatNumber(inspectedStation.stationIndex + 1), total: formatNumber(totalStationsInInspectedStage) })}
                       </span>
                       <span aria-hidden="true" className="text-[#AEAECB]/40">·</span>
                       <span
@@ -1182,15 +1202,25 @@ export const JourneyPathScreen: React.FC = () => {
                     </div>
                   </div>
 
+                  {enSection && (
+                    <div className="mb-2">
+                      <DraftBadge section={enSection} />
+                    </div>
+                  )}
+
                   {/* Blessing Title */}
-                  <h2 {...AR_TEXT} className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-2 leading-[1.4]">
-                    {blessing.title}
-                  </h2>
+                  <OurText field={en?.title} section={enSection} className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-2 leading-[1.4]">
+                    <h2 {...AR_TEXT} className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] tracking-tight mb-2 leading-[1.4]">
+                      {blessing.title}
+                    </h2>
+                  </OurText>
 
                   {/* Opening Line */}
-                  <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-[1.8] max-w-md mx-auto mb-4">
-                    {blessing.openingLine}
-                  </p>
+                  <OurText field={en?.openingLine} section={enSection} className="text-xs sm:text-sm text-[#C7C4D8] leading-[1.8] max-w-md mx-auto mb-4">
+                    <p {...AR_TEXT} className="text-xs sm:text-sm text-[#C7C4D8] leading-[1.8] max-w-md mx-auto mb-4">
+                      {blessing.openingLine}
+                    </p>
+                  </OurText>
 
                   {/* Sacred Quran Ayah Block */}
                   <div
@@ -1213,6 +1243,11 @@ export const JourneyPathScreen: React.FC = () => {
                       </span>
                     </div>
                   </div>
+                  {en?.quran && enSection && (
+                    <div className="w-full -mt-2 mb-4 px-1">
+                      <EnText field={en.quran} section={enSection} quoted className="text-sm sm:text-base text-[#EDEDF5] leading-relaxed" />
+                    </div>
+                  )}
 
                   {/* Collapsible «تدبّر النعمة» (Tadabbur section with small arrow, matching HomeScreen) */}
                   <div className="w-full border-t border-[#2E2E4A]/80 pt-2.5 mb-4">
@@ -1240,6 +1275,7 @@ export const JourneyPathScreen: React.FC = () => {
                             <span {...AR_TEXT} className="text-xs text-[#AEAECB] block">
                               {blessing.hadith.source} {blessing.hadith.grade ? `(${blessing.hadith.grade})` : ''}
                             </span>
+                            {en?.hadith && enSection && <EnText field={en.hadith} section={enSection} />}
                           </div>
                         )}
 
@@ -1247,9 +1283,11 @@ export const JourneyPathScreen: React.FC = () => {
                         {blessing.tadabbur && (
                           <div className={`space-y-1.5 ${blessing.hadith?.text ? 'border-t border-[#2E2E4A]/50 pt-3' : ''}`}>
                             <span className="text-xs sm:text-sm font-bold text-[#C8A951] block">{t('home.tadabburLabel')}</span>
-                            <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.85]">
-                              {blessing.tadabbur}
-                            </p>
+                            <OurText field={en?.tadabbur} section={enSection} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.85]">
+                              <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-[1.85]">
+                                {blessing.tadabbur}
+                              </p>
+                            </OurText>
                           </div>
                         )}
 
@@ -1266,6 +1304,9 @@ export const JourneyPathScreen: React.FC = () => {
                               </span>
                             )}
                           </div>
+                        )}
+                        {en?.scholarQuote && enSection && blessing.scholarQuote?.text && (
+                          <EnText field={en.scholarQuote} section={enSection} quoted className="text-sm text-[#C7C4D8] italic leading-relaxed" />
                         )}
 
                         {/* Share Tadabbur Button */}
@@ -1284,6 +1325,15 @@ export const JourneyPathScreen: React.FC = () => {
                       </div>
                     )}
                   </div>
+
+                  {en && enSection && (
+                    <div className="w-full mb-4">
+                      <SourcesList
+                        section={enSection}
+                        nums={citedNumbers([en.title, en.openingLine, en.quran, en.hadith, en.tadabbur, en.scholarQuote])}
+                      />
+                    </div>
+                  )}
 
                   {/* Saved Local Journal (for completed stations) */}
                   {savedJournal && (

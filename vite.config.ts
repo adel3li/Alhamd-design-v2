@@ -3,8 +3,20 @@ import react from '@vitejs/plugin-react';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => {
+// Content translations (src/content-i18n/) are drafts until a reviewer approves them.
+// Drafts show in dev and in Vercel preview deployments, never in production.
+// A local `bun run build` hides them unless SHOW_DRAFT_TRANSLATIONS=1.
+function showDraftTranslations(mode: string): boolean {
+  if (process.env.SHOW_DRAFT_TRANSLATIONS === '1') return true;
+  if (process.env.VERCEL_ENV) return process.env.VERCEL_ENV !== 'production';
+  return mode !== 'production';
+}
+
+export default defineConfig(({ mode }) => {
   return {
+    define: {
+      __SHOW_DRAFT_TRANSLATIONS__: JSON.stringify(showDraftTranslations(mode)),
+    },
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {

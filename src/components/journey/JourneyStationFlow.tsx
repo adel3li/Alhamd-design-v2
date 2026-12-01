@@ -11,12 +11,16 @@ import { Trans } from 'react-i18next';
 import { useLang, AR_TEXT } from '../../i18n';
 import { formatNumber } from '../../i18n/format';
 import { useDialog } from '../../lib/useDialog';
+import { useContentEn, citedNumbers } from '../../i18n/content';
+import { EnText, EnCites, OurText, DraftBadge, SourcesList } from '../common/ContentTranslation';
 
 interface JourneyStationFlowProps {
   blessing: Blessing;
   stationNumber: number; // 1..7
   totalStationsInStage?: number;
   stageTitle: string;
+  /** Used to find the English translation of this station's content. */
+  stageId?: string;
   stationContent: JourneyStationContent;
   initialJournalText?: string;
   isStationCompleted?: boolean;
@@ -44,6 +48,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
   stationNumber,
   totalStationsInStage = 7,
   stageTitle,
+  stageId,
   stationContent,
   initialJournalText = '',
   isStationCompleted = false,
@@ -63,6 +68,13 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
   triggerHaptic
 }) => {
   const { t, dir } = useLang();
+  const contentEn = useContentEn();
+  const enLoc = contentEn.blessing(blessing.id);
+  const en = enLoc?.value;
+  const enSection = enLoc?.section;
+  const enStationLoc = contentEn.station(stageId, blessing.id);
+  const enStation = enStationLoc?.value;
+  const enStage = contentEn.stage(stageId)?.value;
   const [phase, setPhase] = useState<SessionPhase>('istishar');
   const [currentStepIdx, setCurrentStepIdx] = useState(0);
   const [sentenceIdx, setSentenceIdx] = useState(0);
@@ -78,8 +90,11 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
   const steps = blessing.istisharSteps || [];
   const currentStep: IstisharStep | undefined = steps[currentStepIdx];
 
+  // English replaces the Arabic of our own step text when it exists; otherwise the Arabic shows.
+  const enStep = en?.istisharSteps?.[currentStepIdx];
+  const stepIsEn = Boolean(enStep?.text);
   const sentences = currentStep
-    ? currentStep.text
+    ? (stepIsEn ? enStep!.text : currentStep.text)
         .replace(/([.،؟!…])\s+/g, '$1\n')
         .split('\n')
         .map((s) => s.trim())
@@ -196,9 +211,15 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
 
         {/* Current station position in the stage */}
         <div className="flex flex-col items-center text-center px-1 min-w-0">
-          <span {...AR_TEXT} className="text-[11px] font-semibold text-[#EDEDF5] truncate max-w-[150px] sm:max-w-[220px]">
-            {stageTitle}
-          </span>
+          {enStage?.title?.text ? (
+            <span lang="en" className="text-[11px] font-semibold text-[#EDEDF5] truncate max-w-[150px] sm:max-w-[220px]">
+              {enStage.title.text}
+            </span>
+          ) : (
+            <span {...AR_TEXT} className="text-[11px] font-semibold text-[#EDEDF5] truncate max-w-[150px] sm:max-w-[220px]">
+              {stageTitle}
+            </span>
+          )}
           <span className="text-[10px] text-[#AEAECB] tabular-nums">
             {t('journey.stationOf', { n: formatNumber(stationNumber), total: formatNumber(totalStationsInStage) })}
             {isStationCompleted ? t('journeyFlow.completedSuffix') : ''}
@@ -391,14 +412,25 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold text-[#C8A951] bg-[#1E1E38]/80 border border-[#C8A951]/30 shadow-sm">
                 {t(`journeyFlow.steps.${currentStep.type}`)}
               </span>
-              <h2 {...AR_TEXT} className="text-sm font-medium text-[#AEAECB]">{blessing.title}</h2>
+              <OurText field={en?.title} section={enSection} className="text-sm font-medium text-[#AEAECB]">
+                <h2 {...AR_TEXT} className="text-sm font-medium text-[#AEAECB]">{blessing.title}</h2>
+              </OurText>
+              {enSection && currentStepIdx === 0 && <DraftBadge section={enSection} />}
             </div>
 
             {/* Sentence-by-sentence contemplation */}
             <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
-                {sentences.slice(0, sentenceIdx + 1).join(' ')}
-              </p>
+              {stepIsEn ? (
+                <p lang="en" dir="ltr" className="text-xl sm:text-2xl font-serif text-[#EDEDF5] leading-[1.7] font-medium transition-all duration-500">
+                  {sentences.slice(0, sentenceIdx + 1).join(' ')}
+                  {sentenceIdx >= sentences.length - 1 && enSection && <EnCites field={enStep} section={enSection} />}
+                </p>
+              ) : (
+                <p {...AR_TEXT} className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+                  {sentences.slice(0, sentenceIdx + 1).join(' ')}
+                </p>
+              )}
+              {!stepIsEn && enStep && enSection && <EnText field={enStep} section={enSection} />}
             </div>
 
             {/* Sacred Quran Ayah on ground step */}
@@ -412,6 +444,9 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                 </span>
               </div>
             )}
+            {currentStep.type === 'ground' && en?.quran && enSection && (
+              <EnText field={en.quran} section={enSection} quoted className="text-sm sm:text-base text-[#EDEDF5] leading-relaxed" />
+            )}
 
             {/* Sacred Duaa on hamd step */}
             {currentStep.type === 'hamd' && blessing.duaa && (
@@ -420,7 +455,14 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                 <p {...AR_TEXT} className="font-serif text-[#EDEDF5] text-xl sm:text-2xl leading-[2.0]">
                   «{blessing.duaa}»
                 </p>
+                {en?.duaa && enSection && <EnText field={en.duaa} section={enSection} quoted className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed" />}
               </div>
+            )}
+            {currentStep.type === 'hamd' && en && enSection && (
+              <SourcesList
+                section={enSection}
+                nums={citedNumbers([en.quran, ...(en.istisharSteps ?? []), en.duaa])}
+              />
             )}
             {currentStep.type === 'hamd' && <SourcedDuaa duaa={blessing.duaaSourced} />}
           </div>
@@ -435,9 +477,11 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
               <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5]">
                 {t('journeyFlow.write')}
               </h3>
-              <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
-                {stationContent.journalPrompt.text}
-              </p>
+              <OurText field={enStation?.journalPrompt} section={enStationLoc?.section} className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
+                <p {...AR_TEXT} className="text-sm sm:text-base text-[#C7C4D8] leading-relaxed">
+                  {stationContent.journalPrompt.text}
+                </p>
+              </OurText>
             </div>
 
             <div className="space-y-2.5">
@@ -447,7 +491,7 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
                   setJournalText(e.target.value);
                   onDraftChange?.(e.target.value);
                 }}
-                aria-label={stationContent.journalPrompt.text}
+                aria-label={enStation?.journalPrompt?.text || stationContent.journalPrompt.text}
                 dir="auto"
                 placeholder={t('journeyFlow.writePlaceholder')}
                 rows={4}
@@ -478,11 +522,17 @@ export const JourneyStationFlow: React.FC<JourneyStationFlowProps> = ({
             </div>
 
             <div className="p-6 rounded-3xl bg-[#1E1E38] border border-[#6C63FF]/40 shadow-lg space-y-4">
-              <p {...AR_TEXT} className="text-lg sm:text-xl font-medium text-[#EDEDF5] leading-[1.95]">
-                «{stationContent.dailyAction.text}»
-              </p>
+              {enStation?.dailyAction?.text ? (
+                <p lang="en" dir="ltr" className="text-lg sm:text-xl font-medium text-[#EDEDF5] leading-[1.7]">
+                  “{enStation.dailyAction.text}”
+                </p>
+              ) : (
+                <p {...AR_TEXT} className="text-lg sm:text-xl font-medium text-[#EDEDF5] leading-[1.95]">
+                  «{stationContent.dailyAction.text}»
+                </p>
+              )}
               <div className="pt-2 border-t border-[#2E2E4A]/80 flex items-center justify-between text-[11px] text-[#AEAECB]">
-                <span>{t('journeyFlow.blessingLabel')}<span {...AR_TEXT}>{blessing.shortTitle}</span></span>
+                <span>{t('journeyFlow.blessingLabel')}{en?.shortTitle?.text ? <span lang="en">{en.shortTitle.text}</span> : <span {...AR_TEXT}>{blessing.shortTitle}</span>}</span>
               </div>
             </div>
           </div>

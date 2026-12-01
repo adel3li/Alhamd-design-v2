@@ -11,5 +11,6 @@ import * as share from './share';
 import * as charts from './charts';
 import * as info from './info';
 import * as journey from './journey';
+import * as content from './content';
 
-export const ar = { ...core, ...onboarding, ...journal, ...home, ...reflection, ...tasbih, ...hisn, ...settings, ...consistency, ...share, ...charts, ...info, ...journey };
+export const ar = { ...core, ...onboarding, ...journal, ...home, ...reflection, ...tasbih, ...hisn, ...settings, ...consistency, ...share, ...charts, ...info, ...journey, ...content };
