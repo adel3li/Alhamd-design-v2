@@ -1,32 +1,47 @@
 import React, { useId } from 'react';
-import { EXHIBIT_SCENES } from './scenes.generated';
+import { BLESSING_PIECE, PIECES, GONE_PIECES, FALLBACK_PIECE } from './pieces.generated';
+import { buildRoom, ExhibitState, ExhibitTheme } from './room';
 
 interface ExhibitPieceProps {
   blessingId: string;
-  theme: 'dark' | 'light';
-  /** Crop to the piece and plinth only (used for the small reprise at the end of the page). */
+  theme: ExhibitTheme;
+  /** «تخيّل الغياب» dims the room and takes the piece away; «العودة بالحمد» brings it back in warm light. */
+  state?: ExhibitState;
+  /** Crop to the piece and plinth only (small reprise, journey cards). */
   compact?: boolean;
   className?: string;
 }
 
-/** True when the blessing has its own drawn piece (not the placeholder). */
-export const hasExhibitPiece = (blessingId: string) => blessingId in EXHIBIT_SCENES;
+const pieceKey = (blessingId: string) => BLESSING_PIECE[blessingId];
+
+/** True when the blessing has its own drawn piece (not the placeholder light). */
+export const hasExhibitPiece = (blessingId: string) => Boolean(pieceKey(blessingId));
+
+const fragmentFor = (blessingId: string, theme: ExhibitTheme, state: ExhibitState) => {
+  const key = pieceKey(blessingId);
+  const pick = (v: string | { dark: string; light: string } | undefined) =>
+    v === undefined ? undefined : typeof v === 'string' ? v : v[theme];
+  const present = pick(key ? PIECES[key] : undefined) ?? FALLBACK_PIECE;
+  if (state !== 'gone') return present;
+  // Pieces drawn with their own absence (the empty glass, the crumbs) use it; the rest fade to a faint trace.
+  return pick(key ? GONE_PIECES[key] : undefined) ?? `<g opacity="0.1" filter="url(#xghost)">${present}</g>`;
+};
 
 /**
  * The exhibit room: wall, spotlight, plinth and the blessing's piece, drawn as one static SVG.
- * The SVG markup is generated from the design canvas and contains no user data.
- * Gradient ids are suffixed per instance so two scenes on one page don't share defs.
+ * All markup is generated from the design canvas and contains no user data.
+ * Ids are suffixed per instance so two rooms on one page don't share gradients.
  */
-export const ExhibitPiece: React.FC<ExhibitPieceProps> = ({ blessingId, theme, compact, className }) => {
+export const ExhibitPiece: React.FC<ExhibitPieceProps> = ({ blessingId, theme, state = 'present', compact, className }) => {
   const uid = useId().replace(/[^a-zA-Z0-9]/g, '');
-  const scenes = EXHIBIT_SCENES[blessingId] ?? EXHIBIT_SCENES.fallback;
-  let svg = scenes[theme];
-  svg = svg
+  const svg = buildRoom(
+    theme,
+    state,
+    fragmentFor(blessingId, theme, state),
+    compact ? '110 160 170 240' : '0 40 390 440',
+    compact ? 'xMidYMid slice' : 'xMidYMax slice',
+  )
     .replace(/id="([^"]+)"/g, (_m, id) => `id="${id}-${uid}"`)
-    .replace(/url\(#([^)]+)\)/g, (_m, id) => `url(#${id}-${uid})`)
-    .replace('<svg aria-hidden="true" width="390" height="520" viewBox="0 0 390 520" style="position: absolute; top: 0px; left: 0;">',
-      compact
-        ? '<svg aria-hidden="true" viewBox="110 160 170 240" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">'
-        : '<svg aria-hidden="true" viewBox="0 40 390 440" width="100%" height="100%" preserveAspectRatio="xMidYMax slice">');
+    .replace(/url\(#([^)]+)\)/g, (_m, id) => `url(#${id}-${uid})`);
   return <div className={className} aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 };

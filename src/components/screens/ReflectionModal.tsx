@@ -9,6 +9,19 @@ import { ShareCardModal } from '../common/ShareCardModal';
 import { SourcedDuaa } from '../common/SourcedDuaa';
 import { toArabicNumerals } from '../../lib/arabic';
 import { trackEvent } from '../../lib/analytics';
+import { useStore } from '../../lib/store';
+import { ExhibitPiece } from '../exhibit/ExhibitPiece';
+import { ExhibitState } from '../exhibit/room';
+
+// «المعرض»: each step happens in the blessing's room. The piece goes in «تخيّل الغياب» and comes back in «العودة بالحمد».
+const STEP_ROOM: Record<string, ExhibitState> = {
+  ground: 'present', visualize: 'gone', deepen: 'gone', return: 'return', hamd: 'return',
+};
+const ROOM_PAGE = { dark: '#0A0A18', light: '#F4EDE3' } as const;
+const ROOM_CTA = {
+  dark: { bg: '#EDEDF5', fg: '#111126' },
+  light: { bg: '#B9573B', fg: '#FFFFFF' },
+} as const;
 
 interface ReflectionModalProps {
   blessing: Blessing;
@@ -44,6 +57,9 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
   const [isTimerRunning, setIsTimerRunning] = useState(false);
   const [timerCompleted, setTimerCompleted] = useState(false);
   const [showShareModal, setShowShareModal] = useState(false);
+
+  const { theme: storeTheme } = useStore();
+  const roomTheme: 'dark' | 'light' = storeTheme === 'light' ? 'light' : 'dark';
 
   const steps = blessing.istisharSteps || [];
   const currentStep: IstisharStep | undefined = steps[currentStepIdx];
@@ -204,6 +220,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
     });
   };
 
+  const inRoom = !isJournalStep && Boolean(currentStep);
+
   const timerProgress = timerDuration > 0 ? (timerDuration - timerRemaining) / timerDuration : 0;
   const circleRadius = 42;
   const circleCircumference = 2 * Math.PI * circleRadius;
@@ -260,11 +278,24 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
 
   return (
     <div
-      className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto ${getStepBgClass()}`}
+      className={`fixed inset-0 z-50 flex flex-col justify-between p-6 sm:p-8 transition-colors duration-700 ease-in-out overflow-y-auto ${inRoom ? '' : getStepBgClass()}`}
+      style={inRoom ? { background: ROOM_PAGE[roomTheme] } : undefined}
       dir="rtl"
     >
-      {/* Star lattice background */}
-      <StarLattice opacity={currentStep?.type === 'deepen' ? 0.015 : 0.045} />
+      {inRoom && currentStep ? (
+        /* The room fills the top of the screen; the header floats over it. */
+        <div className="absolute inset-x-0 top-0 h-[min(52vh,450px)] pointer-events-none" aria-hidden="true">
+          <ExhibitPiece
+            key={STEP_ROOM[currentStep.type] ?? 'present'}
+            blessingId={blessing.id}
+            theme={roomTheme}
+            state={STEP_ROOM[currentStep.type] ?? 'present'}
+            className="w-full h-full [&>svg]:block animate-fade-in"
+          />
+        </div>
+      ) : (
+        <StarLattice opacity={currentStep?.type === 'deepen' ? 0.015 : 0.045} />
+      )}
 
       {/* Top Header: Close, Progress, and Optional Relaxation Timer Button */}
       <div className="relative z-20 w-full max-w-lg mx-auto flex flex-col gap-3">
@@ -462,11 +493,11 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
       </div>
 
       {/* Main Content Area */}
-      <div className="relative z-10 w-full max-w-md mx-auto my-auto flex flex-col items-center text-center px-4 py-4">
+      <div className={`relative z-10 w-full max-w-md mx-auto flex flex-col items-center text-center px-4 py-4 ${inRoom ? 'mt-[min(42vh,360px)] mb-auto' : 'my-auto'}`}>
         {!isJournalStep && currentStep ? (
-          <div className="space-y-6 w-full animate-fade-in">
-            {/* Step Type Chip */}
-            <span className="inline-block px-4 py-1.5 rounded-full text-xs font-semibold text-[#C8A951] bg-[#1E1E38]/80 border border-[#C8A951]/30 shadow-sm">
+          <div className="space-y-4 w-full animate-fade-in">
+            {/* Step label, as on the room's wall */}
+            <span className="inline-block text-sm font-semibold" style={{ color: roomTheme === 'light' ? '#9E4A30' : '#E4C368' }}>
               {currentStep.type === 'ground' && 'التهيئة والحضور'}
               {currentStep.type === 'visualize' && 'تخيّل الغياب'}
               {currentStep.type === 'deepen' && 'إدراك أثر النعمة'}
@@ -475,8 +506,8 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
             </span>
 
             {/* Step Sentence by Sentence Display */}
-            <div className="min-h-[170px] flex flex-col items-center justify-center">
-              <p className="text-2xl sm:text-3xl font-serif text-[#EDEDF5] leading-[2.15] font-medium transition-all duration-500">
+            <div className="min-h-[150px] flex flex-col items-center justify-start">
+              <p className="text-[25px] sm:text-3xl font-serif leading-[1.8] font-medium transition-all duration-500" style={{ color: roomTheme === 'light' ? '#2A1F19' : '#EDEDF5' }}>
                 {sentences.slice(0, sentenceIdx + 1).join(' ')}
               </p>
             </div>
@@ -579,11 +610,10 @@ export const ReflectionModal: React.FC<ReflectionModalProps> = ({
           <button
             onClick={handleNext}
             disabled={!canAdvance}
-            className={`w-full py-4 px-6 rounded-2xl font-bold text-base transition-all duration-300 shadow-lg ${
-              canAdvance
-                ? 'bg-[#6C63FF] hover:bg-[#594DFF] text-white active:scale-[0.98]'
-                : 'bg-[#1E1E38] text-[#AEAECB]/60 border border-[#2E2E4A] cursor-not-allowed opacity-70'
+            className={`w-full h-14 px-6 rounded-2xl font-semibold text-lg transition-all duration-300 ${
+              canAdvance ? 'active:scale-[0.98] cursor-pointer' : 'cursor-not-allowed opacity-45'
             }`}
+            style={{ background: ROOM_CTA[roomTheme].bg, color: ROOM_CTA[roomTheme].fg }}
           >
             {currentStep?.type === 'hamd' ? 'الحمد لله' : 'التالي'}
           </button>
