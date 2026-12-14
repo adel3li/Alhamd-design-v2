@@ -29,7 +29,10 @@ import { useStore } from '../../lib/store';
 import { CATEGORIES, mapOldCategoryToCanonical } from '../../constants/categories';
 import { getAllBlessings, getBlessingById } from '../../data/loader';
 import { blessingForDate } from '../../lib/dailyLogic';
-import { toArabicNumerals } from '../../lib/arabic';
+import { Trans } from 'react-i18next';
+import { useLang } from '../../i18n';
+import { formatNumber, formatPercent } from '../../i18n/format';
+import { categoryName } from '../../i18n/categories';
 
 export interface ReflectionCategoryChartsProps {
   /** Optional compact styling when embedded inside Journey screen */
@@ -66,37 +69,13 @@ const CATEGORY_COLORS: Record<string, string> = {
   'نعم الوجدان': '#F28DB2'
 };
 
-const SHORT_CATEGORY_LABELS: Record<string, string> = {
-  'نعم الدين': 'الدين',
-  'نعم الحياة والنفس': 'الحياة والنفس',
-  'نعم الأهل': 'الأهل',
-  'نعم العافية': 'العافية',
-  'نعم الرزق': 'الرزق',
-  'نعم العقل': 'العقل',
-  'نعم الأمن': 'الأمن',
-  'نعم المال': 'المال',
-  'نعم الكون': 'الكون',
-  'نعم الوجدان': 'الوجدان'
-};
-
-const CATEGORY_SELF_AWARENESS_HINTS: Record<string, string> = {
-  'نعم الدين': 'تأمل نعمة الهداية، تيسير الذكر، وانشراح الصدر للطاعة.',
-  'نعم الحياة والنفس': 'تأمل نعمة الأنفاس المتجددة، الحواس، والقدرة على السعي كل صباح.',
-  'نعم الأهل': 'تأمل دفء القرب، دعوات الوالدين، ومودة من يؤنس وحشتك.',
-  'نعم العافية': 'تأمل سكون الألم، عافية الجوارح، ونوم الليل في طمأنينة.',
-  'نعم الرزق': 'تأمل الرزق الذي يسوقه الله إليك من حيث تحتسب ومن حيث لا تحتسب.',
-  'نعم العقل': 'تأمل نعمة الفهم، التمييز، التدبر، وحفظ الذكريات الجميلة.',
-  'نعم الأمن': 'تأمل نعمة الأمان في المسكن والوطن وطمأنينة القلب عند المساء.',
-  'نعم المال': 'تأمل نعمة الكفاية، الاستغناء عن الخلق، والقدرة على البذل والعطاء.',
-  'نعم الكون': 'تأمل الشمس والقمر، المطر والنبات، وما سُخِّر لك في السماوات والأرض.',
-  'نعم الوجدان': 'تأمل نعمة السكينة، الفرح، الأمل، والأنس الذي يملأ القلب.'
-};
-
 export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> = ({
   variant = 'default'
 }) => {
   const { completedDays, entries, userBlessings, journeyState } = useStore();
   const [chartType, setChartType] = useState<'bars' | 'radar' | 'donut'>('bars');
+  const { t, dir, lang } = useLang();
+  const list = (items: string[]) => items.join(t('charts.listSeparator'));
 
   const analytics = useMemo(() => {
     const allBlessings = getAllBlessings();
@@ -178,8 +157,9 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
 
       return {
         key: cat.key,
-        label: cat.label,
-        shortLabel: SHORT_CATEGORY_LABELS[cat.label] || cat.label,
+        // Display names; counts and colours stay keyed by the stored Arabic label.
+        label: t(`categories.${cat.key}`),
+        shortLabel: t(`charts.shortLabels.${cat.key}`),
         count,
         percentage,
         color,
@@ -213,7 +193,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
       leastExploredCategory,
       topTopicsList
     };
-  }, [completedDays, entries, userBlessings, journeyState]);
+  }, [completedDays, entries, userBlessings, journeyState, lang, t]);
 
   const containerClass =
     variant === 'journey'
@@ -222,13 +202,13 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
 
   return (
     <section
-      aria-label="بصيرة التدبر وتوزيع فئات النعم"
+      aria-label={t('charts.aria')}
       className={containerClass}
       style={{
         backgroundColor: 'var(--bg-raised)',
         borderColor: 'var(--border-hairline)'
       }}
-      dir="rtl"
+      dir={dir}
     >
       {/* Header & Chart Type Switcher */}
       <div className="flex items-start sm:items-center justify-between gap-3 flex-wrap">
@@ -236,19 +216,19 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
           <div className="w-9 h-9 rounded-xl bg-[#C8A951]/15 border border-[#C8A951]/35 flex items-center justify-center text-[#E4C368] shrink-0">
             <Compass size={18} />
           </div>
-          <div className="text-right">
+          <div className="text-start">
             <h2 className="text-sm sm:text-base font-bold text-[#EDEDF5]">
-              بصيرة التدبر والوعي الذاتي
+              {t('charts.title')}
             </h2>
             <p className="text-[11px] text-[#AEAECB]">
-              أكثر المواضيع وفئات النعم حضوراً في تأملاتك ({toArabicNumerals(analytics.totalReflections)} وقفة تدبر)
+              {t('charts.subtitle', { count: analytics.totalReflections })}
             </p>
           </div>
         </div>
 
         {/* 3-Way Chart Switcher */}
         <div
-          className="flex items-center gap-1 p-1 rounded-xl border"
+          className="flex flex-wrap items-center gap-1 p-1 rounded-xl border"
           style={{
             backgroundColor: 'var(--bg-sunken)',
             borderColor: 'var(--border-hairline)'
@@ -264,7 +244,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
             }`}
           >
             <BarChart3 size={12} />
-            <span>الفئات</span>
+            <span>{t('charts.tabBars')}</span>
           </button>
           <button
             type="button"
@@ -276,7 +256,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
             }`}
           >
             <RadarIcon size={12} />
-            <span>ميزان الوعي</span>
+            <span>{t('charts.tabRadar')}</span>
           </button>
           <button
             type="button"
@@ -288,7 +268,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
             }`}
           >
             <PieChartIcon size={12} />
-            <span>النِّسَب</span>
+            <span>{t('charts.tabDonut')}</span>
           </button>
         </div>
       </div>
@@ -297,16 +277,16 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         {analytics.topCategory && analytics.topCategory.count > 0 && (
           <div
-            className="rounded-2xl p-3.5 border text-right space-y-1"
+            className="rounded-2xl p-3.5 border text-start space-y-1"
             style={{
               backgroundColor: 'var(--bg-sunken)',
               borderColor: 'var(--border-hairline)'
             }}
           >
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-[11px] text-[#AEAECB] flex items-center gap-1">
                 <Sparkles size={13} className="text-[#E4C368]" />
-                <span>أكثر الفئات حضوراً في قلبك</span>
+                <span>{t('charts.topCategory')}</span>
               </span>
               <span
                 className="px-2 py-0.5 rounded-full text-[10px] font-bold"
@@ -315,15 +295,15 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                   color: analytics.topCategory.color
                 }}
               >
-                {toArabicNumerals(analytics.topCategory.percentage)}٪ من تدبرك
+                {t('charts.shareOfReflection', { percent: formatPercent(analytics.topCategory.percentage) })}
               </span>
             </div>
             <div className="text-sm sm:text-base font-bold text-[#EDEDF5]">
-              {analytics.topCategory.label} ({toArabicNumerals(analytics.topCategory.count)})
+              {t('charts.labelWithCount', { label: analytics.topCategory.label, count: analytics.topCategory.count })}
             </div>
             {analytics.topCategory.topTopics.length > 0 && (
               <p className="text-[11px] text-[#AEAECB] truncate">
-                أبرز النعم: {analytics.topCategory.topTopics.join('، ')}
+                <Trans i18nKey="charts.topBlessings" values={{ list: list(analytics.topCategory.topTopics) }} components={{ t: <bdi dir="auto" /> }} />
               </p>
             )}
           </div>
@@ -331,28 +311,28 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
 
         {analytics.leastExploredCategory && (
           <div
-            className="rounded-2xl p-3.5 border text-right space-y-1"
+            className="rounded-2xl p-3.5 border text-start space-y-1"
             style={{
               backgroundColor: 'var(--bg-sunken)',
               borderColor: 'var(--border-hairline)'
             }}
           >
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="text-[11px] text-[#AEAECB] flex items-center gap-1">
                 <Lightbulb size={13} className="text-[#6C63FF]" />
-                <span>أفق مقترح لتوسيع الوعي</span>
+                <span>{t('charts.suggestedFocus')}</span>
               </span>
               <span className="text-[10px] text-[#AEAECB]">
                 {analytics.leastExploredCategory.count === 0
-                  ? 'لم يُستكشف بعد'
-                  : `${toArabicNumerals(analytics.leastExploredCategory.count)} وقفة`}
+                  ? t('charts.notExplored')
+                  : t('charts.pauses', { count: analytics.leastExploredCategory.count })}
               </span>
             </div>
             <div className="text-sm sm:text-base font-bold text-[#EDEDF5]">
               {analytics.leastExploredCategory.label}
             </div>
             <p className="text-[11px] text-[#AEAECB] leading-relaxed">
-              {CATEGORY_SELF_AWARENESS_HINTS[analytics.leastExploredCategory.label]}
+              {t(`charts.hints.${analytics.leastExploredCategory.key}`)}
             </p>
           </div>
         )}
@@ -376,7 +356,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
               <XAxis
                 type="number"
                 allowDecimals={false}
-                tickFormatter={(val) => toArabicNumerals(val)}
+                tickFormatter={(val) => formatNumber(val)}
                 tick={{ fill: 'var(--text-muted)', fontSize: 11 }}
                 axisLine={false}
                 tickLine={false}
@@ -397,7 +377,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                   const item = payload[0]?.payload as CategoryStatItem;
                   return (
                     <div
-                      dir="rtl"
+                      dir={dir}
                       className="rounded-2xl px-3.5 py-2.5 border text-xs shadow-xl space-y-1.5"
                       style={{
                         backgroundColor: 'var(--bg-raised)',
@@ -411,16 +391,16 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                       >
                         <span>{item.label}</span>
                         <span style={{ color: item.color }}>
-                          {toArabicNumerals(item.percentage)}٪
+                          {formatPercent(item.percentage)}
                         </span>
                       </div>
                       <div className="flex items-center justify-between gap-4">
-                        <span style={{ color: 'var(--text-muted)' }}>عدد مرات التدبر:</span>
-                        <span className="font-bold">{toArabicNumerals(item.count)}</span>
+                        <span style={{ color: 'var(--text-muted)' }}>{t('charts.timesReflected')}</span>
+                        <span className="font-bold">{formatNumber(item.count)}</span>
                       </div>
                       {item.topTopics.length > 0 && (
                         <div className="text-[11px] pt-0.5" style={{ color: 'var(--text-muted)' }}>
-                          من النعم المتدبَّرة: {item.topTopics.join('، ')}
+                          <Trans i18nKey="charts.reflectedBlessings" values={{ list: list(item.topTopics) }} components={{ t: <bdi dir="auto" /> }} />
                         </div>
                       )}
                     </div>
@@ -454,7 +434,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
               />
               <PolarRadiusAxis
                 allowDecimals={false}
-                tickFormatter={(val) => toArabicNumerals(val)}
+                tickFormatter={(val) => formatNumber(val)}
                 tick={{ fill: 'var(--text-muted)', fontSize: 10 }}
                 axisLine={false}
               />
@@ -464,7 +444,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                   const item = payload[0]?.payload as CategoryStatItem;
                   return (
                     <div
-                      dir="rtl"
+                      dir={dir}
                       className="rounded-2xl px-3.5 py-2.5 border text-xs shadow-xl space-y-1"
                       style={{
                         backgroundColor: 'var(--bg-raised)',
@@ -476,9 +456,9 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                         {item.label}
                       </div>
                       <div className="flex items-center justify-between gap-3">
-                        <span style={{ color: 'var(--text-muted)' }}>وقفات التدبر:</span>
+                        <span style={{ color: 'var(--text-muted)' }}>{t('charts.reflectionPauses')}</span>
                         <span className="font-bold">
-                          {toArabicNumerals(item.count)} ({toArabicNumerals(item.percentage)}٪)
+                          {formatNumber(item.count)} ({formatPercent(item.percentage)})
                         </span>
                       </div>
                     </div>
@@ -486,7 +466,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                 }}
               />
               <Radar
-                name="وقفات التدبر"
+                name={t('charts.reflectionPauses')}
                 dataKey="count"
                 stroke="#E4C368"
                 strokeWidth={2.2}
@@ -528,7 +508,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                   const item = payload[0]?.payload as CategoryStatItem;
                   return (
                     <div
-                      dir="rtl"
+                      dir={dir}
                       className="rounded-2xl px-3.5 py-2.5 border text-xs shadow-xl space-y-1"
                       style={{
                         backgroundColor: 'var(--bg-raised)',
@@ -540,9 +520,9 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                         {item.label}
                       </div>
                       <div className="flex items-center justify-between gap-3">
-                        <span style={{ color: 'var(--text-muted)' }}>النسبة:</span>
+                        <span style={{ color: 'var(--text-muted)' }}>{t('charts.share')}</span>
                         <span className="font-bold">
-                          {toArabicNumerals(item.percentage)}٪ ({toArabicNumerals(item.count)})
+                          {formatPercent(item.percentage)} ({formatNumber(item.count)})
                         </span>
                       </div>
                     </div>
@@ -577,7 +557,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
               </span>
             </div>
             <span className="text-xs font-bold text-[#AEAECB] shrink-0">
-              {toArabicNumerals(cat.count)}
+              {formatNumber(cat.count)}
             </span>
           </div>
         ))}
@@ -592,16 +572,16 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-1.5 text-xs font-bold text-[#EDEDF5]">
               <BookOpen size={14} className="text-[#E4C368]" />
-              <span>أكثر المواضيع والنعم حضوراً في تدبرك</span>
+              <span>{t('charts.topTopics')}</span>
             </div>
-            <span className="text-[11px] text-[#AEAECB]">حسب تكرار التأمل والتدوين</span>
+            <span className="text-[11px] text-[#AEAECB]">{t('charts.topTopicsHint')}</span>
           </div>
 
           <div className="flex flex-wrap gap-2">
             {analytics.topTopicsList.map((topic) => (
               <div
                 key={topic.title}
-                className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl border text-xs"
+                className="inline-flex flex-wrap max-w-full items-center gap-2 px-3 py-1.5 rounded-xl border text-xs"
                 style={{
                   backgroundColor: 'var(--bg-sunken)',
                   borderColor: 'var(--border-hairline)'
@@ -611,8 +591,8 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                   className="w-2 h-2 rounded-full shrink-0"
                   style={{ backgroundColor: topic.color }}
                 />
-                <span className="font-bold text-[#EDEDF5]">{topic.title}</span>
-                <span className="text-[11px] text-[#AEAECB]">({topic.categoryLabel})</span>
+                <span dir="auto" className="font-bold text-[#EDEDF5]">{topic.title}</span>
+                <span className="text-[11px] text-[#AEAECB]">({categoryName(topic.categoryLabel)})</span>
                 {topic.count > 1 && (
                   <span
                     className="px-1.5 py-0.5 rounded-md text-[10px] font-bold"
@@ -621,7 +601,7 @@ export const ReflectionCategoryCharts: React.FC<ReflectionCategoryChartsProps> =
                       color: topic.color
                     }}
                   >
-                    ×{toArabicNumerals(topic.count)}
+                    ×{formatNumber(topic.count)}
                   </span>
                 )}
               </div>

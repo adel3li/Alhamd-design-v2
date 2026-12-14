@@ -1,0 +1,38 @@
+[
+ {
+  "id": "blessing_022",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Joins wording from Qur'an 71:28 and 17:24 (Saheeh International) with words of our own; the last sentence is an AI translation."
+ },
+ {
+  "id": "blessing_022",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Sahih al-Bukhari 5971: matched in part only"
+ },
+ {
+  "id": "blessing_024",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Echoes a prophetic dua (Sunan Abi Dawud 969); AI translation of our own wording."
+ },
+ {
+  "id": "blessing_025",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Joins wording from Qur'an 3:38 and 25:74 (Saheeh International) with words of our own."
+ },
+ {
+  "id": "blessing_027",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Echoes the hadith of the seven whom Allah will shade (Sahih al-Bukhari 660); AI translation of our own wording."
+ },
+ {
+  "id": "blessing_128",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 20:29, quotes 20:29-31"
+ }
+]

@@ -4,6 +4,8 @@ import { Sparkles, Heart, Bell, ShieldCheck, Check, ArrowLeft } from 'lucide-rea
 import { StarLattice } from '../common/StarLattice';
 import { ThreadProgress } from '../common/ThreadProgress';
 import { BrandMark } from '../common/BrandMark';
+import { useLang, setLanguage } from '../../i18n';
+import { formatClockTime } from '../../i18n/format';
 
 interface OnboardingScreenProps {
   onComplete: () => void;
@@ -21,39 +23,41 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
   onToggleAnalytics
 }) => {
   const [slide, setSlide] = useState(0);
+  const { t, dir, lang } = useLang();
 
+  const copy = t('onboarding.slides', { returnObjects: true }) as Array<{ title: string; body: string; bullet: string }>;
   const slides = [
     {
       icon: Sparkles,
       iconColor: 'text-[#E4C368]',
       iconBg: 'bg-[#E4C368]/15 border-[#E4C368]/30',
-      title: 'الحمد موقف، لا كلمة',
-      body: 'كم من نعمةٍ ألِفناها حتى نسينا شكرها؟ الحمد يبدأ حين نرى ما اعتدنا أن نغفل عنه.',
-      bullet: 'نعمةٌ واحدة كلَّ يوم — بهدوءٍ وتؤدة.'
+      title: copy[0].title,
+      body: copy[0].body,
+      bullet: copy[0].bullet
     },
     {
       icon: Heart,
       iconColor: 'text-[#6C63FF]',
       iconBg: 'bg-[#6C63FF]/15 border-[#6C63FF]/30',
-      title: 'من المعرفة إلى الشعور',
-      body: 'لا نعدّ النعم، بل نستشعرها: نتخيّل غيابها، لندرك أثرها، فيفيض اللسان بالحمد صادقاً.',
-      bullet: 'ثمانون ثانية هادئة تغيّر نظرتك ليومك.'
+      title: copy[1].title,
+      body: copy[1].body,
+      bullet: copy[1].bullet
     },
     {
       icon: Bell,
       iconColor: 'text-[#C8A951]',
       iconBg: 'bg-[#C8A951]/15 border-[#C8A951]/30',
-      title: 'بلا سلاسل، بلا مقارنة',
-      body: 'لا نقاط، ولا منافسة، ولا رسائل تُشعرك بالذنب. وردٌ هادئ بينك وبين ربك — إن فاتك يوم، فاليوم التالي ينتظرك.',
-      bullet: 'القليل الدائم خيرٌ من الكثير المنقطع.'
+      title: copy[2].title,
+      body: copy[2].body,
+      bullet: copy[2].bullet
     },
     {
       icon: ShieldCheck,
       iconColor: 'text-emerald-400',
       iconBg: 'bg-emerald-500/15 border-emerald-500/30',
-      title: 'سجلك، خصوصيتك',
-      body: 'كل ما تكتبه يبقى على جهازك فقط. لا حسابات، لا خوادم، لا أحد يرى ما بينك وبين الله.',
-      bullet: 'بياناتك في أمانٍ تام على هاتفك.'
+      title: copy[3].title,
+      body: copy[3].body,
+      bullet: copy[3].bullet
     }
   ];
 
@@ -70,7 +74,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-[#15152A] flex flex-col justify-between p-6 sm:p-8 select-none" dir="rtl">
+    <div className="fixed inset-0 z-50 bg-[#15152A] flex flex-col justify-between p-6 sm:p-8 select-none" dir={dir}>
       {/* 8-point geometric star pattern at ~4% opacity */}
       <StarLattice opacity={0.04} />
 
@@ -80,16 +84,31 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
           onClick={onComplete}
           className="text-xs font-semibold text-[#AEAECB] hover:text-[#EDEDF5] px-2 py-1 transition-colors"
         >
-          تخطي
+          {t('onboarding.skip')}
         </button>
 
         {/* Thread progress growing leftward from the right dot */}
         <ThreadProgress currentStep={slide + 1} totalSteps={slides.length} width={120} />
 
-        <div className="w-12 text-left">
+        <div className="w-12 text-end">
           <BrandMark size={20} showThread={false} />
         </div>
       </div>
+
+      {/* Language choice, on the first slide only */}
+      {slide === 0 && (
+        <div className="relative z-10 w-full max-w-md mx-auto flex justify-center pt-4">
+          <button
+            id="onboarding-language-toggle"
+            onClick={() => setLanguage(lang === 'ar' ? 'en' : 'ar')}
+            className="text-xs font-semibold text-[#E4C368] border border-[#C8A951]/40 rounded-full px-3 py-1 hover:bg-[#C8A951]/10 transition-colors cursor-pointer"
+            aria-label={t('onboarding.switchLanguageLabel')}
+            lang={lang === 'ar' ? 'en' : 'ar'}
+          >
+            {t('onboarding.switchLanguage')}
+          </button>
+        </div>
+      )}
 
       {/* Slide Visual and Content (Matches ref-02-onboarding.png) */}
       <div className="relative z-10 w-full max-w-sm mx-auto my-auto flex flex-col items-center text-center px-2 animate-fade-in">
@@ -117,11 +136,11 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
 
         {/* Special permissions switches on the last slide */}
         {slide === 3 && (
-          <div className="w-full space-y-3 pt-2 text-right">
+          <div className="w-full space-y-3 pt-2 text-start">
             {/* Notifications switch */}
             <div className="flex items-center justify-between p-3 rounded-2xl bg-[#1E1E38]/80 border border-[#2E2E4A]">
               <span className="text-xs font-semibold text-[#EDEDF5]">
-                تذكير يومي هادئ (٩:٠٠ م)
+                {t('onboarding.dailyReminder', { time: formatClockTime('21:00') })}
               </span>
               <button
                 onClick={() => onToggleNotifications(!notificationsEnabled)}
@@ -133,7 +152,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
               >
                 <span
                   className={`inline-block h-5 w-5 transform rounded-full bg-white transition ${
-                    notificationsEnabled ? '-translate-x-5' : 'translate-x-0'
+                    notificationsEnabled ? 'rtl:-translate-x-5 ltr:translate-x-5' : 'translate-x-0'
                   }`}
                 />
               </button>
@@ -142,7 +161,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
             {/* Analytics opt-in switch */}
             <div className="flex items-center justify-between p-3 rounded-2xl bg-[#1E1E38]/80 border border-[#2E2E4A]">
               <span className="text-xs text-[#AEAECB]">
-                إحصاءات تحسين مجهولة
+                {t('onboarding.analytics')}
               </span>
               <button
                 onClick={() => onToggleAnalytics(!analyticsConsent)}
@@ -154,7 +173,7 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
               >
                 <span
                   className={`inline-block h-5 w-5 transform rounded-full bg-white transition ${
-                    analyticsConsent ? '-translate-x-5' : 'translate-x-0'
+                    analyticsConsent ? 'rtl:-translate-x-5 ltr:translate-x-5' : 'translate-x-0'
                   }`}
                 />
               </button>
@@ -226,9 +245,9 @@ export const OnboardingScreen: React.FC<OnboardingScreenProps> = ({
 
           {/* Button Text & Sliding Indicator */}
           <span className="relative z-10 flex items-center justify-center gap-2">
-            <span>{isLastSlide ? 'ابدأ' : 'التالي'}</span>
+            <span>{isLastSlide ? t('onboarding.start') : t('common.next')}</span>
             {isLastSlide && (
-              <ArrowLeft className="w-5 h-5 transition-transform duration-300 group-hover:-translate-x-1.5" />
+              <ArrowLeft className="w-5 h-5 dir-flip transition-transform duration-300 rtl:group-hover:-translate-x-1.5 ltr:group-hover:translate-x-1.5" />
             )}
           </span>
         </motion.button>

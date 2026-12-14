@@ -1,0 +1,235 @@
+{
+ "blessing_046.scholarQuote": {
+  "url": "https://qaf.ai/passages/a48f9f64-bdf3-5d1e-8e0b-c8d16e54213b",
+  "book": "Ibn al-Qayyim, Madarij al-Salikin, as quoted by al-Munajjid",
+  "ref": "Mawqi al-Islam Su'al wa Jawab",
+  "note": "Found on Qaf as quoted from Ibn al-Qayyim by a later author.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_002.scholarQuote": {
+  "url": "https://qaf.ai/passages/a48f9f64-bdf3-5d1e-8e0b-c8d16e54213b",
+  "book": "Ibn al-Qayyim, Madarij al-Salikin, as quoted by al-Munajjid",
+  "ref": "Mawqi al-Islam Su'al wa Jawab",
+  "note": "The words «فاقة لا يسدها…» are found on Qaf. The closing line «من وجد الله فما الذي فقد» was not found.",
+  "verifies": "Ibn al-Qayyim's words (first part)",
+  "issue": "Second part («من وجد الله فما الذي فقد») not found on Qaf."
+ },
+ "blessing_009.scholarQuote": {
+  "url": "https://qaf.ai/passages/bcbdfdfb-553a-5931-838f-0dd2e35bf827",
+  "book": "Ibn Taymiyya, as quoted by Ibn al-Qayyim",
+  "ref": "al-Wabil al-Sayyib",
+  "note": "Found on Qaf in Ibn al-Qayyim, who quotes his teacher.",
+  "verifies": "Ibn Taymiyya's words"
+ },
+ "blessing_007.scholarQuote": {
+  "url": "https://qaf.ai/passages/176ea58f-f50e-5683-b57a-8cd0e075ef46",
+  "book": "Ibn al-Qayyim, Madarij al-Salikin",
+  "ref": "1/274",
+  "note": "Found on Qaf in the book named by the app.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_006.scholarQuote": {
+  "url": "https://qaf.ai/passages/13217b05-1726-5f2f-b3f4-167dc3d5cef1",
+  "book": "Ibn al-Qayyim, al-Da' wa al-Dawa'",
+  "ref": "1/10",
+  "note": "Found on Qaf in the book named by the app.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_028.scholarQuote": {
+  "url": "https://qaf.ai/passages/4a11f133-b91f-529f-a3d9-809ba7122705",
+  "book": "Ibn 'Ata' Allah, al-Hikam",
+  "ref": "Hikma 5",
+  "note": "On Qaf the wording is «اجتهادك فيما ضمن لك وتقصيرك فيما طلب منك دليل على انطماس البصيرة منك».",
+  "verifies": "Ibn 'Ata' Allah's words",
+  "issue": "The app has «اشتغالك» where the source has «اجتهادك»."
+ },
+ "blessing_034.scholarQuote": {
+  "url": "https://qaf.ai/passages/8c81baf6-36a5-522e-b06a-92e797b3db67",
+  "book": "Ibn Rajab, Jami' al-'Ulum wa al-Hikam, as quoted by al-Jarbu'",
+  "ref": "Commentary on «احفظ الله يحفظك»",
+  "note": "The meaning (the reward is of the same kind as the deed; protection of body, family, wealth and religion) is found on Qaf. The app gives it in its own words.",
+  "verifies": "Ibn Rajab's meaning"
+ },
+ "blessing_005.scholarQuote": {
+  "url": "https://qaf.ai/passages/6e2f5a72-1ce4-5d09-8d70-cfd15089421a",
+  "book": "Ibn al-Qayyim, al-Kalam 'ala Mas'alat al-Sama'",
+  "ref": "1/108",
+  "note": "Found on Qaf in a different book from the one the app names.",
+  "verifies": "Ibn al-Qayyim's words (first part)",
+  "issue": "The app names Asrar al-Salah; Qaf finds it in al-Kalam 'ala Mas'alat al-Sama'. The second half «راحة لا تكليفا…» is not in the source."
+ },
+ "blessing_003.scholarQuote": {
+  "url": "https://qaf.ai/passages/52f03f55-a64e-54fe-abb9-78f95f508a56",
+  "book": "Ibn al-Qayyim, Shifa' al-'Alil",
+  "ref": "1/277",
+  "note": "The meaning is found on Qaf in Shifa' al-'Alil.",
+  "verifies": "Ibn al-Qayyim's meaning",
+  "issue": "The app names Madarij al-Salikin; Qaf finds the meaning in Shifa' al-'Alil."
+ },
+ "islam.scholarQuote": {
+  "url": "https://qaf.ai/passages/72552f68-ef2c-586c-9b72-8a53c016c5e1",
+  "book": "Ibn al-Qayyim, al-Juyush al-Islamiyya, as quoted by al-Safarini",
+  "ref": "Related passage",
+  "note": "Not found as worded. This is the closest related passage on Qaf.",
+  "verifies": "A related idea",
+  "issue": "Not found on Qaf as worded; only a related idea."
+ },
+ "blessing_045.scholarQuote": {
+  "url": "https://qaf.ai/passages/299e38e8-d468-5e58-ba05-2385e6edd0d8",
+  "book": "Ibn al-Qayyim, as quoted in al-Mawsu'a al-'Aqadiyya",
+  "ref": "Quoted passage",
+  "note": "The meaning is found on Qaf.",
+  "verifies": "Ibn al-Qayyim's meaning"
+ },
+ "blessing_087.scholarQuote": {
+  "url": "https://qaf.ai/passages/a3a30271-6fd6-5685-a57f-f223d52be796",
+  "book": "Ibn al-Qayyim, Madarij al-Salikin",
+  "ref": "On contentment (rida)",
+  "note": "Found on Qaf: «الرضا باب الله الأعظم، وجنة الدنيا، ومستراح العارفين». Ibn al-Qayyim cites it from 'Abd al-Wahid ibn Zayd.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_084.scholarQuote": {
+  "url": "https://qaf.ai/passages/3bad39b9-0048-5d4a-acca-d271f3106dad",
+  "book": "Ibn al-Qayyim, Madarij al-Salikin, as quoted by al-Qahtani",
+  "ref": "On tranquillity (sakina)",
+  "note": "Found on Qaf as quoted by a later author.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_004.scholarQuote": {
+  "url": "https://qaf.ai/passages/bcda41c7-2d15-5ee6-b7fb-eb887356d7a8",
+  "book": "Ibn al-Qayyim, Zad al-Ma'ad",
+  "ref": "1/364",
+  "note": "Found on Qaf in the book named by the app.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_019.scholarQuote": {
+  "url": "https://qaf.ai/passages/580a1eff-80e0-5044-a602-fc17f7b688a9",
+  "book": "al-Ghazali, as quoted by a later author",
+  "ref": "Quoted passage",
+  "note": "A similar saying of al-Ghazali («مثال العقل البصر… والقرآن الشمس») is found on Qaf; the app's wording was not found.",
+  "verifies": "al-Ghazali's meaning",
+  "issue": "The app's wording was not found in the Ihya'; only a similar saying of al-Ghazali."
+ },
+ "blessing_012.scholarQuote": {
+  "url": "https://qaf.ai/passages/d2b0c9c1-a40f-5e3b-ab8c-ffa252e32625",
+  "book": "Ibn Rajab, Lata'if al-Ma'arif",
+  "ref": "Quoted passage",
+  "note": "Found on Qaf. The words «يحرم خيره محروم» come from the hadith.",
+  "verifies": "Ibn Rajab's words"
+ },
+ "blessing_013.scholarQuote": {
+  "url": "https://qaf.ai/passages/47761b86-78db-5744-aac0-bebea8197708",
+  "book": "Ibn al-Jawzi, Sayd al-Khatir",
+  "ref": "Quoted passage",
+  "note": "Found word for word on Qaf.",
+  "verifies": "Ibn al-Jawzi's words"
+ },
+ "blessing_018.scholarQuote": {
+  "url": "https://qaf.ai/passages/76c40424-b15c-51ed-98e3-c3def6c26f33",
+  "book": "Ibn Rajab, Lata'if al-Ma'arif",
+  "ref": "Quoted passage",
+  "note": "On Qaf, «الليل والنهار خزانتان» is a saying attributed to 'Isa (peace be upon him), quoted by Ibn Rajab.",
+  "verifies": "The saying",
+  "issue": "The app attributes it to Ibn al-Jawzi, Sayd al-Khatir; Qaf finds it attributed to 'Isa (AS) in Ibn Rajab's Lata'if al-Ma'arif."
+ },
+ "blessing_039.scholarQuote": {
+  "url": "https://qaf.ai/passages/457c8c04-97a2-5867-b9ac-9f721eb97a91",
+  "book": "Ibn al-Qayyim, al-Jawab al-Kafi",
+  "ref": "1/358",
+  "note": "Found on Qaf in the book named by the app.",
+  "verifies": "Ibn al-Qayyim's words"
+ },
+ "blessing_008.scholarQuote": {
+  "url": "https://qaf.ai/passages/a9b17788-bbab-5622-bb58-684d9c2249d4",
+  "book": "Ibn Rajab, Jami' al-'Ulum wa al-Hikam, as quoted by al-Ethiopi",
+  "ref": "al-Bahr al-Muhit al-Thajjaj 41/358",
+  "note": "Ibn Rajab's discussion of «القلوب بين إصبعين من أصابع الرحمن» is found on Qaf. The closing line «فمن ثبته الله فبفضله لا بقوة قلبه» is the app's own summary.",
+  "verifies": "Ibn Rajab's meaning (first part)"
+ },
+ "blessing_011.scholarQuote": {
+  "url": "https://qaf.ai/passages/386d4d1e-5658-5708-9f89-b12ce76ee59a",
+  "book": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa al-Naql, as quoted in al-Mawsu'a al-'Aqadiyya",
+  "ref": "2/24",
+  "note": "The meaning (knowledge of the Creator is innate; people turn to Him in distress) is found on Qaf.",
+  "verifies": "Ibn Taymiyya's meaning"
+ },
+ "blessing_014.scholarQuote": {
+  "url": "https://qaf.ai/passages/e3135c9b-cf16-558c-bba3-ff49e1849a06",
+  "book": "Ibn al-Qayyim, Kitab al-Ruh, as quoted in Sifat Rabb al-'Alamin",
+  "ref": "1/264",
+  "note": "The meaning (sleep is the lesser death; souls are held and sent back) is found on Qaf.",
+  "verifies": "Ibn al-Qayyim's meaning",
+  "issue": "The app names Zad al-Ma'ad; Qaf finds the meaning in Ibn al-Qayyim's Kitab al-Ruh."
+ },
+ "blessing_016.scholarQuote": {
+  "url": "https://qaf.ai/passages/bc070a5b-abf8-55a3-906b-c2b4cd4b5c74",
+  "book": "al-Ghazali, Ihya' 'Ulum al-Din, as quoted by al-Munawi",
+  "ref": "Fayd al-Qadir 2/91",
+  "note": "The meaning is found on Qaf: al-Ghazali says a loaf is not set before you until 360 workers, from the angels who drive the clouds to the baker, have worked on it.",
+  "verifies": "al-Ghazali's meaning"
+ },
+ "blessing_040.scholarQuote": {
+  "url": "https://qaf.ai/passages/25518d4d-8d74-5c3c-9cad-0b9ac79a4247",
+  "book": "Related passage (al-Muqaddim)",
+  "ref": "Silsilat 'Uluw al-Himma 1/15",
+  "note": "«سلعة الله غالية… سلعة الله الجنة» is a hadith (Tirmidhi). «من عرف ما يطلب هان عليه ما يبذل» was not found on Qaf.",
+  "verifies": "The second part",
+  "issue": "«من عرف ما يطلب هان عليه ما يبذل» not found on Qaf; «سلعة الله غالية» is from a hadith, not Ibn al-Qayyim."
+ },
+ "blessing_032.scholarQuote": {
+  "url": "https://qaf.ai/passages/1eb48da1-14f6-5929-baee-c29a14136784",
+  "book": "Ibn Taymiyya, as quoted in Mahasin al-Tawhid",
+  "ref": "1/500",
+  "note": "The meaning (tawhid brings security; fear comes from what is in the heart) is found on Qaf in Ibn Taymiyya.",
+  "verifies": "Ibn Taymiyya's meaning"
+ },
+ "blessing_120.scholarQuote": {
+  "url": "https://qaf.ai/passages/f5760534-b792-5b35-bae7-7eb42b5320ac",
+  "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+  "ref": "1/522, on 21:32",
+  "note": "Found word for word on Qaf.",
+  "verifies": "al-Sa'di's words"
+ },
+ "blessing_164.scholarQuote": {
+  "url": "https://qaf.ai/passages/689e6ac4-bc8d-5572-99e9-040b23d5da5b",
+  "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+  "ref": "1/644, on 30:54",
+  "note": "Found word for word on Qaf.",
+  "verifies": "al-Sa'di's words"
+ },
+ "blessing_302.scholarQuote": {
+  "url": "https://qaf.ai/passages/7dc14c81-fe48-59ec-8fef-2e38a697006a",
+  "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+  "ref": "1/653, on 32:9",
+  "note": "Found word for word on Qaf.",
+  "verifies": "al-Sa'di's words"
+ },
+ "blessing_304.scholarQuote": {
+  "url": "https://qaf.ai/passages/ea00a0dc-c395-5c9e-960f-e6532aefcc88",
+  "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+  "ref": "1/903, on 76:28",
+  "note": "Found word for word on Qaf.",
+  "verifies": "al-Sa'di's words"
+ },
+ "blessing_033.hadith": {
+  "url": "https://qaf.ai/passages/2bde21ec-32aa-52ce-9f2b-d41e1fbc286e",
+  "book": "Sahih Ibn Hibban",
+  "ref": "4032",
+  "note": "Arabic found on Qaf in Sahih Ibn Hibban (al-Ihsan 9/340).",
+  "verifies": "Saying"
+ },
+ "blessing_029.hadith": {
+  "url": "https://qaf.ai/passages/cebe3356-10bc-5e30-bc10-15261ceb0b5b",
+  "book": "Musnad Ahmad (as cited by Ibn Rajab)",
+  "ref": "Lata'if al-Ma'arif 1/678",
+  "note": "Arabic found on Qaf: «نعم المال الصالح للرجل الصالح», cited from Ahmad.",
+  "verifies": "Saying"
+ },
+ "blessing_013.hadith": {
+  "url": "https://qaf.ai/passages/629eaf40-3ea0-5d86-9ff3-dbad11272cdb",
+  "book": "al-Mustadrak of al-Hakim (as cited by al-Zabidi)",
+  "ref": "Takhrij Ahadith al-Ihya' 6/2488",
+  "note": "Arabic found on Qaf; al-Hakim graded it sahih on the conditions of al-Bukhari and Muslim.",
+  "verifies": "Saying"
+ }
+}

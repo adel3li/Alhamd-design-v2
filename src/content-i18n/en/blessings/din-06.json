@@ -1,0 +1,1216 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/din-06",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_215": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Intercession",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Intercession",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A day when you will need someone to intercede for you, and Allah will permit His righteous servants to intercede for the people of tawhid.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “That Day, no intercession will benefit except [that of] one to whom the Most Merciful has given permission and has accepted his word.” Intercession is by Allah's permission and pleasure, and it is a mercy from Him to His servants. Reflect that the greatest means of attaining it is pure tawhid, and that the road to it begins in your heart today.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your mercy to Your servants. O Allah, make us among the people of pure tawhid.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what would make you worthy of intercession on the Day of Resurrection?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the Day of Resurrection, and people in a long wait.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a day with no intercession… every person alone with his sins, and no hand reaching out to him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A long standing and intense fear… and no hope in anyone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: intercession benefits only one whom the Most Merciful permits and whose word He accepts; and Allah permits it out of mercy to the people of tawhid.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us intercession.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "That Day, no intercession will benefit except [that of] one to whom the Most Merciful has given permission and has accepted his word.",
+    "ref": "Taa-Haa 20:109",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "The luckiest person who will have my intercession on the Day of Resurrection will be the one who said sincerely from the bottom of his heart \"None has the right to be worshipped but Allah.\"",
+    "source": "Sahih al-Bukhari 99",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "No one of creation intercedes with Him unless He permits the intercession.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_216": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Allah's Pardon",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Allah's pardon",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Heavy sins wiped away as if they had never been, because your Lord loves to pardon and accepts repentance.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And it is He who accepts repentance from his servants and pardons misdeeds”. Pardon is wider than forgiveness: it wipes out the sin and its trace, until the one who repents returns as if he had never done wrong. Reflect that your Lord knows what you do and pardons all the same; His pardon is not ignorance of your sin but generosity towards you.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your pardon. O Allah, You love to pardon, so pardon us.",
+    "translation": "AI",
+    "note": "Adapted (plural) from a prophetic dua (Jami' at-Tirmidhi 3513); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what sin are you asking Allah to pardon tonight?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind a sin you repented of, and how light your heart felt after.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a lord who does not pardon… every sin stays, and every wrong pursues you forever.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A heavy past that cannot be wiped away… and despair of starting a clean page.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: it is He who accepts repentance from His servants and pardons misdeeds, and He knows what you do.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who pardons me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And it is He who accepts repentance from his servants and pardons misdeeds, and He knows what you do.",
+    "ref": "Ash-Shura 42:25",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "he who meets Me in the state that his sins fill the earth, but not associating anything with Me, I would meet Him with the same (vastness) of pardon (on My behalf).\"",
+    "source": "Sahih Muslim 2687a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     5
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Aishah narrated:“I said: ‘O Messenger of Allah, what is your view if I know when the Night of Al-Qadr is, then what should I say in it?” He said: ‘Say: “O Allah, indeed You are Pardoning, [Generous,] You love pardon, so pardon me (Allāhumma innaka `Afuwwun [Karīmun], tuḥibbul-`afwa fa`fu `annī).’”",
+    "source": "Jami' at-Tirmidhi 3513",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     6
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And the one who repents becomes honoured with Him, as if he had never done any wrong at all.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     7
+    ]
+   }
+  },
+  "blessing_217": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Deeds Accepted",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Deeds accepted",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A small deed you do for Allah, and He accepts it and keeps it for you, and none of it is lost.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, those who have believed and done righteous deeds - indeed, We will not allow to be lost the reward of any who did well in deeds.” Doing a deed well means wanting Allah's face by it, following His law in it. Reflect that Allah does not look at the size of the deed so much as at the heart that did it.",
+    "translation": "AI",
+    "cite": [
+     8
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours, for You do not let our deeds be lost. O Allah, accept from us, and make our deeds purely for Your face.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which deed do you most want Allah to accept from you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a small good deed you did today.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine working and having nothing accepted from you… a prayer returned, a charity lost, and toil with no fruit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Effort going to waste… and despair of your deeds having any worth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: We will not allow to be lost the reward of any who did well in deeds; Allah keeps your deed and rewards you for it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who does not let my deeds be lost.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, those who have believed and done righteous deeds - indeed, We will not allow to be lost the reward of any who did well in deeds.",
+    "ref": "Al-Kahf 18:30",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     8
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Messenger (ﷺ) as saying: Verily Allah does not look to your faces and your wealth but He looks to your heart and to your deeds.",
+    "source": "Sahih Muslim 2564c",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     9
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "Our Lord, accept [this] from us. Indeed You are the Hearing, the Knowing.",
+    "ref": "Al-Baqara 2:127",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah does not let this deed be lost, nor any of it; rather, He keeps it for those who did it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     11
+    ]
+   }
+  },
+  "blessing_218": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Good Deeds That Erase",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Good deeds that erase",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A mistake you fall into, then a good deed you do after it, and it erases it as water erases a mark.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "After commanding prayer at the two ends of the day and at the approach of the night, Allah says: “Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.” The prayers and other good deeds erase the minor sins. Reflect that this door is open to you every day: follow a mistake with a good deed, and do not leave it on its own.",
+    "translation": "AI",
+    "cite": [
+     12
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for making good deeds do away with misdeeds. O Allah, enable us to do good deeds, and forgive us our misdeeds.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what good deed can you do today after a mistake you regretted?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind that every prayer you pray washes away something of your sins.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every bad deed staying as it is… nothing erasing it, piling up day after day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A record growing heavier and never lighter… and a heart that feels it will never be clean.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: good deeds do away with misdeeds; that is a reminder for those who remember.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made good deeds erase bad ones.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And establish prayer at the two ends of the day and at the approach of the night. Indeed, good deeds do away with misdeeds. That is a reminder for those who remember.",
+    "ref": "Hud 11:114",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Dharr said: \"The Messenger of Allah said to me: 'Have Taqwa of Allah wherever you are, and follow an evil deed with a good one to wipe it out, and treat the people with good behavior.\"",
+    "source": "Jami' at-Tirmidhi 1987",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Besides being good deeds that bring one near to Allah and earn reward, they do away with misdeeds and erase them.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     14
+    ]
+   }
+  },
+  "blessing_219": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Ongoing Charity",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ongoing charity",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Good you plant today that keeps bearing fruit after your death, so your reward continues while you are in your grave.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, it is We who bring the dead to life and record what they have put forth and what they left behind”. Not only what you did is written, but its traces as well. Every good you were a cause of that remains after you is written for you. Reflect on what trace you want to remain from your life.",
+    "translation": "AI",
+    "cite": [
+     15
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the doors of ongoing good. O Allah, give us righteous traces that remain after us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what ongoing charity could you begin this year?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind some good you have left that may last after you: knowledge, wealth, or a righteous child.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your deeds cut off completely the moment you die… no trace, no reward flowing on.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A page folded away forever… and everything you built stops being of benefit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: We record what they put forth and what they left behind; the traces of good that remain after you are written for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me a door whose reward is not cut off.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, it is We who bring the dead to life and record what they have put forth and what they left behind, and all things We have enumerated in a clear register.",
+    "ref": "Yaseen 36:12",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     15
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira (Allah be pleased with him) reported Allah's Messenger (ﷺ) as saying: When a man dies, his acts come to an end, but three, recurring charity, or knowledge (by which people) benefit, or a pious son, who prays for him (for the deceased).",
+    "source": "Sahih Muslim 1631",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "These are the traces of good and the traces of evil that they were the cause of bringing about, during their lives and after their deaths.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     17
+    ]
+   }
+  },
+  "blessing_220": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Good Intention",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Intention",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To turn your whole day into worship, simply because you intended Allah's face by it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.” Not only prayer is for Allah, but the whole of life. A good intention makes eating, work and sleep into acts of worship. Reflect on how much reward you could earn today through an intention you bring to mind.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for good intentions. O Allah, make all our deeds for You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which daily task do you want to renew your intention in?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind a good intention for whatever you will do after this moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine worship confined to the mosque… and everything else a habit with no reward.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Long hours of work, eating and sleeping… passing without counting for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: say, indeed my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds; the whole of life can be for Allah.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made my intention turn my habits into worship.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"Indeed, my prayer, my rites of sacrifice, my living and my dying are for Allah, Lord of the worlds.",
+    "ref": "Al-An'aam 6:162",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     18
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Sa'd bin Abi Waqqas: Allah's Messenger (ﷺ) said, \"You will be rewarded for whatever you spend for Allah's sake even if it were a morsel which you put in your wife's mouth.\"",
+    "source": "Sahih al-Bukhari 56",
+    "translation": "Muhsin Khan",
+    "cite": [
+     19
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Whoever is sincere in his prayer and his rites, that requires his sincerity to Allah in all his other deeds.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     20
+    ]
+   }
+  },
+  "blessing_221": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Sacrifice",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The sacrifice",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Drawing near to Allah with what you love most, slaughtering it in His name, and feeding your family and the poor from it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, We have granted you, [O Muhammad], al-Kawthar. So pray to your Lord and sacrifice [to Him alone].” He mentioned the gift first, then commanded thanks for it through prayer and sacrifice. The sacrifice is thanks to Allah, and giving up wealth the self loves. Reflect that it joins drawing near to Allah with bringing joy to people.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your rites. O Allah, accept our sacrifices from us, and make them purely for Your face.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how can you make your sacrifice this year a cause of joy for someone else?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the morning of Eid al-Adha, and takbir everywhere.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine there were no rite by which people draw near with their wealth… no sacrifice, and no meat reaching the poor at Eid.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "An Eid with no sharing… and poor people who cannot find anything to make their children happy.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: We have granted you al-Kawthar, so pray to your Lord and sacrifice; prayer and sacrifice are thanks for the gift.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who prescribed the sacrifice for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, We have granted you, [O Muhammad], al-Kawthar. So pray to your Lord and sacrifice [to Him alone].",
+    "ref": "Al-Kawthar 108:1–2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas: The Prophet (ﷺ) slaughtered two rams, black and white in color (as sacrifices), and I saw him putting his foot on their sides and mentioning Allah's Name and Takbir (Allahu Akbar). Then he slaughtered them with his own hands.",
+    "source": "Sahih al-Bukhari 5558",
+    "translation": "Muhsin Khan",
+    "cite": [
+     22
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In the sacrifice is drawing near to Allah with the best animals the servant has, and giving up wealth that souls are made to love and to be stingy with.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     23
+    ]
+   }
+  },
+  "blessing_222": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Day of 'Arafah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The Day of 'Arafah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A day in the year when more people are freed from the Fire than on any other, fasted by those not on Hajj, and in which the best of duas is made.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah mentions departing from 'Arafat, and commands remembering Him after it: “But when you depart from 'Arafat, remember Allah” 'Arafah is the greatest pillar of Hajj, and its day is among the greatest days of the year for those on Hajj and those not. Reflect that this day comes every year, a chance for dua and for being freed, and that preparing for it begins before it.",
+    "translation": "AI",
+    "cite": [
+     24
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the Day of 'Arafah. O Allah, let us reach it, and make us among those You free on it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what dua do you want to devote to the coming Day of 'Arafah?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine the pilgrims on the plain of 'Arafat, their hands raised in dua.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a year without the Day of 'Arafah… no day in which people are freed, no standing in which sins are washed.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A year passing without a great opportunity… and sins remaining with no season to erase them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: when you depart from 'Arafat, remember Allah; 'Arafah is a standing of remembrance and dua.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us the Day of 'Arafah.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "There is no blame upon you for seeking bounty from your Lord [during Hajj]. But when you depart from 'Arafat, remember Allah at al- Mash'ar al-Haram. And remember Him, as He has guided you, for indeed, you were before that among those astray.",
+    "ref": "Al-Baqara 2:198",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'A'isha (Allah be pleased with her) reported Allah's Messenger (ﷺ) as saying: There is no day when God sets free more servants from Hell than the Day of 'Arafa. He draws near, then praises them to the angels, saying: What do these want?",
+    "source": "Sahih Muslim 1348",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     25
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "None has the right to be worshipped but Allah, Alone, without partner, to Him belongs all that exists, and to Him belongs the Praise, and He is powerful over all things.",
+    "source": "Jami' at-Tirmidhi 3585",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The standing at 'Arafah, and that it was known to be one of the pillars of Hajj.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     27
+    ]
+   }
+  },
+  "blessing_223": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of I'tikaf",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "I'tikaf",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To withdraw from the world for some days in one of Allah's houses, to be alone with your Lord and put your heart back in order.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform Tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"” He mentioned those staying in the mosque for worship among those for whom the House is purified. Reflect that i'tikaf, even a few hours in a mosque, is a chance to clear the heart of the crowd of the world.",
+    "translation": "AI",
+    "cite": [
+     28
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your houses in which we take shelter. O Allah, grant us time alone with You and closeness in remembering You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: if you spent a whole day alone with your Lord, what would you do in it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a quiet corner in a mosque, with no phone and no noise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a life with no withdrawal ever… constant noise, and busyness that never stops.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A heart that finds no time for itself or for its Lord… drained day after day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah charged Abraham and Ishmael to purify His House for those who circle it, those who stay there for worship, and those who bow and prostrate.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me houses where I can be alone with Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And [mention] when We made the House a place of return for the people and [a place of] security. And take, [O believers], from the standing place of Abraham a place of prayer. And We charged Abraham and Ishmael, [saying], \"Purify My House for those who perform Tawaf and those who are staying [there] for worship and those who bow and prostrate [in prayer].\"",
+    "ref": "Al-Baqara 2:125",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     28
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Abdullah bin `Umar: Allah's Messenger (ﷺ) used to practice I`tikaf in the last ten days of the month of Ramadan.",
+    "source": "Sahih al-Bukhari 2025",
+    "translation": "Muhsin Khan",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This attribution [of the House to Allah] is what draws hearts to it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     30
+    ]
+   }
+  },
+  "blessing_224": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Scrupulousness",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Scrupulousness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To leave what you are unsure of, to be careful with your religion, so your heart rests and grows clear.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “But as for he who feared the position of his Lord and prevented the soul from [unlawful] inclination, Then indeed, Paradise will be [his] refuge.” Scrupulousness is part of holding the soul back from its whims: leaving some of what you love, to be careful. Reflect that scrupulousness is not harshness; it is rest for a heart that does not want to carry the worry of doubtful things.",
+    "translation": "AI",
+    "cite": [
+     31
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of scrupulousness. O Allah, make us among those who hold the soul back from its whims.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what is something you want to hold back from because you are not at ease with it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a situation in which you left something because you were not at ease with it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that holds back from nothing… taking everything it can, never asking whether it is lawful or unlawful.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Doubtful things piling up, and a heart growing darker little by little… and no peace in anything.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: whoever feared the standing before his Lord and held his soul back from its whims, Paradise will be his refuge.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who granted me a scrupulousness that guards my heart.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "But as for he who feared the position of his Lord and prevented the soul from [unlawful] inclination, Then indeed, Paradise will be [his] refuge.",
+    "ref": "An-Naazi'aat 79:40–41",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     31
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Al-Hasan bin 'Ali said: \"I remember that the Messenger of Allah (s.a.w) said: 'Leave what makes you in doubt for what does not make you in doubt. The truth brings tranquility while falsehood sows doubt.'\" Another chain reports a similar narration.",
+    "source": "Jami' at-Tirmidhi 2518",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     32
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This fear left its mark on his heart, so he held his soul back from the whims that tie it down from obeying Allah.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     33
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 20:109 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:109",
+   "url": "https://quran.com/20/109"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «أَسْعَدُ النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 99 (sunnah.com); Book 3, Hadith 41",
+   "url": "https://sunnah.com/bukhari:99",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 20:109",
+   "url": "https://quran.com/20:109/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 42:25 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shura 42:25",
+   "url": "https://quran.com/42/25"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «وَمَنْ لَقِيَنِي بِقُرَابِ الأَرْضِ خَطِيئَةً…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2687a (sunnah.com); Book 48, Hadith 29",
+   "url": "https://sunnah.com/muslim:2687a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3513 (sunnah.com); Book 48, Hadith 144",
+   "url": "https://sunnah.com/tirmidhi:3513",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed. The English is copied from fawazahmed0/hadith-api (a second copy of sunnah.com), because the first copy had dropped part of this text."
+  },
+  {
+   "n": 7,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 42:25",
+   "url": "https://quran.com/42:25/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 18:30 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:30",
+   "url": "https://quran.com/18/30"
+  },
+  {
+   "n": 9,
+   "verifies": "Hadith «إِنَّ اللَّهَ لاَ يَنْظُرُ إِلَى…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2564c (sunnah.com); Book 45, Hadith 42",
+   "url": "https://sunnah.com/muslim:2564c",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 2:127",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:127",
+   "url": "https://quran.com/2/127",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 11,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 18:30",
+   "url": "https://quran.com/18:30/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 11:114 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Hud 11:114",
+   "url": "https://quran.com/11/114"
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith «اتَّقِ اللَّهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 1987 (sunnah.com); Book 27, Hadith 93",
+   "url": "https://sunnah.com/tirmidhi:1987",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 14,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 11:114",
+   "url": "https://quran.com/11:114/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 36:12 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yaseen 36:12",
+   "url": "https://quran.com/36/12"
+  },
+  {
+   "n": 16,
+   "verifies": "Hadith «إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1631 (sunnah.com); Book 25, Hadith 20",
+   "url": "https://sunnah.com/muslim:1631",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 17,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 36:12",
+   "url": "https://quran.com/36:12/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 6:162 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-An'aam 6:162",
+   "url": "https://quran.com/6/162"
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith «إِنَّكَ لَنْ تُنْفِقَ نَفَقَةً تَبْتَغِي…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 56 (sunnah.com); Book 2, Hadith 49",
+   "url": "https://sunnah.com/bukhari:56",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 6:162",
+   "url": "https://quran.com/6:162/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 108:1–2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kawthar 108:1–2",
+   "url": "https://quran.com/108/1-2"
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «ضَحَّى النَّبِيُّ صلى الله عليه…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5558 (sunnah.com); Book 73, Hadith 14",
+   "url": "https://sunnah.com/bukhari:5558",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 23,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 108:2",
+   "url": "https://quran.com/108:2/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 2:198 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:198",
+   "url": "https://quran.com/2/198"
+  },
+  {
+   "n": 25,
+   "verifies": "Hadith «مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 1348 (sunnah.com); Book 15, Hadith 492",
+   "url": "https://sunnah.com/muslim:1348",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3585 (sunnah.com); Book 48, Hadith 216",
+   "url": "https://sunnah.com/tirmidhi:3585",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 27,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:198",
+   "url": "https://quran.com/2:198/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 2:125 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:125",
+   "url": "https://quran.com/2/125"
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «كَانَ رَسُولُ اللَّهِ صلى الله…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2025 (sunnah.com); Book 33, Hadith 1",
+   "url": "https://sunnah.com/bukhari:2025",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:125",
+   "url": "https://quran.com/2:125/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 31,
+   "verifies": "Qur'an 79:40–41 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Naazi'aat 79:40–41",
+   "url": "https://quran.com/79/40-41"
+  },
+  {
+   "n": 32,
+   "verifies": "Hadith «دَعْ مَا يَرِيبُكَ إِلَى مَا…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2518 (sunnah.com); Book 37, Hadith 104",
+   "url": "https://sunnah.com/tirmidhi:2518",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 33,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 79:40",
+   "url": "https://quran.com/79:40/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

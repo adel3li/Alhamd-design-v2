@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blessing_228",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Sunan an-Nasa'i 1305); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_228",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 75:22, quotes 75:22-23"
+ },
+ {
+  "id": "blessing_230",
+  "field": "hadith",
+  "issue": "second-copy",
+  "note": "Jami' at-Tirmidhi 2417: English from fawazahmed0/hadith-api (a second copy of sunnah.com)"
+ },
+ {
+  "id": "blessing_230",
+  "field": "hadith",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 2417: translator to confirm"
+ }
+]

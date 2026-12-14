@@ -1,0 +1,152 @@
+{
+ "_date": "2026-12-01",
+ "blessing_013": {
+  "t": "The Blessing of Life",
+  "st": "Life",
+  "o": "You are alive right now… and that alone means every door is still open.",
+  "s": [
+   "Take a deep breath… and feel that you are here, now, alive.",
+   "Imagine your appointed time had been yesterday… everything over, and your record folded shut on whatever it held.",
+   "No rak'ah to add… no seeking of forgiveness to be written… no kind word you put off saying to your mother or your child that can still be said.",
+   "Then come back… you are alive. The record is open, the pen is in your hand, and all the respite the people of the graves wished for… you have it now.",
+   {"text": "So say: {{H bukhari:6087|All the Praises are for Allah Who has made us alive|is the Resurrection}}.", "note": "Quotes a prophetic dua for waking (Sahih al-Bukhari 6324) in its published English."}
+  ],
+  "td": "Every morning you open your eyes is a new divine decision to extend your chance. And the verse reveals the whole secret of life: {{Q 67:2|to test you|best in deed}}. He did not say «most in deed» but «best». Life is not a race of quantity but a field of excellence, and this day of yours, however ordinary it seems, is the raw material from which your Paradise is made.",
+  "du": {"text": "O Allah, make life an increase for us in every good, and death a rest for us from every evil, and make the best of our deeds their endings.", "note": "Adapted (plural) from a prophetic dua (Sahih Muslim 2720), with an added line; AI translation of an adapted dua."},
+  "jp": "Write: if you knew this was your last day… what is the first thing you would do? And why not do it today?",
+  "qx": [["[He] who created death and life", "best in deed"]],
+  "sq": "A person should know the honour of his time and the worth of his moments, and not waste a single instant of it in anything but drawing near to Allah."
+ },
+ "blessing_014": {
+  "t": "The Blessing of Sleep",
+  "st": "Sleep",
+  "o": "Every night you die a lesser death… and Allah returns you with the dawn, as if nothing had happened.",
+  "s": [
+   "Breathe deeply… and relax your body as if you were getting ready to sleep.",
+   "Imagine sleep had left you completely… the first night, then the second, then the third, and your eyes will not close.",
+   "Your body screaming with tiredness, your mind blurring, and everything you want in the world has become one thing: to sleep.",
+   "Then come back… tonight you will lay down your head and sleep will come to you at no cost, and Allah will take charge of guarding you and repairing your body while you are gone.",
+   "So say: Praise be to Allah, who made our sleep a rest… praise be to Allah, who gave us life after He had caused us to die."
+  ],
+  "td": "The richest people on earth cannot buy an hour of peaceful sleep with all their wealth, and you receive it every night as a free gift. In those hours of your absence your body works by your Lord's command: a heart pumping, wounds healing, memory being put in order; a whole kingdom run while you sleep. So who runs it? {{Q 6:60|And it is He who takes your souls by night|by night}}… then He raises you every dawn in a new raising.",
+  "du": {"text": "{{H tirmidhi:3485|In Your Name, my Lord, I lay my side down|Your righteous worshipers}}.", "note": "A prophetic dua for sleep (Jami' at-Tirmidhi 3401), in its published English."},
+  "jp": "Write: what does it mean to you to hand your soul to Allah every night… and have Him return it to you every morning?",
+  "sq": "Sleep is a lesser death, in which Allah holds the souls and then releases them; so waking every morning is a small resurrection, and a daily lesson in the raising of the dead."
+ },
+ "blessing_015": {
+  "t": "The Blessing of Water",
+  "st": "Water",
+  "o": "The cheapest thing in your home… and the first thing the Qur'an asks about in a challenge: who could bring it to you?",
+  "s": [
+   "Be still… and remember the last drink of water you had today.",
+   "Imagine waking to find the tap dry… the wells sunk away, and not a drop in the whole city.",
+   "The thirst growing hour after hour… and all your money cannot buy one cup, because water, quite simply, no longer exists.",
+   "Then come back… open your tap now; the water runs by Allah's command, fresh and cool, reaching your home without effort.",
+   {"text": "So say: Praise be to Allah, who gave us fresh, sweet water to drink by His mercy, and did not make it salty and bitter because of our sins.", "note": "A traditional dua after drinking; not found in the hadith collections checked here. AI translation."}
+  ],
+  "td": "This is the verse this whole app is built on: {{Q 67:30|Say, \"Have you considered|flowing water?\"}} The Qur'an's way of waking the heart is to ask you the question of loss. And it did not say «if your water were cut off» but «sunken»: sunk into the earth, still there but out of reach. How many blessings around you are like this: close and within reach today, and your Lord is able to make them sink away in a moment. So drink… and remember who made it flow to you.",
+  "du": "O Allah, all praise is Yours for every drink of water. O Allah, let us drink from the Pool of Your Prophet ﷺ a pleasant drink after which we will never thirst again.",
+  "jp": "Write: before your next drink, pause for two seconds… then write what changed in that drink.",
+  "hmatch": "nasai:3673",
+  "sq": "Consider how Allah ended Surat al-Mulk with the question of water: the most visible blessings are the most hidden from hearts, and their worth is seen only when they are lost."
+ },
+ "blessing_017": {
+  "t": "The Blessing of Breath",
+  "st": "Breath",
+  "o": "Every minute you take in air you pay nothing for… and in every breath there are two blessings.",
+  "s": [
+   "Take a deep breath… slowly… and notice it as it comes in.",
+   "Imagine your chest suddenly tightening… you try to take in air and it will only come with great struggle.",
+   "Every breath has become a battle… and the thing you did twenty thousand times a day without noticing has become your dearest wish.",
+   "Then come back… take a breath now, deep, full, without pain. The air came in and went out in peace… two blessings in a second.",
+   "So say: Praise be to Allah, filling every breath… and praise of Allah fills the scale."
+  ],
+  "td": "You breathe some twenty thousand times a day, and it has not stopped for a moment since your first cry. So who runs it while you are asleep, heedless and forgetful? {{Q 16:53|And whatever you have of favor|from Allah.}} A rule that settles every attribution: there is no breath and no heartbeat but from Him. If you wanted to thank Him for the blessing of breath alone, you would need thanks in every breath… and the thanks itself needs a breath. So glory be to the One whose praise His servants cannot count.",
+  "du": {"text": "O Allah, all praise is Yours, as many as our breaths, filling what You have created, as much as pleases You, the weight of Your Throne, and the ink of Your words.", "note": "Adapted from a prophetic dhikr (Sahih Muslim 2726), with «as many as our breaths» added; AI translation of an adapted dua."},
+  "jp": "Write: take three slow, mindful breaths… then describe what you felt.",
+  "hx": [["al-Hamdu Lillah (all praise and gratitude is for Allah alone) fills the scale", "fills the scale"]],
+  "hnote": "The app quotes only the opening words; the English shown is the matching part of the published translation.",
+  "sq": "In every breath there are two blessings: a blessing in its coming in, for by it is your life, and a blessing in its going out, for by it is your relief; so in every breath you owe two thanks."
+ },
+ "blessing_018": {
+  "t": "The Blessing of Night and Day",
+  "st": "Night and day",
+  "o": "A cosmic clock turning for your sake: night so you can rest, and day so you can strive… and you never paid for the turning.",
+  "s": [
+   "Be still… and look out of your window at the light at this time of day.",
+   "Imagine the sun had stopped… an endless day with no night after it, heat that never breaks, and eyes that do not know when to sleep.",
+   "Or an endless night… darkness with no dawn, cold creeping in, crops dying, and the clock in your body breaking down.",
+   "Then come back… the sun set yesterday on time, and will rise tomorrow on time, with a precision that has not failed since it was created, for your sake.",
+   "So say: Praise be to Allah, who makes the night enter the day and the day enter the night… out of mercy to us."
+  ],
+  "td": "Allah called it a mercy: {{Q 28:73|And out of His mercy|night and the day}}, then ended with the aim: {{Q 28:73|perhaps you will be grateful.|grateful.}} And the Qur'an asked the question of loss outright: {{Q 28:71|Say, \"Have you considered: if Allah should make for you the night continuous|Resurrection}}… {{Q 28:72|Say, \"Have you considered: if Allah should make for you the day continuous|Resurrection}}. The same way of feeling a blessing's worth, from the Book of Allah. Every sunset you see is the time of your rest, and every sunrise the time of your provision… and both turn without any fee from you.",
+  "du": {"text": "O Allah, give us rest in our night, a blessed striving in our day, and bless us in our early mornings.", "note": "The last phrase is adapted from a prophetic dua (Sunan Abi Dawud 2606); AI translation of an adapted dua."},
+  "jp": "Write: at what time of day do you feel especially close to Allah? And why?",
+  "sq": "The succession of night and day is two treasuries; so look at what you deposit in them, for they will be shown to you on the Day of Resurrection."
+ },
+ "blessing_039": {
+  "t": "The Blessing of Time and Free Time",
+  "st": "Time",
+  "o": "Your real capital is not in your account… it is in the hours passing from you right now.",
+  "s": [
+   "Be still… and notice: this minute you are living now will never come back.",
+   "Imagine your days suddenly filled to the brim… illness or crushing work, and not a single free hour left that you own.",
+   "You wish for a quiet hour to read the Qur'an… or to sit with your family… and you cannot find it, and you remember how many free hours you had and wasted.",
+   "Then come back… today you have free hours you can place wherever you wish, and this is exactly what the Prophet ﷺ described as a blessing that people are cheated of.",
+   "So say: Praise be to Allah for the blessing of time… O Allah, bless us in our lives and make them a proof for us, not against us."
+  ],
+  "td": "Allah swore by time itself, {{Q 103:1|By time|By time}}, then judged that man is in loss except one who fills his time with four things: faith, deeds, urging one another to truth and urging one another to patience. The Prophet ﷺ called the one who squanders free time «maghbun», cheated: the word for a trader who sold his most precious goods for a pittance. This very app rests on this blessing: two minutes of your free time every day… turned by intention into praise that stays on your scale when everything else perishes.",
+  "du": "O Allah, bless us in our time, help us fill it with obedience to You, and do not make us among those who are cheated of it.",
+  "jp": "Write: if one of the hours you wasted were given back to you… where would you put it? Put today's hour there.",
+  "sq": "Time is your real life, and it is the material of your eternal life; so wasting it is wasting the whole capital."
+ },
+ "blessing_164": {
+  "t": "The Blessing of Childhood",
+  "st": "Childhood",
+  "o": "Days when you were small, carried by others, happy with the simplest things, carrying no worry.",
+  "s": [
+   "Breathe… and remember a game or a place from your childhood.",
+   "Imagine being born grown up… with no childhood, no hands to carry you, and no innocent laughter.",
+   "No memories to return to when you are tired… and no innocence to learn simplicity from.",
+   "Then reflect: Allah brought you out as a child, then brought you to your maturity, and cared for you in every stage of your life.",
+   "So say: Praise be to Allah, who cared for me when I was small."
+  ],
+  "td": "The verse mentions the stages of your life: {{Q 40:67|It is He who created you from dust|become elders.}} Childhood is the first of these stages and the weakest, and yet you were kept safe in it. Reflect on how many hands carried you before you could walk.",
+  "du": "O Allah, all praise is Yours for our childhood and for those who cared for us in it. O Allah, protect our children and make them happy.",
+  "jp": "Write: what memory from your childhood makes you smile? And who was in it?",
+  "sq": "He is in the age of childhood, and at that time he is utterly weak, without strength or ability."
+ },
+ "blessing_165": {
+  "t": "The Blessing of Youth",
+  "st": "Youth",
+  "o": "Strength in the body, eagerness in the heart, and a life ahead of you that you can fill with good.",
+  "s": [
+   "Breathe… and bring to mind your energy and your ability to move and work.",
+   "Imagine passing straight from childhood to old age… with no years of strength in which to build your life.",
+   "Dreams that find no body to carry them… and chances passing that you have no strength to seize.",
+   "Then reflect: Allah made strength after weakness, then weakness and white hair after strength; the strength between the two weaknesses is a trust.",
+   "So say: Praise be to Allah, who granted me the strength of youth."
+  ],
+  "td": "The verse says: {{Q 30:54|Allah is the one who created you from weakness|weakness and white hair.}} Strength is surrounded by two weaknesses, so it is a stage that does not last. Reflect on how you are using your strength today, before the weakness that must come.",
+  "du": "O Allah, all praise is Yours for the strength of youth. O Allah, place it in obedience to You, and let us enjoy it as long as You keep us alive.",
+  "jp": "Write: what do you want to accomplish while you are strong, before a time comes when you cannot?",
+  "hx": [["Allah will give shade, to seven", "flooded with tears.\""]],
+  "sq": "Then Allah keeps increasing his strength little by little until he reaches the age of youth, his strength is set straight, and his outward and inward powers are complete."
+ },
+ "blessing_166": {
+  "t": "The Blessing of a Long Life",
+  "st": "A long life",
+  "o": "Extra days Allah grants you, in which you repent, put things right, and increase in good.",
+  "s": [
+   "Breathe… and bring to mind that this very day is an addition to your life.",
+   "Imagine your life ended yesterday… everything you put off is no longer possible.",
+   "A repentance not completed, a word not said, a family tie not mended… and the chance is over.",
+   "Then reflect: no aged person is granted more life, nor is his lifespan lessened, but that it is in a register; every day you live is written for you as a gift.",
+   "So say: Praise be to Allah, who lengthened my life so that I can make amends."
+  ],
+  "td": "The verse says: {{Q 35:11|And no aged person|for Allah is easy.}} Your lifespan is known and written, and every day in it is a chance. Reflect that a long life is a blessing when it is filled with good deeds.",
+  "du": "O Allah, all praise is Yours for every day You have added to our lives. O Allah, make our lives in obedience to You.",
+  "jp": "Write: if you knew one year remained of your life, what would you begin with?",
+  "sq": "Likewise the stages of the human being: all of them are by His knowledge and decree."
+ }
+}

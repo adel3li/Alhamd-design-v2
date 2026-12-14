@@ -1,0 +1,74 @@
+[
+ {
+  "id": "blessing_013",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from a prophetic dua (Sahih Muslim 2720), with an added line; AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_013",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Quotes a prophetic dua for waking (Sahih al-Bukhari 6324) in its published English."
+ },
+ {
+  "id": "blessing_013",
+  "field": "hadith",
+  "issue": "no-english",
+  "note": "Found on Qaf, but not in the sunnah.com copy; no published English to quote."
+ },
+ {
+  "id": "blessing_014",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "A prophetic dua for sleep (Jami' at-Tirmidhi 3401), in its published English."
+ },
+ {
+  "id": "blessing_014",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app names Zad al-Ma'ad; Qaf finds the meaning in Ibn al-Qayyim's Kitab al-Ruh."
+ },
+ {
+  "id": "blessing_015",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "A traditional dua after drinking; not found in the hadith collections checked here. AI translation."
+ },
+ {
+  "id": "blessing_015",
+  "field": "hadith",
+  "issue": "manual",
+  "note": "Sunan an-Nasa'i 3665: matched by hand"
+ },
+ {
+  "id": "blessing_017",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dhikr (Sahih Muslim 2726), with «as many as our breaths» added; AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_017",
+  "field": "hadith",
+  "issue": "english-note",
+  "note": "Sahih Muslim 223: The app quotes only the opening words; the English shown is the matching part of the published translation."
+ },
+ {
+  "id": "blessing_018",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "The last phrase is adapted from a prophetic dua (Sunan Abi Dawud 2606); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_018",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app attributes it to Ibn al-Jawzi, Sayd al-Khatir; Qaf finds it attributed to 'Isa (AS) in Ibn Rajab's Lata'if al-Ma'arif."
+ },
+ {
+  "id": "blessing_039",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 103:1, quotes 103:1-3"
+ }
+]

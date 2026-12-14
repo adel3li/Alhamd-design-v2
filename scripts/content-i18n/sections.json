@@ -1,0 +1,696 @@
+{
+ "sections": [
+  {
+   "section": "blessings/din-01",
+   "category": "din",
+   "ids": [
+    "blessing_004",
+    "blessing_008",
+    "blessing_010",
+    "blessing_011",
+    "blessing_012",
+    "blessing_040",
+    "blessing_041",
+    "blessing_042",
+    "blessing_043",
+    "blessing_044"
+   ]
+  },
+  {
+   "section": "blessings/din-02",
+   "category": "din",
+   "ids": [
+    "blessing_045",
+    "blessing_046",
+    "blessing_047",
+    "blessing_048",
+    "blessing_049",
+    "blessing_050",
+    "blessing_051",
+    "blessing_052",
+    "blessing_053",
+    "blessing_054"
+   ]
+  },
+  {
+   "section": "blessings/din-03",
+   "category": "din",
+   "ids": [
+    "blessing_093",
+    "blessing_101",
+    "blessing_102",
+    "blessing_103",
+    "blessing_104",
+    "blessing_105",
+    "blessing_106",
+    "blessing_107",
+    "blessing_108",
+    "blessing_109"
+   ]
+  },
+  {
+   "section": "blessings/din-04",
+   "category": "din",
+   "ids": [
+    "blessing_110",
+    "blessing_111",
+    "blessing_112",
+    "blessing_113",
+    "blessing_114",
+    "blessing_115",
+    "blessing_201",
+    "blessing_202",
+    "blessing_203",
+    "blessing_204"
+   ]
+  },
+  {
+   "section": "blessings/din-05",
+   "category": "din",
+   "ids": [
+    "blessing_205",
+    "blessing_206",
+    "blessing_207",
+    "blessing_208",
+    "blessing_209",
+    "blessing_210",
+    "blessing_211",
+    "blessing_212",
+    "blessing_213",
+    "blessing_214"
+   ]
+  },
+  {
+   "section": "blessings/din-06",
+   "category": "din",
+   "ids": [
+    "blessing_215",
+    "blessing_216",
+    "blessing_217",
+    "blessing_218",
+    "blessing_219",
+    "blessing_220",
+    "blessing_221",
+    "blessing_222",
+    "blessing_223",
+    "blessing_224"
+   ]
+  },
+  {
+   "section": "blessings/din-07",
+   "category": "din",
+   "ids": [
+    "blessing_225",
+    "blessing_226",
+    "blessing_227",
+    "blessing_228",
+    "blessing_229",
+    "blessing_230"
+   ]
+  },
+  {
+   "section": "blessings/nafs-01",
+   "category": "nafs",
+   "ids": [
+    "blessing_013",
+    "blessing_014",
+    "blessing_015",
+    "blessing_017",
+    "blessing_018",
+    "blessing_039",
+    "blessing_164",
+    "blessing_165",
+    "blessing_166"
+   ]
+  },
+  {
+   "section": "blessings/nafs-02",
+   "category": "nafs",
+   "ids": [
+    "blessing_167",
+    "blessing_168",
+    "blessing_169",
+    "blessing_170",
+    "blessing_171",
+    "blessing_172",
+    "blessing_173",
+    "blessing_320",
+    "blessing_321"
+   ]
+  },
+  {
+   "section": "blessings/nafs-03",
+   "category": "nafs",
+   "ids": [
+    "blessing_322",
+    "blessing_323",
+    "blessing_324",
+    "blessing_325",
+    "blessing_326",
+    "blessing_327",
+    "blessing_328",
+    "blessing_329",
+    "blessing_330"
+   ]
+  },
+  {
+   "section": "blessings/nafs-04",
+   "category": "nafs",
+   "ids": [
+    "blessing_331",
+    "blessing_332",
+    "blessing_333",
+    "blessing_334",
+    "blessing_335",
+    "blessing_336",
+    "blessing_337",
+    "blessing_338",
+    "blessing_339"
+   ]
+  },
+  {
+   "section": "blessings/rizq-01",
+   "category": "rizq",
+   "ids": [
+    "blessing_016",
+    "blessing_028",
+    "blessing_030",
+    "blessing_031",
+    "blessing_076",
+    "blessing_077",
+    "blessing_174",
+    "blessing_175",
+    "blessing_176",
+    "blessing_177",
+    "blessing_178"
+   ]
+  },
+  {
+   "section": "blessings/rizq-02",
+   "category": "rizq",
+   "ids": [
+    "blessing_179",
+    "blessing_180",
+    "blessing_181",
+    "blessing_340",
+    "blessing_341",
+    "blessing_342",
+    "blessing_343",
+    "blessing_344",
+    "blessing_345",
+    "blessing_346",
+    "blessing_347"
+   ]
+  },
+  {
+   "section": "blessings/rizq-03",
+   "category": "rizq",
+   "ids": [
+    "blessing_348",
+    "blessing_349",
+    "blessing_350",
+    "blessing_351",
+    "blessing_352",
+    "blessing_353",
+    "blessing_354",
+    "blessing_355",
+    "blessing_356"
+   ]
+  },
+  {
+   "section": "blessings/aql-01",
+   "category": "aql",
+   "ids": [
+    "blessing_019",
+    "blessing_020",
+    "blessing_021",
+    "blessing_094",
+    "blessing_095",
+    "blessing_182",
+    "blessing_183",
+    "blessing_184",
+    "blessing_185",
+    "blessing_186"
+   ]
+  },
+  {
+   "section": "blessings/aql-02",
+   "category": "aql",
+   "ids": [
+    "blessing_187",
+    "blessing_188",
+    "blessing_189",
+    "blessing_357",
+    "blessing_358",
+    "blessing_359",
+    "blessing_360",
+    "blessing_361",
+    "blessing_362",
+    "blessing_363"
+   ]
+  },
+  {
+   "section": "blessings/aql-03",
+   "category": "aql",
+   "ids": [
+    "blessing_364",
+    "blessing_365",
+    "blessing_366",
+    "blessing_367",
+    "blessing_368",
+    "blessing_369",
+    "blessing_370",
+    "blessing_371",
+    "blessing_372"
+   ]
+  },
+  {
+   "section": "blessings/nasl-01",
+   "category": "nasl",
+   "ids": [
+    "blessing_022",
+    "blessing_023",
+    "blessing_024",
+    "blessing_025",
+    "blessing_026",
+    "blessing_027",
+    "blessing_079",
+    "blessing_080",
+    "blessing_081",
+    "blessing_082",
+    "blessing_083",
+    "blessing_128"
+   ]
+  },
+  {
+   "section": "blessings/nasl-02",
+   "category": "nasl",
+   "ids": [
+    "blessing_129",
+    "blessing_130",
+    "blessing_131",
+    "blessing_132",
+    "blessing_133",
+    "blessing_134",
+    "blessing_135",
+    "blessing_136",
+    "blessing_137",
+    "blessing_138",
+    "blessing_139",
+    "blessing_256"
+   ]
+  },
+  {
+   "section": "blessings/nasl-03",
+   "category": "nasl",
+   "ids": [
+    "blessing_257",
+    "blessing_258",
+    "blessing_259",
+    "blessing_260",
+    "blessing_261",
+    "blessing_262",
+    "blessing_263",
+    "blessing_264",
+    "blessing_265",
+    "blessing_266",
+    "blessing_267",
+    "blessing_268"
+   ]
+  },
+  {
+   "section": "blessings/nasl-04",
+   "category": "nasl",
+   "ids": [
+    "blessing_269",
+    "blessing_270",
+    "blessing_271",
+    "blessing_272",
+    "blessing_273",
+    "blessing_274",
+    "blessing_275",
+    "blessing_276",
+    "blessing_277"
+   ]
+  },
+  {
+   "section": "blessings/mal-01",
+   "category": "mal",
+   "ids": [
+    "blessing_029",
+    "blessing_078",
+    "blessing_196",
+    "blessing_197",
+    "blessing_198",
+    "blessing_199",
+    "blessing_200",
+    "blessing_387",
+    "blessing_388",
+    "blessing_389",
+    "blessing_390"
+   ]
+  },
+  {
+   "section": "blessings/mal-02",
+   "category": "mal",
+   "ids": [
+    "blessing_391",
+    "blessing_392",
+    "blessing_393",
+    "blessing_394",
+    "blessing_395",
+    "blessing_396",
+    "blessing_397",
+    "blessing_398",
+    "blessing_399",
+    "blessing_400"
+   ]
+  },
+  {
+   "section": "blessings/amn-01",
+   "category": "amn",
+   "ids": [
+    "blessing_032",
+    "blessing_033",
+    "blessing_034",
+    "blessing_190",
+    "blessing_191",
+    "blessing_192",
+    "blessing_193",
+    "blessing_194",
+    "blessing_195",
+    "blessing_373",
+    "blessing_374",
+    "blessing_375"
+   ]
+  },
+  {
+   "section": "blessings/amn-02",
+   "category": "amn",
+   "ids": [
+    "blessing_376",
+    "blessing_377",
+    "blessing_378",
+    "blessing_379",
+    "blessing_380",
+    "blessing_381",
+    "blessing_382",
+    "blessing_383",
+    "blessing_384",
+    "blessing_385",
+    "blessing_386"
+   ]
+  },
+  {
+   "section": "blessings/afiyah-01",
+   "category": "afiyah",
+   "ids": [
+    "blessing_035",
+    "blessing_036",
+    "blessing_037",
+    "blessing_038",
+    "blessing_055",
+    "blessing_056",
+    "blessing_057",
+    "blessing_152",
+    "blessing_153",
+    "blessing_154"
+   ]
+  },
+  {
+   "section": "blessings/afiyah-02",
+   "category": "afiyah",
+   "ids": [
+    "blessing_155",
+    "blessing_156",
+    "blessing_157",
+    "blessing_158",
+    "blessing_159",
+    "blessing_160",
+    "blessing_161",
+    "blessing_162",
+    "blessing_163",
+    "blessing_300"
+   ]
+  },
+  {
+   "section": "blessings/afiyah-03",
+   "category": "afiyah",
+   "ids": [
+    "blessing_301",
+    "blessing_302",
+    "blessing_303",
+    "blessing_304",
+    "blessing_305",
+    "blessing_306",
+    "blessing_307",
+    "blessing_308",
+    "blessing_309",
+    "blessing_310"
+   ]
+  },
+  {
+   "section": "blessings/afiyah-04",
+   "category": "afiyah",
+   "ids": [
+    "blessing_311",
+    "blessing_312",
+    "blessing_313",
+    "blessing_314",
+    "blessing_315",
+    "blessing_316",
+    "blessing_317",
+    "blessing_318",
+    "blessing_319"
+   ]
+  },
+  {
+   "section": "blessings/kawn-01",
+   "category": "kawn",
+   "ids": [
+    "blessing_058",
+    "blessing_059",
+    "blessing_060",
+    "blessing_061",
+    "blessing_062",
+    "blessing_063",
+    "blessing_064",
+    "blessing_065",
+    "blessing_066",
+    "blessing_067"
+   ]
+  },
+  {
+   "section": "blessings/kawn-02",
+   "category": "kawn",
+   "ids": [
+    "blessing_068",
+    "blessing_069",
+    "blessing_070",
+    "blessing_071",
+    "blessing_072",
+    "blessing_073",
+    "blessing_074",
+    "blessing_075",
+    "blessing_096",
+    "blessing_097"
+   ]
+  },
+  {
+   "section": "blessings/kawn-03",
+   "category": "kawn",
+   "ids": [
+    "blessing_098",
+    "blessing_099",
+    "blessing_100",
+    "blessing_116",
+    "blessing_117",
+    "blessing_118",
+    "blessing_119",
+    "blessing_120",
+    "blessing_121",
+    "blessing_122"
+   ]
+  },
+  {
+   "section": "blessings/kawn-04",
+   "category": "kawn",
+   "ids": [
+    "blessing_123",
+    "blessing_124",
+    "blessing_125",
+    "blessing_126",
+    "blessing_127",
+    "blessing_231",
+    "blessing_232",
+    "blessing_233",
+    "blessing_234",
+    "blessing_235"
+   ]
+  },
+  {
+   "section": "blessings/kawn-05",
+   "category": "kawn",
+   "ids": [
+    "blessing_236",
+    "blessing_237",
+    "blessing_238",
+    "blessing_239",
+    "blessing_240",
+    "blessing_241",
+    "blessing_242",
+    "blessing_243",
+    "blessing_244",
+    "blessing_245"
+   ]
+  },
+  {
+   "section": "blessings/kawn-06",
+   "category": "kawn",
+   "ids": [
+    "blessing_246",
+    "blessing_247",
+    "blessing_248",
+    "blessing_249",
+    "blessing_250",
+    "blessing_251",
+    "blessing_252",
+    "blessing_253",
+    "blessing_254",
+    "blessing_255"
+   ]
+  },
+  {
+   "section": "blessings/wijdan-01",
+   "category": "wijdan",
+   "ids": [
+    "blessing_084",
+    "blessing_085",
+    "blessing_086",
+    "blessing_087",
+    "blessing_088",
+    "blessing_089",
+    "blessing_090",
+    "blessing_091",
+    "blessing_092",
+    "blessing_140",
+    "blessing_141"
+   ]
+  },
+  {
+   "section": "blessings/wijdan-02",
+   "category": "wijdan",
+   "ids": [
+    "blessing_142",
+    "blessing_143",
+    "blessing_144",
+    "blessing_145",
+    "blessing_146",
+    "blessing_147",
+    "blessing_148",
+    "blessing_149",
+    "blessing_150",
+    "blessing_151",
+    "blessing_278"
+   ]
+  },
+  {
+   "section": "blessings/wijdan-03",
+   "category": "wijdan",
+   "ids": [
+    "blessing_279",
+    "blessing_280",
+    "blessing_281",
+    "blessing_282",
+    "blessing_283",
+    "blessing_284",
+    "blessing_285",
+    "blessing_286",
+    "blessing_287",
+    "blessing_288",
+    "blessing_289"
+   ]
+  },
+  {
+   "section": "blessings/wijdan-04",
+   "category": "wijdan",
+   "ids": [
+    "blessing_290",
+    "blessing_291",
+    "blessing_292",
+    "blessing_293",
+    "blessing_294",
+    "blessing_295",
+    "blessing_296",
+    "blessing_297",
+    "blessing_298",
+    "blessing_299"
+   ]
+  },
+  {
+   "section": "blessings/ibadah-pilot",
+   "category": "din",
+   "ids": [
+    "islam",
+    "blessing_002",
+    "blessing_003",
+    "blessing_005",
+    "blessing_006",
+    "blessing_007",
+    "blessing_009"
+   ]
+  }
+ ],
+ "batches": [
+  [
+   "blessings/din-01",
+   "blessings/din-02",
+   "blessings/din-03",
+   "blessings/din-04",
+   "blessings/din-05",
+   "blessings/din-06",
+   "blessings/din-07",
+   "blessings/nafs-01",
+   "blessings/nafs-02",
+   "blessings/nafs-03"
+  ],
+  [
+   "blessings/nafs-04",
+   "blessings/rizq-01",
+   "blessings/rizq-02",
+   "blessings/rizq-03",
+   "blessings/aql-01",
+   "blessings/aql-02",
+   "blessings/aql-03",
+   "blessings/nasl-01",
+   "blessings/nasl-02",
+   "blessings/nasl-03"
+  ],
+  [
+   "blessings/nasl-04",
+   "blessings/mal-01",
+   "blessings/mal-02",
+   "blessings/amn-01",
+   "blessings/amn-02",
+   "blessings/afiyah-01",
+   "blessings/afiyah-02",
+   "blessings/afiyah-03",
+   "blessings/afiyah-04",
+   "blessings/kawn-01"
+  ],
+  [
+   "blessings/kawn-02",
+   "blessings/kawn-03",
+   "blessings/kawn-04",
+   "blessings/kawn-05",
+   "blessings/kawn-06",
+   "blessings/wijdan-01",
+   "blessings/wijdan-02",
+   "blessings/wijdan-03",
+   "blessings/wijdan-04"
+  ],
+  [
+   "blessings/ibadah-pilot"
+  ]
+ ]
+}
