@@ -1,0 +1,127 @@
+{
+ "schemaVersion": 1,
+ "section": "journey/stage_ibadah",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "notes": "Pilot section. Arabic is never stored here; it stays in src/data/. Each field says how its English was made: Saheeh International (Qur'an), a named published translator (hadith), or AI (our own text, and scholars' sayings labelled as AI). Empty text means not translated yet, with the reason in note. cite numbers point into sources.",
+ "stage": {
+  "id": "stage_ibadah",
+  "title": {
+   "kind": "ours",
+   "text": "The Blessing of Worship",
+   "translation": "AI"
+  },
+  "focusLabel": {
+   "kind": "ours",
+   "text": "Acts of worship and their seasons",
+   "translation": "AI"
+  },
+  "focusDescription": {
+   "kind": "ours",
+   "text": "Reflect on the blessings of guidance, prayer, the Qur’an, and the seasons of closeness to Allah",
+   "translation": "AI"
+  },
+  "intention": {
+   "kind": "ours",
+   "text": "In this stage we reflect on the blessing of being chosen, of closeness, and of standing before Allah.",
+   "translation": "AI"
+  }
+ },
+ "stations": [
+  {
+   "blessingId": "islam",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write about a moment when you felt the worth of this blessing and the peace of belonging to it.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Renew your intention in one ordinary thing you do today, so it is done purely for Allah.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_002",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "When did you feel your Lord close to you, hearing your private words in a moment of distress?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Spend two minutes alone today in a quiet place and speak to your Lord about what is in your heart.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_003",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Which verse, whenever you hear it, feels as if it speaks straight to your heart?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Read five verses from the mushaf today, slowly, reflecting on their meanings.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_005",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Describe how you felt after a prayer you offered with a present heart and calm.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Make wudu for the next prayer a few minutes before the adhan, and bring to mind that you will stand before Allah.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_006",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Remember an old dua that Allah answered for you, or through which He turned some harm away from you.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Today, make dua for someone you love, in their absence, without telling them.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_007",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What does it mean to your heart that the door back to Allah is open at every moment?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Set aside a moment before you sleep tonight to review yourself calmly and seek forgiveness.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_009",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "At which times of your day do you find dhikr brings the most peace to your heart?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Fill your commute or your waiting time today with quiet tasbih.",
+    "translation": "AI"
+   }
+  }
+ ],
+ "sources": []
+}

@@ -1,0 +1,1189 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/aql-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_019": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Mind",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The mind",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A crown your eye cannot see… by it you came to know your Lord, and by it you understand these words now.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "With this faculty alone Abraham, peace be upon him, reasoned his way to his Lord before revelation came to him. He looked at the star, the moon and the sun, and his mind led him to the Originator of the heavens. And remarkably, in the Qur'an the mind never appears as a fixed noun, but always as a living verb, as in “that you might use reason.” A mind that does not work is like a closed eye. The scholars counted it among the five necessities that the Sharia was built to protect… so guard it from what corrupts it, and occupy it with what it was created for.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of the mind. O Allah, let us enjoy our hearing, our sight, our strength and our minds as long as You keep us alive.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3502), with «our minds» added; AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what is the greatest idea your mind has led you to that changed your life?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and notice that you are now thinking about your own thinking. That alone is a miracle.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your mind beginning to fade… familiar faces becoming strange, and words scattering before they are complete.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You do not know your name… you do not remember your mother… you cannot tell what helps from what harms. Your body is present and you are absent.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… your mind is with you, understanding, analysing, remembering and discerning. By it you became worthy of Allah addressing you, charging you and honouring you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who honoured me with a mind, and by it made me among the people of understanding who remember Him standing and sitting.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.",
+    "ref": "Aal-i-Imraan 3:190",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     2
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Ali ibn AbuTalib: The Prophet (ﷺ) said: There are three (persons) whose actions are not recorded: a sleeper till he awakes, a boy till he reaches puberty, and a lunatic till he comes to reason. Abu Dawud said: Ibn Juraij has transmitted it from Al-Qasim b. Yazid on the authority of 'Ali from the Prophet (ﷺ). This version adds: \"and an old man who is feeble-minded.\"",
+    "source": "Sunan Abi Dawud 4403",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The mind is like eyesight, and revelation is like light: eyesight cannot do without light, and light is of no use to one who has no eyesight.",
+    "attribution": "al-Ghazali, Ihya' 'Ulum al-Din (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_020": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Knowledge",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Knowledge",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "You are reading now… and centuries ago this alone was the privilege of a few people.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The first word of revelation was “Recite”, Allah swore by the pen, and He raised the people of knowledge by degrees. What kind of religion is this, that opened with reading? Every piece of knowledge you have today is a candle lit for you by teachers, books and means that Allah drove to you. And the knowledge most worthy of praise is the knowledge that makes your Lord known to you… perhaps one verse you understood was of more benefit to you than the whole world.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, benefit us by what You have taught us, teach us what will benefit us, and increase us in knowledge.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who is the person who taught you something that changed your life? Make dua for them now.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and reflect that you decode these letters with hardly any effort.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you could not read or write… the books in front of you silent papers, and letters riddles waiting for someone to decode them for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Depending on others for every page… unable to read a verse from the Mushaf with your own eyes, or to learn anything on your own.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… you read, and you hold knowledge the kings of the early ages never dreamed of. And the first word that came down from heaven was: Read.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, “Who taught by the pen - Taught man that which he knew not.”",
+     "translation": "AI",
+     "cite": [
+      6
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Allah will raise those who have believed among you and those who were given knowledge, by degrees.",
+    "ref": "Al-Mujaadila 58:11",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "he who treads the path in search of knowledge, Allah would make that path easy, leading to Paradise for him",
+    "source": "Sahih Muslim 2699a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     8
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Knowledge is the life of hearts from ignorance, and the lamps of eyes from darkness; by it the servant reaches the ranks of the righteous.",
+    "attribution": "A saying on the virtue of knowledge (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_021": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Speech and Expression",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Expression",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Inside you are meanings with no shape… then in a moment your tongue turns them into words others understand.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "At the opening of Surat ar-Rahman, Allah listed the first of His blessings and put first: “[And] taught him eloquence.” Before mentioning the sun, the moon and the sky. Because expression is what makes you human among people: by it you learn and teach, apologise and make peace, and call to Allah. And it is a double-edged sword; a single word is a charity that raises you, or a slip that brings you down. That is why what the tongues reap is the most feared of all.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make our speech remembrance, our silence reflection and our looking a lesson, and do not let our tongues be a proof against us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a word you once said that made someone happy… and a word you wish you had said and have not said yet.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be still… and say in a low voice: Alhamdulillah. Notice how it came out without effort.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you lost the ability to speak… meanings crowding in your chest and finding no way out.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You want to tell your mother: I love you… your child: I am proud of you… the wronged: I am with you… and the words are imprisoned and will not come out.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… your tongue speaks, and your expression reaches others. In this moment you can soothe a heart with one word, and remember Allah with another.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who taught me expression… O Allah, fill my tongue with Your remembrance, commanding what is right.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The Most Merciful Taught the Qur'an, Created man, [And] taught him eloquence.",
+    "ref": "Ar-Rahmaan 55:1–4",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"There is a (compulsory) Sadaqa (charity) to be given for every joint of the human body (as a sign of gratitude to Allah) everyday the sun rises. To judge justly between two persons is regarded as Sadaqa, and to help a man concerning his riding animal by helping him to ride it or by lifting his luggage on to it, is also regarded as Sadaqa, and (saying) a good word is also Sadaqa, and every step taken on one's way to offer the compulsory prayer (in the mosque) is also Sadaqa and to remove a harmful thing from the way is also Sadaqa.\"",
+    "source": "Sahih al-Bukhari 2989",
+    "translation": "Muhsin Khan",
+    "cite": [
+     11
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The tongue is the interpreter of the heart: a blessing if you thank Allah for it with truthfulness and remembrance, and an affliction if you let it loose in what angers Allah.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_094": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Pen and Writing",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Pen and writing",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That man was taught by the pen, so he preserved his knowledge, passed on his experience, and spoke to those after him across the centuries… a small tool that built civilisations.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said in the first revelation: “Recite, and your Lord is the most Generous - Who taught by the pen”. He joined generosity with teaching by the pen. Reflect that the pen is a small tool that changed the face of humanity; by it revelation was preserved, knowledge recorded, and experience passed from generation to generation, so learning was not lost with the death of those who held it. “Nun. By the pen and what they inscribe”. That Allah taught you to write, and that you read what the first generations recorded, is a blessing that saves you lifetimes of experience.",
+    "translation": "AI",
+    "cite": [
+     12,
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You taught us by the pen. O Allah, benefit us by what You have taught us, teach us what will benefit us, and increase us in knowledge.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a book or written words that changed something in you. Reflect on how they reached you through the pen.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and reflect that you are now reading words written by someone else, reaching you through the pen.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a world without writing… no knowledge preserved, no experience passed on, and every generation starting from zero and forgetting what it learned when it dies.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Knowledge lost with the death of those who held it, a civilisation that does not build up, and a nation with no written memory… a primitiveness that never ends.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: by the pen the Qur'an, knowledge and history were preserved, learning built up, and the experience of thousands of years reached you in writing.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, “Who taught by the pen - Taught man that which he knew not.”",
+     "translation": "AI",
+     "cite": [
+      6
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Who taught by the pen -",
+    "ref": "Al-Alaq 96:4",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     14
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: There is none among the companions of the Prophet (ﷺ) who has narrated more Hadiths than I except `Abdullah bin `Amr (bin Al-`As) who used to write them and I never did the same.",
+    "source": "Sahih al-Bukhari 113",
+    "translation": "Muhsin Khan",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "By the pen the sciences are preserved and passed on; were it not for it, knowledge would have been wiped out with the death of those who carried it. It is among the greatest of Allah's favours to man.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_095": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Memory",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Memory",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To keep and recall what you have learned, to remember the faces of those you love, your knowledge and your experiences; a store in your mind that holds your whole life.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “Taught man that which he knew not.” And teaching does not stay without a memory that keeps it. Reflect that memory is a blessing we overlook until we see it weaken in an elderly or sick person; by it you memorise the Qur'an and knowledge, know your family, and carry the experiences of your life so you do not begin every day anew. It is a wondrous store that holds a whole life. That Allah gives you a memory that keeps is a blessing by which you protect yourself, your knowledge and those you love.",
+    "translation": "AI",
+    "cite": [
+     16
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours that You gave me a memory that keeps. O Allah, make firm in my heart what You have taught me, and grant me memorisation of Your Book and benefit from it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a precious memory you keep. Imagine it erased from your mind. What would you have lost?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and recall a beautiful memory from your past, and how your mind has kept it all these years.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine losing your memory… not knowing who you are, not remembering those you love, not keeping what you learned, starting every day from zero.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A mind without memory… forgetting everything as soon as it happens, losing the faces of your family, your life erased moment by moment… complete loss.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: your mind keeps and recalls; you remember those you love, your knowledge and your experiences, a memory that protects who you are and builds up your experience.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who taught me and helped me remember, and gave me a memory by which I keep my life.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Taught man that which he knew not.",
+    "ref": "Al-Alaq 96:5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Abdullah: The Prophet (ﷺ) said, \"It is a bad thing that some of you say, 'I have forgotten such-and-such verse of the Qur'an,' for indeed, he has been caused (by Allah) to forget it. So you must keep on reciting the Qur'an because it escapes from the hearts of men faster than camel do.\"",
+    "source": "Sahih al-Bukhari 5032",
+    "translation": "Muhsin Khan",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The blessing of memorising and remembering is among the greatest Allah has bestowed on the mind; by it knowledge is made firm and experience is protected, and only one who has lost it feels its worth.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_182": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Arabic Language",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Arabic",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The language in which the Qur'an came down, so you read it as it was revealed, and understand your Lord's words without an intermediary.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, We have sent it down as an Arabic Qur'an that you might understand.” Allah chose Arabic for His Book, and made understanding it a purpose of its revelation. Reflect that you hold what many Muslims wish for: to understand Allah's words in their own language, and to taste their eloquence without an intermediary.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the language of Your Book. O Allah, grant us understanding of it and acting upon it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which verse moved you by the beauty of its words even before its meaning?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and recite inwardly a verse you love, and feel its words.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you did not know Arabic… you hear the Qur'an and do not understand it, and always need a translation.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Great words pass by you and do not reach your heart… because the language is a barrier between you and them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah sent down the Qur'an in Arabic so that you might understand, and you hold its key.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who taught me the language of His Book.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, We have sent it down as an Arabic Qur'an that you might understand.",
+    "ref": "Yusuf 12:2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "That He sent it down in the Arabic tongue, the noblest of tongues and the clearest.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_183": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Reading",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Reading",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Letters on a page that open to you the minds of those before you, and take you to worlds you have never visited.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The first of the Qur'an to come down was a command to read: “Recite in the name of your Lord who created”. Reading joined to the name of Allah, beginning with Him and ending with Him. Reflect that reading is a door to knowledge, and that linking it to the name of Allah makes it worship.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of reading. O Allah, benefit us by what we read, and increase us in knowledge.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what book do you want to read this month?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a book that changed something in you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you could not read… books closed before you, signs riddles, and the Qur'an something you cannot read yourself.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Knowledge that reaches you only through others… and a mind confined to the limits of what it hears.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the first word of the Qur'an to come down: Recite in the name of your Lord who created.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who taught me to read.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Recite in the name of your Lord who created -",
+    "ref": "Al-Alaq 96:1",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Umama said he heard Allah's Messenger (ﷺ) say: Recite the Qur'an, for on the Day of Resurrection it will come as an intercessor for those who recite It. Recite the two bright ones, al-Baqara and Surah Al 'Imran, for on the Day of Resurrection they will come as two clouds or two shades, or two flocks of birds in ranks, pleading for those who recite them. Recite Surah al-Baqara, for to take recourse to it is a blessing and to give it up is a cause of grief, and the magicians cannot confront it. (Mu'awiya said: It has been conveyed to me that here Batala means magicians.)",
+    "source": "Sahih Muslim 804a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     20
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "My Lord, increase me in knowledge.\"",
+    "ref": "Taa-Haa 20:114",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This surah is the first of the surahs of the Qur'an to be revealed to the Messenger of Allah, may Allah bless him and grant him peace.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     22
+    ]
+   }
+  },
+  "blessing_184": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Reflection",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Reflection",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To stop running, and look at yourself and the universe, and come away with a meaning you had not seen.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The verse describes the people of understanding as remembering Allah in all their states, and reflecting on the creation of the heavens and the earth, so they say: \"Our Lord, You did not create this aimlessly. Reflection leads them to know the wisdom, then to dua. Reflect that one sincere moment of reflection may change how you see your whole day.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of reflection. O Allah, make us among the people of understanding.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what did you reflect on today in which you saw one of Allah's signs?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and look at something near you, and think: who created it? And why?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a mind that does not reflect… it sees and does not ponder, hears and does not think deeply, lives and does not ask.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Days passing without meaning… and a universe full of signs that no one reads.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the people of understanding remember Allah standing and sitting, and reflect on the creation of the heavens and the earth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me a mind that reflects.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Who remember Allah while standing or sitting or [lying] on their sides and give thought to the creation of the heavens and the earth, [saying], \"Our Lord, You did not create this aimlessly; exalted are You [above such a thing]; then protect us from the punishment of the Fire.",
+    "ref": "Aal-i-Imraan 3:191",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Ibn `Abbas: Once I stayed overnight at the house of Maimuna and the Prophet (ﷺ) was there with her. When it was the last third of the night, or some part of the night, the Prophet (ﷺ) got up looking towards the sky and recited: 'Verily! In the creation of the heavens and the earth, and in the alternation of Night and Day, there are indeed signs for men of u understanding.' (3.190)",
+    "source": "Sahih al-Bukhari 6215",
+    "translation": "Muhsin Khan",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And this shows that reflection is worship, one of the qualities of the friends of Allah who know Him.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     25
+    ]
+   }
+  },
+  "blessing_185": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Wisdom",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Wisdom",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To put a thing in its place, say a word at its time, and know what benefits from what harms.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good.” He did not say only good, but much good. Wisdom is beneficial knowledge and righteous action, which lets a person see things as they really are. Reflect that wisdom is asked of Allah, and gained through experience and learning.",
+    "translation": "AI",
+    "cite": [
+     26
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have taught us. O Allah, give us wisdom, and make us among those who act by it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what wisdom did you learn from a hard experience?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a wise piece of advice you heard that saved you from a mistake.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine knowledge without wisdom… you know a lot and do not use it well, and say what is true in the wrong place.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hasty decisions, hurtful words… and good spoiled by poor judgement.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah gives wisdom to whom He wills, and whoever has been given wisdom has been given much good.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for every wisdom He has taught me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.",
+    "ref": "Al-Baqara 2:269",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     26
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Abdullah bin Mas`ud: The Prophet (ﷺ) said, \"Do not wish to be like anyone except in two cases. (The first is) A person, whom Allah has given wealth and he spends it righteously; (the second is) the one whom Allah has given wisdom (the Holy Qur'an) and he acts according to it and teaches it to others.\" (Fath-al-Bari page 177 Vol. 1)",
+    "source": "Sahih al-Bukhari 73",
+    "translation": "Muhsin Khan",
+    "cite": [
+     27
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "[And he said], \"My Lord, grant me authority and join me with the righteous.",
+    "ref": "Ash-Shu'araa 26:83",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     28
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "It is beneficial knowledge, righteous action, and knowing the secrets and wisdoms of the laws.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     29
+    ]
+   }
+  },
+  "blessing_186": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Understanding",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Understanding",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To hear words and grasp their meaning, to see a matter and understand its reality, so what was closed opens to you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says of a case judged by David and Solomon: “And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge.” He attributed understanding to Himself, for He is the One who opens to whom He wills. Reflect that every moment of understanding you have had is a gift from Allah, and that praying for understanding is no less than striving to learn.",
+    "translation": "AI",
+    "cite": [
+     30
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have made us understand. O Allah, open to us the understanding of Your Book and Your religion.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what matter do you want Allah to open your understanding of?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a moment you understood something that had been hard for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine hearing and not understanding… every lesson unclear, every piece of advice passing without effect.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You learn and do not take it in, you read and do not grasp it… and a confusion that never ends.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah said of Solomon: We gave understanding of the case to Solomon; understanding is a gift from Allah, not effort alone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave me understanding.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We gave understanding of the case to Solomon, and to each [of them] We gave judgement and knowledge. And We subjected the mountains to exalt [Us], along with David and [also] the birds. And We were doing [that].",
+    "ref": "Al-Anbiyaa 21:79",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     30
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Muawiya: I heard Allah's Messenger (ﷺ) saying, \"If Allah wants to do good to a person, He makes him comprehend the religion. I am just a distributor, but the grant is from Allah. (And remember) that this nation (true Muslims) will keep on following Allah's teachings strictly and they will not be harmed by any one going on a different path till Allah's order (Day of Judgment) is established.\"",
+    "source": "Sahih al-Bukhari 71",
+    "translation": "Muhsin Khan",
+    "cite": [
+     31
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "We made him understand this case; and that does not show that Allah did not give David understanding in other matters.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     32
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 2:242 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:242",
+   "url": "https://quran.com/2/242"
+  },
+  {
+   "n": 2,
+   "verifies": "Qur'an 3:190",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:190",
+   "url": "https://quran.com/3/190",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «رُفع القلمُ عن ثلاثة: عن…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 4403 (sunnah.com); Book 40, Hadith 53",
+   "url": "https://sunnah.com/abudawud:4403",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 4,
+   "verifies": "al-Ghazali's meaning",
+   "book": "al-Ghazali, as quoted by a later author",
+   "ref": "Quoted passage",
+   "url": "https://qaf.ai/passages/580a1eff-80e0-5044-a602-fc17f7b688a9",
+   "note": "A similar saying of al-Ghazali («مثال العقل البصر… والقرآن الشمس») is found on Qaf; the app's wording was not found."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 96:1 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Alaq 96:1",
+   "url": "https://quran.com/96/1"
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 96:4–5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Alaq 96:4–5",
+   "url": "https://quran.com/96/4-5"
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 58:11",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Mujaadila 58:11",
+   "url": "https://quran.com/58/11",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «من سلك طريقًا يلتمسُ فيه…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2699a (sunnah.com); Book 48, Hadith 48",
+   "url": "https://sunnah.com/muslim:2699a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 55:4 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Rahmaan 55:4",
+   "url": "https://quran.com/55/4"
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 55:1–4",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Rahmaan 55:1–4",
+   "url": "https://quran.com/55/1-4",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text. The app cites 55:1 but quotes 55:1–4."
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «والكلمةُ الطيبةُ صدقة…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2989 (sunnah.com); Book 56, Hadith 198",
+   "url": "https://sunnah.com/bukhari:2989",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 96:3–4 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Alaq 96:3–4",
+   "url": "https://quran.com/96/3-4"
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 68:1 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qalam 68:1",
+   "url": "https://quran.com/68/1"
+  },
+  {
+   "n": 14,
+   "verifies": "Qur'an 96:4",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Alaq 96:4",
+   "url": "https://quran.com/96/4",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «مَا مِنْ أَصْحَابِ النَّبِيِّ صلى…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 113 (sunnah.com); Book 3, Hadith 55",
+   "url": "https://sunnah.com/bukhari:113",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 96:5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Alaq 96:5",
+   "url": "https://quran.com/96/5"
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith «بِئْسَ مَا لأَحَدِهِمْ أَنْ يَقُولَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5032 (sunnah.com); Book 66, Hadith 54",
+   "url": "https://sunnah.com/bukhari:5032",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 12:2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:2",
+   "url": "https://quran.com/12/2"
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:2",
+   "url": "https://quran.com/12:2/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «اقْرَءُوا الْقُرْآنَ فَإِنَّهُ يَأْتِي يَوْمَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 804a (sunnah.com); Book 6, Hadith 302",
+   "url": "https://sunnah.com/muslim:804a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 20:114",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:114",
+   "url": "https://quran.com/20/114",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 22,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 96:1",
+   "url": "https://quran.com/96:1/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 3:191 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:191",
+   "url": "https://quran.com/3/191"
+  },
+  {
+   "n": 24,
+   "verifies": "Hadith «بِتُّ فِي بَيْتِ مَيْمُونَةَ وَالنَّبِيُّ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6215 (sunnah.com); Book 78, Hadith 239",
+   "url": "https://sunnah.com/bukhari:6215",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 25,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 3:191",
+   "url": "https://quran.com/3:191/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 26,
+   "verifies": "Qur'an 2:269 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:269",
+   "url": "https://quran.com/2/269"
+  },
+  {
+   "n": 27,
+   "verifies": "Hadith «لاَ حَسَدَ إِلاَّ فِي اثْنَتَيْنِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 73 (sunnah.com); Book 3, Hadith 15",
+   "url": "https://sunnah.com/bukhari:73",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 28,
+   "verifies": "Qur'an 26:83",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shu'araa 26:83",
+   "url": "https://quran.com/26/83",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 29,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:269",
+   "url": "https://quran.com/2:269/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 30,
+   "verifies": "Qur'an 21:79 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anbiyaa 21:79",
+   "url": "https://quran.com/21/79"
+  },
+  {
+   "n": 31,
+   "verifies": "Hadith «مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 71 (sunnah.com); Book 3, Hadith 13",
+   "url": "https://sunnah.com/bukhari:71",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 32,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 21:79",
+   "url": "https://quran.com/21:79/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

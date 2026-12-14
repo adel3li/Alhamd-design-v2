@@ -17,9 +17,10 @@ bun run dev      # app at http://localhost:3000/, landing at /landing/
 bun run lint     # tsc --noEmit with strict on; the only static check
 bun run build    # vite build, then renames dist/index.html to dist/app.html
 bun run preview  # open /app.html, not /
+bun run test:e2e # Playwright: every screen in English, light and dark, 2x text, small phone
 ```
 
-There are no tests yet. Verify UI changes in a browser.
+`tests/english-screens.spec.ts` is the only test. Verify other UI changes in a browser.
 
 ## Rules that are easy to break
 
@@ -30,6 +31,7 @@ There are no tests yet. Verify UI changes in a browser.
 - **Overlays.** A transform on an ancestor, even an identity one left by an animation that keeps its end state, makes a `position: fixed` dialog size itself against that ancestor instead of the viewport. The entrance animations in `src/index.css` deliberately do not use `forwards`; do not add `forwards`, `transform` or `filter` to a screen root.
 - **Premium.** «رحلتي» is free for everyone. `PAYWALL_ENABLED` in `src/lib/entitlements.ts` is false, so the paywall and the developer tools are not rendered. Do not turn it on without a real purchase check: the only existing check is a `localStorage` flag anyone can set.
 - **Product promises.** No streaks, no points, no account, nothing leaves the device. Do not add counters of consecutive days or network calls that carry user text.
+- **Two languages.** Arabic (RTL, default) and English (LTR). UI text goes in `src/i18n/locales/{ar,en}/`, never inline; see `docs/reference/13-localization.md`. Mark sacred or content Arabic with `{...AR_TEXT}`, use logical classes (`text-start`, `ms-*`) and `dir-flip` on directional icons. Content translations live in their own files and are drafts until reviewed.
 - **`legacy/`** is the old v1 app, kept for reference. Do not edit or import it.
 - **Build rename.** `vercel.json` relies on the app being `app.html`; keep the `mv` step in the build script.
 

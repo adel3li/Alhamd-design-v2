@@ -174,7 +174,7 @@ Effects of running on defaults:
 - **Source detection covers the whole repository.** `src/index.css` does not restrict scanning (the landing stylesheet does, with `source("./")`). The built app stylesheet contains utilities that occur only under `legacy/`, for example `dark:bg-[#0B0C10]` from `legacy/src/components/PrivacyPolicyView.tsx`. Markdown is scanned as well, verified by building before and after this documentation was written: the app stylesheet grew from 87,888 to 90,348 bytes and gained utilities such as `bg-[#15152A]/95`, a class name that appears in these files but in no component. Paths excluded by `.gitignore` are skipped, which includes `public/assets/aistudio/` because that folder contains a `.gitignore` with `*`.
 - **Breakpoints, spacing and the colour palette are Tailwind's defaults** (section 12).
 
-`body` (`src/index.css:54-63`) sets `font-family: var(--font-sans)`, `direction: rtl`, `background-color: var(--bg-ground)`, `color: var(--text-primary)`, font smoothing, `overflow-x: hidden` and a 0.25 s transition on background and text colour.
+`body` (`src/index.css:54-63`) sets `font-family: var(--font-sans)`, `background-color: var(--bg-ground)`, `color: var(--text-primary)`, font smoothing, `overflow-x: hidden` and a 0.25 s transition on background and text colour. Direction is no longer set on `body`: `<html dir>` follows the chosen language (`13-localization.md`). `.dir-flip` mirrors directional icons in left-to-right pages, and `html.lang-en [lang="ar"]` keeps Arabic blocks right-to-left inside the English interface.
 
 ## 5. Classes defined in `src/index.css`
 

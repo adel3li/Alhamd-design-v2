@@ -1,0 +1,789 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/din-07",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_225": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Glorifying Allah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Tasbih",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Words light on your tongue and heavy on your scale, by which you join the whole universe in glorifying its Lord.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “The seven heavens and the earth and whatever is in them exalt Him. And there is not a thing except that it exalts [Allah] by His praise, but you do not understand their [way of] exalting.” Everything around you is glorifying Him right now. Reflect that when you glorify Him you join this whole universe in a single act of worship.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of glorifying You. O Allah, keep our tongues moist with Your remembrance.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how many times did you glorify Allah today? And what time could you make glorifying Him a habit?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and say inwardly: Subhan Allah wa bihamdih, glory and praise be to Allah, slowly and with presence.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a silent universe that does not glorify… no bird remembering, no tree praising, no heart exalting.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "And you alone, not knowing how to magnify your Lord… with no word to carry what is in your heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the seven heavens and the earth and whatever is in them exalt Him, and there is not a thing except that it exalts Him by His praise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Subhan Allah wa bihamdih, and praise be to Allah, who taught me to glorify Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The seven heavens and the earth and whatever is in them exalt Him. And there is not a thing except that it exalts [Allah] by His praise, but you do not understand their [way of] exalting. Indeed, He is ever Forbearing and Forgiving.",
+    "ref": "Al-Israa 17:44",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"There are two expressions which are very easy for the tongue to say, but they are very heavy in the balance and are very dear to The Beneficent (Allah), and they are, 'Subhan Allah Al- `Azim and 'Subhan Allah wa bihamdihi.'\"",
+    "source": "Sahih al-Bukhari 6406",
+    "translation": "Muhsin Khan",
+    "cite": [
+     2
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Hallowed be Allah and praise is due to Him according to the number of His creation and according to the pleasure of His Self and according to the weight of His Throne and according to the ink (used in recording) words (for His Praise).",
+    "source": "Sahih Muslim 2726a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Of creatures that speak and that do not speak, and of trees and plants, of the inanimate and the living and the dead.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_226": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Praise",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Praise",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A word with which you open your Lord's Book, and say many times every day, gathering in it all the thanks in your heart.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Al-Fatihah, the greatest surah, begins with His words: “[All] praise is [due] to Allah, Lord of the worlds”. Praise is the first thing it teaches you in every rak'ah. It is extolling Allah for His perfection, not only for His giving. Reflect that praise itself is a blessing: that Allah places on your tongue a word He loves.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for every blessing we know of or do not know. O Allah, make us among those who praise You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: three things you praise Allah for today that you had not noticed before.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and say inwardly, slowly: Al-hamdu lillahi Rabbil-'alamin, praise be to Allah, Lord of the worlds.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that does not know how to praise… it takes the blessings and finds no word to return the kindness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Blessings passing without being mentioned… and a heart growing tight because it does not know gratitude.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the first verse you recite in your prayer is: praise be to Allah, Lord of the worlds; praise is the beginning of everything.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who taught me to praise Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[All] praise is [due] to Allah, Lord of the worlds -",
+    "ref": "Al-Faatiha 1:2",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Jabir bin `Abdullah (ra) narrated that : the Messenger of Allah (ﷺ) said: “The best remembrance is: ‘there is none worthy of worship except Allah (Lā ilāha illallāh)’ and the best supplication is: ‘All praise is due to Allah (Al-ḥamdulillāh).’”",
+    "source": "Jami' at-Tirmidhi 3383",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     6
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "O Allah! our Lord! unto Thee be the praise which would fill the heavens and the earth, and that which will please Thee besides them I Worthy art Thou of all praise and glory. None can prevent that which Thou bestowest, and none can bestow that whichthou preventest. And the greatness of the great will not avail him against Thee.",
+    "source": "Sahih Muslim 471b",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     7
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Extolling Allah with attributes of perfection, and for His actions, which are between grace and justice; so to Him belongs complete praise, in every respect.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     8
+    ]
+   }
+  },
+  "blessing_227": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Faith in Divine Decree",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Faith in the decree",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To know that what struck you was never going to miss you, so your heart is calm in calamity and not deluded in blessing.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Indeed, all things We created with predestination.” Everything, small or great, is decreed by prior knowledge and wisdom. Faith in the decree does not mean you stop working; it means you work, then rest content with what comes. Reflect that this faith frees you from grief over the past and fear of the future.",
+    "translation": "AI",
+    "cite": [
+     9
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your judgement. O Allah, make us content with Your decree, and place good for us in it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what did you grieve over and later learn was good for you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind something that happened to you that you did not choose, and then you saw good in it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine everything that happens being blind chance… no wisdom, no planning, no meaning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Constant anxiety about the unknown, and regret over everything that passed… and an endless sigh over «if only».",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: indeed, all things We created with predestination; nothing in your life is outside Allah's knowledge and decree.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for His judgement and decree.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, all things We created with predestination.",
+    "ref": "Al-Qamar 54:49",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abdullah b. 'Amr b. al-'As reported: I heard Allah's Messenger (ﷺ) as saying: Allah ordained the measures (of quality) of the creation fifty thousand years before He created the heavens and the earth, as His Throne was upon water.",
+    "source": "Sahih Muslim 2653b",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     10
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "O Allah! I ask guidance from Your knowledge, And Power from Your Might and I ask for Your great blessings. You are capable and I am not. You know and I do not and You know the unseen.",
+    "source": "Sahih al-Bukhari 1166",
+    "translation": "Muhsin Khan",
+    "cite": [
+     11
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And He created them by a decree that His knowledge preceded and His Pen wrote, with their time and their measure.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     12
+    ]
+   }
+  },
+  "blessing_228": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Seeing Allah in the Hereafter",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Seeing Allah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The greatest thing the people of Paradise are given: to look at the noble face of their Lord.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes the Day of Resurrection: “[Some] faces, that Day, will be radiant, Looking at their Lord.” Radiance in the face, and looking at Allah. This is the greatest delight of Paradise. Reflect that this promise gives every act of worship you do today the meaning of longing, not only duty.",
+    "translation": "AI",
+    "cite": [
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for Your promise. O Allah, do not deprive us of the delight of looking at Your noble face.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Sunan an-Nasa'i 1305); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what brings you closer to longing to meet Allah?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind your longing to meet Allah.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a Paradise with no meeting… much delight, but you do not see the One you loved and worshipped all your life.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A longing never quenched… and something in the heart remains missing, however much is given.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: faces that Day will be radiant, looking at their Lord.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who promised us the sight of His face.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[Some] faces, that Day, will be radiant, Looking at their Lord.",
+    "ref": "Al-Qiyaama 75:22–23",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     13
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "When those deserving of Paradise would enter Paradise, the Blessed and the Exalted would ask: Do you wish Me to give you anything more? They would say: Hast Thou not brightened our faces? Hast Thou not made us enter Paradise and saved us from Fire? He (the narrator) said: He (God) would lift the veil, and of things given to them nothing would he dearer to them than the sight of their Lord, the Mighty and the Glorious.",
+    "source": "Sahih Muslim 181a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     14
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "I askYou for the sweetness of looking upon Your face and a longing to meet You",
+    "source": "Sunan an-Nasa'i 1305",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Beautiful and bright, with lustre and light, from the delight of hearts, the joy of souls and the pleasure of spirits that they are in.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     16
+    ]
+   }
+  },
+  "blessing_229": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Word of Tawhid",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The word of tawhid",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "La ilaha illa Allah: a word that frees you from all servitude to anything but Allah, and gathers the whole religion in a line.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “So know, [O Muhammad], that there is no deity except Allah and ask forgiveness for your sin”. He put knowledge of tawhid before everything. This word is not a phrase to be said but a reality that frees the heart from attachment to anything other than Allah. Reflect that whoever lives by it is at peace, because he knows that no one owns benefit or harm for him except Allah.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for guiding us to tawhid. O Allah, keep us alive upon it, and let us die upon it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what has your heart become more attached to than it should, that you want to free with the word of tawhid?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and say inwardly: La ilaha illa Allah, there is no god but Allah, and feel its meaning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that worships everything… money, people, desire, and fears everyone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Servitude without end, and being torn between many masters… and no rest.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: so know that there is no god but Allah; the first thing Allah commanded us to know is His oneness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who guided me to La ilaha illa Allah.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So know, [O Muhammad], that there is no deity except Allah and ask forgiveness for your sin and for the believing men and believing women. And Allah knows of your movement and your resting place.",
+    "ref": "Muhammad 47:19",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "There is none who testifies sincerely that none has the right to be worshipped but Allah and Muhammad is his Apostle, except that Allah, will save him from the Hell-fire.\"",
+    "source": "Sahih al-Bukhari 128",
+    "translation": "Muhsin Khan",
+    "cite": [
+     18
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "There is no Deity but Allah, Alone, no Partner to Him. His is the Kingdom and all praise, and Omnipotent is he. O Allah! Nobody can hold back what you gave, nobody can give what You held back, and no struggler's effort can benefit against You",
+    "source": "Sahih al-Bukhari 844",
+    "translation": "Muhsin Khan",
+    "cite": [
+     19
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "This knowledge that Allah commanded, the knowledge of Allah's oneness, is an individual duty on every person.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     20
+    ]
+   }
+  },
+  "blessing_230": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Self-Accounting",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Self-accounting",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "An honest pause with yourself at the end of the day, in which you ask: what have I put forward for my tomorrow?",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow”. A command to look at one's deeds before the Day of Reckoning. Accounting for yourself is not self-punishment; it is correcting the path. Reflect that a few minutes of review every night could change the direction of your whole life.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the blessing of review. O Allah, help us to account for ourselves before we are called to account.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what did you put forward today for your tomorrow? And what do you want to put right tomorrow?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and go back over your day from its start to this moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living without review… days repeating with their mistakes, and you do not notice until life is over.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A reckoning that comes suddenly… and you had prepared nothing for it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: let every soul look to what it has put forth for tomorrow; Allah calls you to account for yourself before you are called to account.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who alerted me to review myself.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow - and fear Allah. Indeed, Allah is Acquainted with what you do.",
+    "ref": "Al-Hashr 59:18",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "The feet of the slave of Allah shall not move [on the Day of Judgement] until he is asked about five things: about his life and what he did with it, about his knowledge and what he did with it, about his wealth and how he earned it and where he spent it on, about his body and for what did he wear it out.\"",
+    "source": "Jami' at-Tirmidhi 2417",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     22
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And let them look at what is for them and what is against them, and what deeds they have gained that will benefit or harm them on the Day of Resurrection.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     23
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 17:44 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Israa 17:44",
+   "url": "https://quran.com/17/44"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «كَلِمَتَانِ خَفِيفَتَانِ عَلَى اللِّسَانِ، ثَقِيلَتَانِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6406 (sunnah.com); Book 80, Hadith 101",
+   "url": "https://sunnah.com/bukhari:6406",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2726a (sunnah.com); Book 48, Hadith 106",
+   "url": "https://sunnah.com/muslim:2726a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 4,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 17:44",
+   "url": "https://quran.com/17:44/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 1:2 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Faatiha 1:2",
+   "url": "https://quran.com/1/2"
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «أَفْضَلُ الذِّكْرِ لاَ إِلَهَ إِلاَّ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3383 (sunnah.com); Book 48, Hadith 14",
+   "url": "https://sunnah.com/tirmidhi:3383",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 7,
+   "verifies": "Hadith «اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ مِلْءَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 471b (sunnah.com); Book 4, Hadith 220",
+   "url": "https://sunnah.com/muslim:471b",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 8,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 1:2",
+   "url": "https://quran.com/1:2/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 54:49 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qamar 54:49",
+   "url": "https://quran.com/54/49"
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «كَتَبَ اللَّهُ مَقَادِيرَ الْخَلاَئِقِ قَبْلَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2653b (sunnah.com); Book 46, Hadith 27",
+   "url": "https://sunnah.com/muslim:2653b",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "Hadith «اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1166 (sunnah.com); Book 19, Hadith 45",
+   "url": "https://sunnah.com/bukhari:1166",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 12,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 54:49",
+   "url": "https://quran.com/54:49/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 75:22–23 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Qiyaama 75:22–23",
+   "url": "https://quran.com/75/22-23"
+  },
+  {
+   "n": 14,
+   "verifies": "Hadith «فَيَكْشِفُ الْحِجَابَ فَمَا أُعْطُوا شَيْئًا…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 181a (sunnah.com); Book 1, Hadith 354",
+   "url": "https://sunnah.com/muslim:181a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith «وَأَسْأَلُكَ لَذَّةَ النَّظَرِ إِلَى وَجْهِكَ…»",
+   "book": "Sunan an-Nasa'i",
+   "ref": "no. 1305 (sunnah.com); Book 13, Hadith 127",
+   "url": "https://sunnah.com/nasai:1305",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 16,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 75:22",
+   "url": "https://quran.com/75:22/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 47:19 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Muhammad 47:19",
+   "url": "https://quran.com/47/19"
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 128 (sunnah.com); Book 3, Hadith 70",
+   "url": "https://sunnah.com/bukhari:128",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith «لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 844 (sunnah.com); Book 10, Hadith 236",
+   "url": "https://sunnah.com/bukhari:844",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 47:19",
+   "url": "https://quran.com/47:19/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 59:18 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hashr 59:18",
+   "url": "https://quran.com/59/18"
+  },
+  {
+   "n": 22,
+   "verifies": "Hadith «لاَ تَزُولُ قَدَمَا عَبْدٍ يَوْمَ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2417 (sunnah.com); Book 37, Hadith 3",
+   "url": "https://sunnah.com/tirmidhi:2417",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed. The English is copied from fawazahmed0/hadith-api (a second copy of sunnah.com), because the first copy had dropped part of this text."
+  },
+  {
+   "n": 23,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 59:18",
+   "url": "https://quran.com/59:18/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

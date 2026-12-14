@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "section": "journey/stage_rizq",
+ "notes": "Journey stage text. Arabic stays in src/data/journey_content.json. All fields here are our own text, AI-translated; the blessings themselves are translated in src/content-i18n/en/blessings/.",
+ "stage": {
+  "id": "stage_rizq",
+  "title": {
+   "kind": "ours",
+   "text": "The Blessing of Provision and Tranquillity",
+   "translation": "AI"
+  },
+  "focusLabel": {
+   "kind": "ours",
+   "text": "Provision and tranquillity",
+   "translation": "AI"
+  },
+  "focusDescription": {
+   "kind": "ours",
+   "text": "Reflect on the blessings of having enough, water, food, work, contentment and safety in one's homeland",
+   "translation": "AI"
+  },
+  "intention": {
+   "kind": "ours",
+   "text": "In this stage we reflect on the provision Allah sends to us every day, with gentleness and sufficiency.",
+   "translation": "AI"
+  }
+ },
+ "stations": [
+  {
+   "blessingId": "blessing_015",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "How does your feeling about a drink of fresh water change when you bring to mind how it was made easy for you?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Pause for a moment before you drink water today, say Bismillah, and praise Allah with a present heart.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_016",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Reflect on today's food: how many means did Allah put in place for it to reach you wholesome?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Take care today not to waste any part of your food, in thanks for Allah's blessing.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_028",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "When did provision or relief come to you from a door you never expected?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Renew your reliance on Allah today in something that is on your mind, and say: Hasbiyallahu wa ni'mal-wakil (Allah is sufficient for me, and He is the best Disposer of affairs).",
+    "translation": "AI",
+    "note": "Echoes Qur'an 3:173 (singular form); the English in brackets is AI translation."
+   }
+  },
+  {
+   "blessingId": "blessing_030",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "What part of your work or your daily striving do you praise Allah for?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Do one task at work really well today, with the intention of excellence and of thanking Him for the blessing.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_031",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Name three things you have today that were once a wish you asked Allah for.",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Give something small in charity today from what Allah has provided you, as purification and for blessing.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_032",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Which everyday details do you enjoy thanks to the blessing of safety and peace of mind?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Ask Allah today to keep safety and tranquillity lasting, and to bring relief to everyone who is afraid.",
+    "translation": "AI"
+   }
+  },
+  {
+   "blessingId": "blessing_039",
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "How could you use a free hour in your day in a way that leaves a good mark on your heart?",
+    "translation": "AI"
+   },
+   "dailyAction": {
+    "kind": "ours",
+    "text": "Set aside ten minutes today for something beneficial, or for quiet reading without interruption.",
+    "translation": "AI"
+   }
+  }
+ ],
+ "sources": []
+}

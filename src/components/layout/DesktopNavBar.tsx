@@ -2,7 +2,7 @@ import React from 'react';
 import { Home, Compass, BookOpen, Calendar, Settings } from 'lucide-react';
 import { TabId, TasbihIcon } from './BottomTabBar';
 import { BrandMark } from '../common/BrandMark';
-import { APP_STRINGS } from '../../constants/strings';
+import { useLang } from '../../i18n';
 
 interface DesktopNavBarProps {
   activeTab: TabId;
@@ -15,16 +15,17 @@ export const DesktopNavBar: React.FC<DesktopNavBarProps> = ({
   onChangeTab,
   onOpenAbout
 }) => {
+  const { t, dir } = useLang();
   const tabs = [
-    { id: 'home' as TabId, label: APP_STRINGS.tabs.home, icon: Home },
-    { id: 'journey' as TabId, label: APP_STRINGS.tabs.journey, icon: Compass },
-    { id: 'journal' as TabId, label: APP_STRINGS.tabs.journal, icon: BookOpen },
-    { id: 'consistency' as TabId, label: APP_STRINGS.tabs.consistency, icon: Calendar },
-    { id: 'tasbih' as TabId, label: APP_STRINGS.tabs.tasbih, icon: TasbihIcon }
+    { id: 'home' as TabId, label: t('nav.home'), icon: Home },
+    { id: 'journey' as TabId, label: t('nav.journey'), icon: Compass },
+    { id: 'journal' as TabId, label: t('nav.journal'), icon: BookOpen },
+    { id: 'consistency' as TabId, label: t('nav.consistency'), icon: Calendar },
+    { id: 'tasbih' as TabId, label: t('nav.tasbih'), icon: TasbihIcon }
   ];
 
   return (
-    <header className="w-full sticky top-0 z-40 bg-[#15152A]/90 dark:bg-[#15152A]/90 backdrop-blur-xl border-b border-[#2E2E4A]/80 py-3.5 px-8" dir="rtl">
+    <header className="w-full sticky top-0 z-40 bg-[#15152A]/90 dark:bg-[#15152A]/90 backdrop-blur-xl border-b border-[#2E2E4A]/80 py-3.5 px-8" dir={dir}>
       <div className="max-w-5xl mx-auto flex items-center justify-between">
         {/* Right side: Brand mark */}
         <div className="flex items-center gap-3">
@@ -65,8 +66,8 @@ export const DesktopNavBar: React.FC<DesktopNavBarProps> = ({
                 ? 'bg-[#25232E] border-[#C8A951] text-[#E4C368]'
                 : 'bg-[#1E1E38] hover:bg-[#25232E] border-[#2E2E4A] text-[#C7C4D8] hover:text-[#E4C368]'
             }`}
-            title="الإعدادات"
-            aria-label="الإعدادات"
+            title={t('nav.settings')}
+            aria-label={t('nav.settings')}
           >
             <Settings size={18} strokeWidth={activeTab === 'settings' ? 2.2 : 1.8} />
           </button>
@@ -75,9 +76,10 @@ export const DesktopNavBar: React.FC<DesktopNavBarProps> = ({
             id="desktop-btn-about"
             onClick={onOpenAbout}
             className="w-10 h-10 rounded-full bg-[#1E1E38] hover:bg-[#25232E] border border-[#2E2E4A] flex items-center justify-center text-[#EDEDF5] font-serif font-bold text-base shadow-sm transition-all cursor-pointer"
-            title="عن التطبيق"
+            title={t('nav.about')}
+            aria-label={t('nav.about')}
           >
-            ح
+            {t('app.avatarLetter')}
           </button>
         </div>
       </div>

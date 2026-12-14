@@ -1,0 +1,20 @@
+[
+ {
+  "id": "blessing_168",
+  "field": "duaaSourced",
+  "issue": "english-note",
+  "note": "Sahih al-Bukhari 6324: The app cites Sahih al-Bukhari 6312, where the published English gives this dua in transliteration only; the English here is from Sahih al-Bukhari 6324, the same dua with an English rendering."
+ },
+ {
+  "id": "blessing_171",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 93:4, quotes 93:4-5"
+ },
+ {
+  "id": "blessing_321",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from a prophetic morning and evening dua (Sunan Abi Dawud 5074); AI translation of an adapted dua."
+ }
+]

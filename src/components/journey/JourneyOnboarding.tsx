@@ -2,7 +2,9 @@ import React, { useState } from 'react';
 import { Check, ArrowRight, Bell, Compass, Clock, ShieldCheck, ArrowUp } from 'lucide-react';
 import { getAllStageTemplates } from '../../lib/journeyStore';
 import { getBlessingById } from '../../data/loader';
-import { toArabicNumerals, formatArabicTime } from '../../lib/arabic';
+import { Trans } from 'react-i18next';
+import { useLang, AR_TEXT } from '../../i18n';
+import { formatNumber, formatClockTime } from '../../i18n/format';
 
 export interface JourneyOnboardingProps {
   initialThemes?: string[];
@@ -20,12 +22,7 @@ export interface JourneyOnboardingProps {
   onCancel?: () => void;
 }
 
-const THEME_SHORT_NAMES: Record<string, string> = {
-  din: 'العبادات',
-  afiyah: 'البدن',
-  nasl: 'الأهل والمودة',
-  rizq: 'الرزق والسكينة'
-};
+const THEME_KEYS = ['din', 'afiyah', 'nasl', 'rizq'];
 
 export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
   initialThemes = ['din', 'afiyah'],
@@ -36,6 +33,9 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
   onComplete,
   onCancel
 }) => {
+  const { t, dir } = useLang();
+  const themeShortName = (theme: string): string =>
+    THEME_KEYS.includes(theme) ? t(`journey.themes.${theme}`) : '';
   const stageTemplates = getAllStageTemplates();
 
   const [selectedThemes, setSelectedThemes] = useState<string[]>(
@@ -80,64 +80,64 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
   const selectedThemeLabels = selectedThemes
     .map((themeKey) => {
       const tpl = stageTemplates.find((s) => s.theme === themeKey || s.id === themeKey);
-      return THEME_SHORT_NAMES[themeKey] || tpl?.focusLabel || themeKey;
+      return themeShortName(themeKey) || tpl?.focusLabel || themeKey;
     })
-    .join('، ');
+    .join(t('journey.listSeparator'));
 
   return (
     <div
       className="w-full min-h-[calc(100vh-8rem)] max-w-lg md:max-w-2xl lg:max-w-3xl mx-auto px-4 sm:px-6 pt-4 pb-28 space-y-6 animate-fade-in"
-      dir="rtl"
+      dir={dir}
     >
       {/* Top Bar */}
-      <div className="flex items-center justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">
           {onCancel && (
             <button
               type="button"
               onClick={onCancel}
               className="w-10 h-10 rounded-full bg-[#1E1E38] border border-[#2E2E4A] flex items-center justify-center text-[#AEAECB] hover:text-[#EDEDF5] transition-colors cursor-pointer"
-              aria-label="رجوع إلى مسار الرحلة"
+              aria-label={t('journeySetup.backAria')}
             >
-              <ArrowRight size={18} />
+              <ArrowRight size={18} className="dir-flip" />
             </button>
           )}
           <div className="text-xs font-medium text-[#AEAECB] flex items-center gap-1.5">
             <Compass size={14} className="text-[#6C63FF]" />
-            <span>{isEditing ? 'تعديل تفضيلات رحلتي' : 'تخصيص محتوى الرحلة قبل بدئها'}</span>
+            <span>{isEditing ? t('journeySetup.editBadge') : t('journeySetup.setupBadge')}</span>
           </div>
         </div>
 
         <div className="text-[11px] text-[#AEAECB] flex items-center gap-1.5">
           <ShieldCheck size={13} className="text-[#6C63FF]" />
-          <span>يُحفظ محلياً على جهازك</span>
+          <span>{t('journeySetup.savedLocally')}</span>
         </div>
       </div>
 
       {/* Intro Header */}
-      <header className="space-y-2 text-right">
+      <header className="space-y-2 text-start">
         <h1 className="text-2xl sm:text-3xl font-serif font-bold text-[#EDEDF5] leading-snug">
-          {isEditing ? 'خصّص مسار رحلتك ووتيرتك اليومية' : 'صمّم رحلتك الخاصة مع النِّعَم'}
+          {isEditing ? t('journeySetup.titleEdit') : t('journeySetup.titleNew')}
         </h1>
         <p className="text-xs sm:text-sm text-[#C7C4D8] leading-relaxed">
-          اختر محاور اهتمامك التي تودّ التأمل فيها (مثل «العبادات» و«البدن»)، وحدّد وتيرة تقدمك اليومية؛ ستُحفظ تفضيلاتك محلياً في سجل رحلتك ويمكنك تعديلها في أي وقت.
+          {t('journeySetup.intro')}
         </p>
       </header>
 
       {/* Section 1: Focus Themes (محاور الاهتمام) */}
       <section className="space-y-3.5" aria-labelledby="customize-themes-heading">
-        <div className="flex items-center justify-between gap-2">
-          <div className="space-y-0.5 text-right">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="space-y-0.5 text-start">
             <h2 id="customize-themes-heading" className="text-base sm:text-lg font-bold text-[#EDEDF5] flex items-center gap-2">
               <Compass size={16} className="text-[#6C63FF]" />
-              <span>١. اختر محاور اهتمامك</span>
+              <span>{t('journeySetup.themesTitle')}</span>
             </h2>
             <p className="text-xs text-[#AEAECB]">
-              تُرتَّب منازل الرحلة حسب ترتيب اختيارك، وفي كل منزلٍ {toArabicNumerals(7)} محطات تأملية.
+              {t('journeySetup.themesHint', { count: 7 })}
             </p>
           </div>
           <span className="text-xs text-[#C7C4D8] tabular-nums shrink-0">
-            تم اختيار {toArabicNumerals(selectedThemes.length)} من {toArabicNumerals(stageTemplates.length)}
+            {t('journeySetup.selectedCount', { n: formatNumber(selectedThemes.length), total: formatNumber(stageTemplates.length) })}
           </span>
         </div>
 
@@ -145,7 +145,8 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
           {stageTemplates.map((tpl) => {
             const selectedIndex = selectedThemes.indexOf(tpl.theme);
             const isSelected = selectedIndex !== -1;
-            const shortName = THEME_SHORT_NAMES[tpl.theme] || tpl.focusLabel;
+            const shortName = themeShortName(tpl.theme) || tpl.focusLabel;
+            const shortNameIsContent = !themeShortName(tpl.theme);
 
             const stationTitles = tpl.stations
               .slice(0, 5)
@@ -166,7 +167,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
                     toggleTheme(tpl.theme);
                   }
                 }}
-                className={`w-full p-4 sm:p-5 rounded-2xl border text-right transition-all flex items-start justify-between gap-3.5 cursor-pointer select-none ${
+                className={`w-full p-4 sm:p-5 rounded-2xl border text-start transition-all flex items-start justify-between gap-3.5 cursor-pointer select-none ${
                   isSelected
                     ? 'bg-[#1E1E38] border-[#6C63FF] shadow-[0_0_22px_rgba(108,99,255,0.16)]'
                     : 'bg-[#1E1E38]/45 border-[#2E2E4A] hover:border-[#6C63FF]/40 opacity-80 hover:opacity-100'
@@ -174,31 +175,31 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
               >
                 <div className="space-y-1.5 flex-1">
                   <div className="flex items-center gap-2 flex-wrap">
-                    <span className="text-base font-bold text-[#EDEDF5]">
+                    <span {...(shortNameIsContent ? AR_TEXT : {})} className="text-base font-bold text-[#EDEDF5]">
                       {shortName}
                     </span>
                     <span aria-hidden="true" className="text-[#AEAECB]/50">·</span>
-                    <span className="text-xs font-medium text-[#E4C368]">
+                    <span {...AR_TEXT} className="text-xs font-medium text-[#E4C368]">
                       {tpl.title}
                     </span>
                     <span aria-hidden="true" className="text-[#AEAECB]/50">·</span>
                     <span className="text-[11px] text-[#AEAECB]">
-                      {toArabicNumerals(tpl.stations.length)} محطات
+                      {t('journeySetup.stationsCount', { count: tpl.stations.length })}
                     </span>
                   </div>
 
-                  <p className="text-xs text-[#C7C4D8] leading-relaxed">
+                  <p {...AR_TEXT} className="text-xs text-[#C7C4D8] leading-relaxed">
                     {tpl.focusDescription}
                   </p>
 
                   {stationTitles && (
                     <p className="text-[11px] text-[#AEAECB]/80 pt-0.5 leading-relaxed">
-                      من محطاته: {stationTitles}…
+                      <Trans i18nKey="journeySetup.fromStations" values={{ titles: stationTitles }} components={{ ar: <span {...AR_TEXT} /> }} />
                     </p>
                   )}
                 </div>
 
-                <div className="flex flex-col items-center gap-1.5 shrink-0">
+                <div className="flex flex-col items-center gap-1.5 shrink-0 max-w-[40%]">
                   <div
                     className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold transition-colors ${
                       isSelected
@@ -206,18 +207,18 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
                         : 'border border-[#2E2E4A] bg-[#15152A] text-transparent'
                     }`}
                   >
-                    {isSelected ? toArabicNumerals(selectedIndex + 1) : <Check size={14} />}
+                    {isSelected ? formatNumber(selectedIndex + 1) : <Check size={14} />}
                   </div>
 
                   {isSelected && selectedIndex > 0 && (
                     <button
                       type="button"
                       onClick={(e) => promoteThemeOrder(tpl.theme, e)}
-                      title="تقديم هذا المحور في الترتيب"
+                      title={t('journeySetup.moveUpTitle')}
                       className="px-2 py-0.5 rounded-lg bg-[#15152A] hover:bg-[#232342] border border-[#2E2E4A] text-[10px] text-[#AEAECB] hover:text-[#EDEDF5] flex items-center gap-0.5 transition-colors cursor-pointer"
                     >
                       <ArrowUp size={10} />
-                      <span>تقديم</span>
+                      <span>{t('journeySetup.moveUp')}</span>
                     </button>
                   )}
                 </div>
@@ -229,13 +230,13 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
 
       {/* Section 2: Daily Pace (وتيرة التقدم اليومية: محطة واحدة أو اثنتان) */}
       <section className="space-y-3.5" aria-labelledby="customize-pace-heading">
-        <div className="space-y-0.5 text-right">
+        <div className="space-y-0.5 text-start">
           <h2 id="customize-pace-heading" className="text-base sm:text-lg font-bold text-[#EDEDF5] flex items-center gap-2">
             <Clock size={16} className="text-[#6C63FF]" />
-            <span>٢. حدّد وتيرة التقدم اليومية</span>
+            <span>{t('journeySetup.paceTitle')}</span>
           </h2>
           <p className="text-xs text-[#AEAECB]">
-            اختر عدد المحطات التي تودّ أن تُفتح لك في كل يوم بما يناسب وقتك وسكينتك.
+            {t('journeySetup.paceHint')}
           </p>
         </div>
 
@@ -244,7 +245,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
             type="button"
             onClick={() => setPace(1)}
             aria-pressed={pace === 1}
-            className={`p-4 sm:p-5 rounded-2xl border text-right transition-all flex flex-col justify-between gap-3 cursor-pointer ${
+            className={`p-4 sm:p-5 rounded-2xl border text-start transition-all flex flex-col justify-between gap-3 cursor-pointer ${
               pace === 1
                 ? 'bg-[#1E1E38] border-[#6C63FF] shadow-[0_0_20px_rgba(108,99,255,0.18)]'
                 : 'bg-[#1E1E38]/45 border-[#2E2E4A] hover:border-[#6C63FF]/40'
@@ -252,7 +253,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
           >
             <div className="flex items-center justify-between gap-2 w-full">
               <span className="text-base font-bold text-[#EDEDF5]">
-                محطة واحدة يومياً
+                {t('journeySetup.paceOne')}
               </span>
               <div
                 className={`w-6 h-6 rounded-full flex items-center justify-center border shrink-0 ${
@@ -265,7 +266,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
               </div>
             </div>
             <p className="text-xs text-[#AEAECB] leading-relaxed">
-              وقفة تأمل واحدة هادئة كل يوم؛ يكتمل المنزل في {toArabicNumerals(7)} أيام بلا استعجال.
+              {t('journeySetup.paceOneHint', { count: 7 })}
             </p>
           </button>
 
@@ -273,7 +274,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
             type="button"
             onClick={() => setPace(2)}
             aria-pressed={pace === 2}
-            className={`p-4 sm:p-5 rounded-2xl border text-right transition-all flex flex-col justify-between gap-3 cursor-pointer ${
+            className={`p-4 sm:p-5 rounded-2xl border text-start transition-all flex flex-col justify-between gap-3 cursor-pointer ${
               pace === 2
                 ? 'bg-[#1E1E38] border-[#6C63FF] shadow-[0_0_20px_rgba(108,99,255,0.18)]'
                 : 'bg-[#1E1E38]/45 border-[#2E2E4A] hover:border-[#6C63FF]/40'
@@ -281,7 +282,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
           >
             <div className="flex items-center justify-between gap-2 w-full">
               <span className="text-base font-bold text-[#EDEDF5]">
-                محطتان يومياً
+                {t('journeySetup.paceTwo')}
               </span>
               <div
                 className={`w-6 h-6 rounded-full flex items-center justify-center border shrink-0 ${
@@ -294,7 +295,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
               </div>
             </div>
             <p className="text-xs text-[#AEAECB] leading-relaxed">
-              محطة في الصباح وأخرى في المساء لمن يرغب في التعمق أكثر؛ يكتمل المنزل في {toArabicNumerals(4)} أيام.
+              {t('journeySetup.paceTwoHint', { count: 4 })}
             </p>
           </button>
         </div>
@@ -303,14 +304,14 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
       {/* Section 3: Gentle Daily Reminder (موعد التذكير اليومي) */}
       <section className="space-y-3" aria-labelledby="customize-reminder-heading">
         <div className="p-4 sm:p-5 rounded-2xl bg-[#1E1E38]/80 border border-[#2E2E4A] space-y-4">
-          <div className="flex items-center justify-between gap-3">
-            <div className="space-y-0.5 text-right">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="space-y-0.5 text-start">
               <h2 id="customize-reminder-heading" className="text-sm sm:text-base font-bold text-[#EDEDF5] flex items-center gap-2">
                 <Bell size={15} className="text-[#6C63FF]" />
-                <span>٣. تذكير يومي هادئ (اختياري)</span>
+                <span>{t('journeySetup.reminderTitle')}</span>
               </h2>
               <p className="text-xs text-[#AEAECB]">
-                اختر وقتًا يصفو فيه ذهنك للتأمل في محطتك اليومية.
+                {t('journeySetup.reminderHint')}
               </p>
             </div>
 
@@ -318,7 +319,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
               type="button"
               role="switch"
               aria-checked={enableReminder}
-              aria-label="تفعيل التذكير اليومي"
+              aria-label={t('journeySetup.reminderToggleAria')}
               onClick={() => setEnableReminder((prev) => !prev)}
               className={`relative inline-flex h-7 w-13 shrink-0 cursor-pointer rounded-full transition-colors duration-200 ease-in-out p-0.5 ${
                 enableReminder ? 'bg-[#6C63FF]' : 'bg-[#2E2E4A]'
@@ -326,16 +327,16 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
             >
               <span
                 className={`pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-md ring-0 transition duration-200 ease-in-out ${
-                  enableReminder ? '-translate-x-6' : 'translate-x-0'
+                  enableReminder ? 'rtl:-translate-x-6 ltr:translate-x-6' : 'translate-x-0'
                 }`}
               />
             </button>
           </div>
 
           {enableReminder && (
-            <div className="pt-3 border-t border-[#2E2E4A] flex items-center justify-between gap-3">
+            <div className="pt-3 border-t border-[#2E2E4A] flex flex-wrap items-center justify-between gap-3">
               <label htmlFor="journey-reminder-time" className="text-xs text-[#C7C4D8]">
-                الوقت المفضل للتذكير ({formatArabicTime(reminderTime)}):
+                {t('journeySetup.reminderTime', { time: formatClockTime(reminderTime) })}
               </label>
               <input
                 id="journey-reminder-time"
@@ -353,14 +354,14 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
       <div className="p-4 sm:p-5 rounded-2xl bg-[#15152A] border border-[#2E2E4A] space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#C7C4D8]">
           <div>
-            <span className="text-[#AEAECB]">المحاور المختارة: </span>
+            <span className="text-[#AEAECB]">{t('journeySetup.summaryThemes')}</span>
             <span className="font-bold text-[#EDEDF5]">{selectedThemeLabels}</span>
           </div>
           <span aria-hidden="true" className="text-[#AEAECB]/40 hidden sm:inline">·</span>
           <div>
-            <span className="text-[#AEAECB]">الوتيرة اليومية: </span>
+            <span className="text-[#AEAECB]">{t('journeySetup.summaryPace')}</span>
             <span className="font-bold text-[#E4C368]">
-              {pace === 1 ? 'محطة واحدة يومياً' : 'محطتان يومياً'}
+              {pace === 1 ? t('journeySetup.paceOne') : t('journeySetup.paceTwo')}
             </span>
           </div>
         </div>
@@ -370,7 +371,7 @@ export const JourneyOnboarding: React.FC<JourneyOnboardingProps> = ({
           onClick={handleSaveAndStart}
           className="w-full min-h-[48px] py-3.5 px-6 rounded-2xl bg-[#6C63FF] hover:bg-[#594DFF] text-white font-bold text-sm sm:text-base transition-all shadow-lg shadow-[#6C63FF]/25 active:scale-[0.99] cursor-pointer"
         >
-          {isEditing ? 'حفظ التفضيلات والعودة للمسار' : 'حفظ التفضيلات وبدء الرحلة'}
+          {isEditing ? t('journeySetup.saveEdit') : t('journeySetup.saveStart')}
         </button>
       </div>
     </div>

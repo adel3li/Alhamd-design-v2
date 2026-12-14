@@ -4,7 +4,6 @@ import { TopBar } from './components/layout/TopBar';
 import { BottomTabBar, TabId } from './components/layout/BottomTabBar';
 import { DesktopNavBar } from './components/layout/DesktopNavBar';
 import { HomeScreen } from './components/screens/HomeScreen';
-import { ExhibitPreviewSwitcher, useExhibitPreviewBlessing } from './components/exhibit/ExhibitPreviewSwitcher';
 import { JourneyPathScreen } from './components/journey/JourneyPathScreen';
 import { JournalScreen } from './components/screens/JournalScreen';
 import { ConsistencyScreen } from './components/screens/ConsistencyScreen';
@@ -20,6 +19,7 @@ import { SpotlightTour } from './components/common/SpotlightTour';
 import { CompletionParticles } from './components/common/CompletionParticles';
 import { getDeveloperPremiumSync, PAYWALL_ENABLED } from './lib/entitlements';
 import { PremiumPaywallScreen } from './components/screens/PremiumPaywallScreen';
+import { useLang } from './i18n';
 
 const MainAppContent: React.FC = () => {
   const {
@@ -54,10 +54,9 @@ const MainAppContent: React.FC = () => {
     setAnalyticsConsent,
     triggerHaptic
   } = useStore();
+  const { dir } = useLang();
 
   // Preview builds only (?piece=…): show another blessing to try «المعرض». Display only.
-  const exhibitPreview = useExhibitPreviewBlessing();
-  const homeBlessing = exhibitPreview.blessing ?? todayBlessing;
 
   const [activeTab, setActiveTab] = useState<TabId>('home');
   const [tasbihSubView, setTasbihSubView] = useState<TasbihSubView>('counter');
@@ -84,7 +83,7 @@ const MainAppContent: React.FC = () => {
   // If user hasn't completed onboarding yet, render full Onboarding screen
   if (!onboardingCompleted) {
     return (
-      <div className={theme === 'light' ? 'theme-light bg-[#F4EDE3] text-[#2A1F19]' : 'theme-dark bg-[#15152A] text-[#EDEDF5]'}>
+      <div className={theme === 'light' ? 'theme-light bg-[#F4EDE3] text-[#2A1F19]' : 'theme-dark bg-[#15152A] text-[#EDEDF5]'} dir={dir}>
         <OnboardingScreen
           onComplete={completeOnboarding}
           notificationsEnabled={notificationsEnabled}
@@ -124,7 +123,7 @@ const MainAppContent: React.FC = () => {
     : 'theme-dark bg-[#15152A] text-[#EDEDF5]';
 
   return (
-    <div className={`min-h-screen ${themeClass} ${textScaleClass} font-sans flex flex-col selection:bg-[#C8A951]/30 transition-colors duration-200`} dir="rtl">
+    <div className={`min-h-screen ${themeClass} ${textScaleClass} font-sans flex flex-col selection:bg-[#C8A951]/30 transition-colors duration-200`} dir={dir}>
       {showCelebrationParticles && <CompletionParticles />}
 
       {/* Desktop Header Navigation (≥900px) */}
@@ -149,8 +148,7 @@ const MainAppContent: React.FC = () => {
       <main className="flex-1 w-full flex flex-col items-center">
         {activeTab === 'home' && (
           <HomeScreen
-            blessing={homeBlessing}
-            previewSwitcher={exhibitPreview.enabled ? <ExhibitPreviewSwitcher current={homeBlessing.id} onPick={exhibitPreview.pick} /> : undefined}
+            blessing={todayBlessing}
             inspiration={todayInspiration}
             isCompletedToday={isCompletedToday}
             tasbihCount={tasbihCount}
@@ -232,7 +230,7 @@ const MainAppContent: React.FC = () => {
       {/* 5-Step Reflection Modal */}
       {isReflecting && (
         <ReflectionModal
-          blessing={homeBlessing}
+          blessing={todayBlessing}
           onClose={() => setIsReflecting(false)}
           onComplete={handleReflectionComplete}
           triggerHaptic={triggerHaptic}

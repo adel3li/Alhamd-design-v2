@@ -1,0 +1,32 @@
+[
+ {
+  "id": "blessing_035",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "A prophetic dua (Sunan Abi Dawud 5090) in its published English."
+ },
+ {
+  "id": "blessing_035",
+  "field": "hadith",
+  "issue": "wording",
+  "note": "Jami' at-Tirmidhi 3558: matched in part only"
+ },
+ {
+  "id": "blessing_036",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Quotes part of a prophetic dua (Jami' at-Tirmidhi 3502) in its published English; the opening words are ours."
+ },
+ {
+  "id": "blessing_036",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Echoes a prophetic dua (Jami' at-Tirmidhi 3502); AI translation."
+ },
+ {
+  "id": "blessing_055",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Includes a prophetic dua (Jami' at-Tirmidhi 3522) in its published English; the rest is ours, an AI translation."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blessing_312",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 20:27, quotes 20:27-28"
+ },
+ {
+  "id": "blessing_315",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Echoes Zechariah's dua in the Qur'an (Al 'Imran 3:38); AI translation of our own wording."
+ },
+ {
+  "id": "blessing_318",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Echoes a prophetic dua seeking refuge from worry and sorrow (Sahih al-Bukhari 2893); AI translation of our own wording."
+ },
+ {
+  "id": "blessing_319",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Musnad Ahmad); AI translation of an adapted dua."
+ }
+]

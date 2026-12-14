@@ -1,0 +1,897 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/ibadah-pilot",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "islam": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Islam",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Islam",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "The greatest blessing Allah has given you: He guided you to Islam. Had He willed, He would have left you in darkness.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Notice that Allah attributes this blessing to Himself: “…completed My favor upon you…”. It is His favor, not something you earned. Millions woke today not knowing whom to bow to, and you woke knowing your Lord by name, calling on Him as He hears you. You did not get ahead of people by deeds or by cleverness… it is a choice and a selection, and being chosen calls for a lifetime of thanks.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for guiding us to Islam, teaching us faith, and making us of the nation of Muhammad ﷺ. O Allah, keep us firm upon it until we meet You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what did you feel when you imagined a whole life without Islam?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a deep breath… and bring your heart here with me for a moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you had been born in a land that does not know Allah… living and dying without bowing to Him even once.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No prayer to find peace in… no Qur’an to guide you… and no idea, when you die, where you will go.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then open your eyes… you are a Muslim. You know your Lord, His name and His religion, and you never once asked for it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say from your heart: “Praise to Allah, who has guided us to this; and we would never have been guided if Allah had not guided us.”",
+     "translation": "AI",
+     "cite": [
+      1
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islam as religion.",
+    "ref": "Al-Maaida 5:3",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     2
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It is narrated on the authority of 'Abbas b. 'Abdul-Muttalib that he heard the Messenger of Allah saying: He has found the taste of faith (iman) who is content with Allah as his Lord, with Islam as his religion (code of life) and with Muhammad (ﷺ) as his Prophet.",
+    "source": "Sahih Muslim 34",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The blessing of Islam is the root of every blessing. Every blessing without it is a trial that draws one on, and every hardship with it is a gift.",
+    "attribution": "Ibn al-Qayyim, Madarij al-Salikin (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_002": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Allah’s Existence and Knowing Him",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Knowing Allah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "You are not alone in this universe… and you have never been alone, not for a single moment.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Every blessing in your life rests on this first one: that this existence has a Lord, Ever-Living and Sustaining. True safety is not in a wall or in money, but in having a God above you who manages your affairs, who sees you when you cry and no one else does, and hears you when your chest is too tight for words. Knowing Him, glory be to Him, is the start of the road and its end.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for making Yourself known to us, so that we worshipped none but You and hoped in no one else. O Allah, do not leave us to ourselves for the blink of an eye.",
+    "translation": "AI",
+    "note": "The last sentence is adapted (plural) from a prophetic dua (Sunan Abi Dawud 5090); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did you feel Allah close to you in a way you will never forget?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe gently… and be still for a little while.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a universe with no God… no one to hear you when you hurt, and no one above all this darkness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No one carries your worry… your prayers are lost in the void… and the oppressor faces no reckoning.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… Allah exists, the Ever-Living, the Sustainer, closer to you than your jugular vein, hearing you right now.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, from whom nothing is hidden… praise be to Allah that You are there, O Allah.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We have already created man and know what his soul whispers to him, and We are closer to him than [his] jugular vein",
+    "ref": "Qaaf 50:16",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Allah says: 'I am just as My slave thinks I am, (i.e. I am able to do for him what he thinks I can do for him) and I am with him if He remembers Me.",
+    "source": "Sahih al-Bukhari 7405",
+    "translation": "Muhsin Khan",
+    "cite": [
+     6
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In the heart there is a need that nothing fills except turning to Allah. Whoever has found Allah, what has he lost? And whoever has lost Allah, what has he found?",
+    "attribution": "Ibn al-Qayyim, Madarij al-Salikin (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     7
+    ]
+   }
+  },
+  "blessing_003": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Qur’an",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The Qur’an",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "In your hands is a letter from the Creator of the heavens… written to you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Nations before us longed for a single word from heaven to guide them, and you have one hundred and fourteen surahs. Strangely, the easiest thing we have has become the greatest thing we were given: the speech of Allah Himself, preserved and unchanged, speaking to you in your sadness with a verse and in your fear with a verse, as if it had been sent down for you alone.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make the Mighty Qur'an the spring of our hearts, the light of our chests, the removal of our sorrows and the departure of our worries.",
+    "translation": "AI",
+    "note": "Adapted (plural) from a prophetic dua (Musnad Ahmad, from Ibn Mas'ud); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one verse that, if you lost it, you would feel something great was missing from your life… which is it, and why?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and remember the last verse that touched your heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every copy of the Qur’an lifted from the earth in one night… and you wake to find not a single verse left.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No Fatiha in your prayer… no Ayat al-Kursi to protect you… no words from your Lord to reassure you when fear grows strong.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the whole Qur’an is in your hands, in your home and your pocket. Open it whenever you like, and your Lord speaks to you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: “[All] praise is [due] to Allah, who has sent down upon His Servant the Book and has not made therein any deviance.”",
+     "translation": "AI",
+     "cite": [
+      8
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Indeed, this Qur'an guides to that which is most suitable and gives good tidings to the believers who do righteous deeds that they will have a great reward.",
+    "ref": "Al-Israa 17:9",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Uthman: The Prophet (ﷺ) said, \"The best among you (Muslims) are those who learn the Qur'an and teach it.\"",
+    "source": "Sahih al-Bukhari 5027",
+    "translation": "Muhsin Khan",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The Qur’an is the spring of the hearts. Just as the earth has no life without rain, the heart has no life without the Qur’an.",
+    "attribution": "Ibn al-Qayyim, Madarij al-Salikin (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     11
+    ]
+   }
+  },
+  "blessing_005": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Prayer",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Prayer",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Five appointments every day… with the King of kings, and the permission never expires.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Every great figure on earth needs permission and an appointment before you can meet them, except the Lord of Might. He Himself made it your duty to meet Him, set the meeting five times every day, and called that a mercy to you, not a favor from you. The river is at your door, my friend… and how strange is the one who passes the river five times and still complains of dirt.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, make us establishers of prayer, and [many] from our descendants. Our Lord, and accept [our] supplication.",
+    "translation": "AI",
+    "note": "Adapted (plural) from Qur'an 14:40, so Saheeh International cannot be quoted verbatim; AI translation of the adapted wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one prayer in your life that you came out of changed… what happened in it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a breath… and remember the last time you prostrated.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the door of prayer were closed… you would never be allowed to stand before Allah.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Your chest tightens and there is no prostration to ease it… you sin and there is no wudu to wash it away… and the days pass without a single appointment with your Lord.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the door is open, at least five times a day, and the call goes up for you: come to prayer.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who placed the delight of our eyes in prayer… O Allah, help us to remember You, to thank You and to worship You well.",
+     "translation": "AI",
+     "note": "Echoes a prophetic hadith (Sunan an-Nasa'i 3940) and adapts (plural) a prophetic dua (Sunan Abi Dawud 1522); AI translation."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "establish prayer. Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater.",
+    "ref": "Al-Ankaboot 29:45",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: I heard Allah's Messenger (ﷺ) saying, \"If there was a river at the door of anyone of you and he took a bath in it five times a day would you notice any dirt on him?\" They said, \"Not a trace of dirt would be left.\" The Prophet (ﷺ) added, \"That is the example of the five prayers with which Allah blots out (annuls) evil deeds.\"",
+    "source": "Sahih al-Bukhari 528",
+    "translation": "Muhsin Khan",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Prayer is the delight of the eyes of those who love, and the joy of the souls of those who affirm His oneness. Allah made it a rest, not a burden; a place to gather provision, not a weight.",
+    "attribution": "Ibn al-Qayyim, Asrar al-Salah (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     14
+    ]
+   }
+  },
+  "blessing_006": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Dua",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Dua",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "An open line to the heavens… never cut off, never busy, never closed in your face.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Notice that Allah placed no intermediary between you and Him in dua: “…indeed I am near.” He did not say “tell them I am near”; He answered directly, glory be to Him, without a go-between even in the wording. The doors of people close and open, and need an appointment and someone to speak for you… the door of Allah alone has no gatekeeper, and He loves you most when you are most broken.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for allowing us to call on You. O Allah, do not turn us away disappointed, and give us more than we ask.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: a dua you made that Allah answered… record it so you remember it on the day your chest feels tight.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and remember the last time you raised your hands.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine you were forbidden from making dua… your worry grows heavy and you are not allowed to say: O my Lord.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You cannot pray for the one you love who is sick… you cannot raise your need… and the tightness in your chest stays locked inside you forever.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the door is open now, in this very moment. He hears you before you speak and knows your need before you ask.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, the Near, the Responsive… “O Living, O Self-Sustaining Sustainer! In Your Mercy do I seek relief”",
+     "translation": "AI",
+     "cite": [
+      15
+     ],
+     "note": "Quotes a prophetic dua (Jami' at-Tirmidhi 3524) in its published English."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And when My servants ask you, [O Muhammad], concerning Me - indeed I am near. I respond to the invocation of the supplicant when he calls upon Me.",
+    "ref": "Al-Baqara 2:186",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "\"Supplication is the worship.\"",
+    "source": "Jami' at-Tirmidhi 3247",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Dua is among the most beneficial of remedies, and it is the enemy of affliction: it pushes it back, treats it, prevents it from coming down, and lifts it once it has come.",
+    "attribution": "Ibn al-Qayyim, al-Da' wa al-Dawa' (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     18
+    ]
+   }
+  },
+  "blessing_007": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Repentance",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Repentance",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "However far you have strayed… return is possible, and the door has not been closed.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Notice the call in the verse: “O My servants”. He called them His own while they were at the height of their excess. He did not say “O sinners” or “O wrongdoers”, but “O My servants”. Then He forbade them one thing only: despair. As if the sin itself weighs less with Allah than giving up on His mercy. More wonderful still, He, glory be to Him, rejoices at your repentance, though He has no need of you, with a joy the Prophet ﷺ described as the greatest joy people know.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“O Allah, You are my Lord, there is no god but You. You have created me and I am Your slave” … “I acknowledge Your blessing and I acknowledge my sin, so forgive me, for there is none who can forgive sin except You.”",
+    "translation": "AI",
+    "cite": [
+     19
+    ],
+    "note": "Sayyid al-Istighfar, shortened as in the Arabic. Sahih al-Bukhari 6306 gives it in transliteration only, so the English is from Sunan an-Nasa'i 5522, the same dua narrated by Shaddad bin Aws."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: if there were no door to repentance… what would your life look like today?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a deep breath… and do not fear what is coming.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine that every sin you ever committed stayed on you… no repentance to erase it, no seeking forgiveness to help.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Twenty years of sins or more, all written down, carried on your back until the day you meet Him… with no hope of erasing a single letter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… “Indeed, Allah forgives all sins”. All of them. And “The one who repents from sin is like one who did not sin”.",
+     "translation": "AI",
+     "cite": [
+      20,
+      21
+     ]
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, the Accepter of repentance, the Merciful, “who accepts repentance from his servants and pardons misdeeds”.",
+     "translation": "AI",
+     "cite": [
+      22
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins.",
+    "ref": "Az-Zumar 39:53",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Allah is more pleased with the repentance of a servant as he turns towards Him for repentance than this that one amongst you is upon the camel in a waterless desert and there is upon (that camel) his provision of food and drink also and it is lost by him, and he having lost all hope … there he finds that camel standing before him.",
+    "source": "Sahih Muslim 2747a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Repentance is the first of the stations, the middle and the last; the sincere servant never leaves it until death.",
+    "attribution": "Ibn al-Qayyim, Madarij al-Salikin (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  },
+  "blessing_009": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Remembering Allah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Dhikr",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Worship that needs no wudu, no qiblah, no set time… you fill the gaps in your day with light.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Notice how the verse restricts it: “by the remembrance of Allah hearts are assured”. By the remembrance of Allah alone, not by money, nor safety, nor perfect circumstances. Humanity has tried every road to peace, and the heart stays restless until it returns to remembering the One who created it. And the easiest of all acts of worship has the greatest effect: “two expressions which are very easy for the tongue to say, but they are very heavy in the balance and are very dear to The Beneficent (Allah)”.",
+    "translation": "AI",
+    "cite": [
+     25,
+     26
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, help me to remember You, to thank You and to worship You well, and keep my tongue moist with Your remembrance until I meet You.",
+    "translation": "AI",
+    "note": "Adapted from a prophetic dua (Sunan Abi Dawud 1522) and a prophetic hadith (Jami' at-Tirmidhi 3375); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: at which moments of your day does dhikr come on its own? And where is it absent?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a breath… and say silently: SubhanAllah.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your whole day without dhikr… no tasbih on the road, no praise after food, the name of Allah never crossing your tongue.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Complete spiritual silence… the heart dries up little by little like a fish out of water, and loneliness fills the empty space.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… your tongue is free, and at any moment you can say: SubhanAllah wa bihamdihi… and a date palm is planted for you in Paradise.",
+     "translation": "AI",
+     "note": "Refers to a prophetic hadith (Jami' at-Tirmidhi 3465); AI translation of our wording."
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made His remembrance the life of hearts… “Subhan Allahi wa bi-hamdihi; Subhan Allahi-l-'Adhim”",
+     "translation": "AI",
+     "cite": [
+      27
+     ]
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.\"",
+    "ref": "Ar-Ra'd 13:28",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Musa: The Prophet (ﷺ) said, \"The example of the one who celebrates the Praises of his Lord (Allah) in comparison to the one who does not celebrate the Praises of his Lord, is that of a living creature compared to a dead one.\"",
+    "source": "Sahih al-Bukhari 6407",
+    "translation": "Muhsin Khan",
+    "cite": [
+     28
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Dhikr is to the heart what water is to a fish; so what becomes of the fish when it leaves the water?",
+    "attribution": "Ibn Taymiyya, quoted by Ibn al-Qayyim in al-Wabil al-Sayyib (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     29
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 7:43 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:43",
+   "url": "https://quran.com/7/43"
+  },
+  {
+   "n": 2,
+   "verifies": "Qur'an 5:3",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Maaida 5:3",
+   "url": "https://quran.com/5/3",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «ذاقَ طعمَ الإيمانِ مَن رضيَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 34 (sunnah.com); Book 1, Hadith 58",
+   "url": "https://sunnah.com/muslim:34",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 4,
+   "verifies": "A related idea",
+   "book": "Ibn al-Qayyim, al-Juyush al-Islamiyya, as quoted by al-Safarini",
+   "ref": "Related passage",
+   "url": "https://qaf.ai/passages/72552f68-ef2c-586c-9b72-8a53c016c5e1",
+   "note": "Not found as worded. This is the closest related passage on Qaf."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 50:16",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Qaaf 50:16",
+   "url": "https://quran.com/50/16",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 6,
+   "verifies": "Hadith «يقول اللهُ تعالى: أنا عند…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 7405 (sunnah.com); Book 97, Hadith 34",
+   "url": "https://sunnah.com/bukhari:7405",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 7,
+   "verifies": "Ibn al-Qayyim's words (first part)",
+   "book": "Ibn al-Qayyim, Madarij al-Salikin, as quoted by al-Munajjid",
+   "ref": "Mawqi al-Islam Su'al wa Jawab",
+   "url": "https://qaf.ai/passages/a48f9f64-bdf3-5d1e-8e0b-c8d16e54213b",
+   "note": "The words «فاقة لا يسدها…» are found on Qaf. The closing line «من وجد الله فما الذي فقد» was not found."
+  },
+  {
+   "n": 8,
+   "verifies": "Qur'an 18:1 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:1",
+   "url": "https://quran.com/18/1"
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 17:9",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Israa 17:9",
+   "url": "https://quran.com/17/9",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «خيرُكم مَن تعلَّم القرآنَ وعلَّمه…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5027 (sunnah.com); Book 66, Hadith 49",
+   "url": "https://sunnah.com/bukhari:5027",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "Ibn al-Qayyim's meaning",
+   "book": "Ibn al-Qayyim, Shifa' al-'Alil",
+   "ref": "1/277",
+   "url": "https://qaf.ai/passages/52f03f55-a64e-54fe-abb9-78f95f508a56",
+   "note": "The meaning is found on Qaf in Shifa' al-'Alil."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 29:45",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Ankaboot 29:45",
+   "url": "https://quran.com/29/45",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith «أرأيتم لو أنَّ نهرًا ببابِ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 528 (sunnah.com); Book 9, Hadith 7",
+   "url": "https://sunnah.com/bukhari:528",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 14,
+   "verifies": "Ibn al-Qayyim's words (first part)",
+   "book": "Ibn al-Qayyim, al-Kalam 'ala Mas'alat al-Sama'",
+   "ref": "1/108",
+   "url": "https://qaf.ai/passages/6e2f5a72-1ce4-5d09-8d70-cfd15089421a",
+   "note": "Found on Qaf in a different book from the one the app names."
+  },
+  {
+   "n": 15,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3524 (sunnah.com); Book 48, Hadith 155",
+   "url": "https://sunnah.com/tirmidhi:3524",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 2:186",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:186",
+   "url": "https://quran.com/2/186",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith «الدعاءُ هو العبادة…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 3247 (sunnah.com); Book 47, Hadith 299",
+   "url": "https://sunnah.com/tirmidhi:3247",
+   "note": "The app gives this hadith in its own wording (by meaning); matched by hand to this narration in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 18,
+   "verifies": "Ibn al-Qayyim's words",
+   "book": "Ibn al-Qayyim, al-Da' wa al-Dawa'",
+   "ref": "1/10",
+   "url": "https://qaf.ai/passages/13217b05-1726-5f2f-b3f4-167dc3d5cef1",
+   "note": "Found on Qaf in the book named by the app."
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sunan an-Nasa'i",
+   "ref": "no. 5522 (sunnah.com); Book 50, Hadith 95",
+   "url": "https://sunnah.com/nasai:5522",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 39:53 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Az-Zumar 39:53",
+   "url": "https://quran.com/39/53"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sunan Ibn Majah",
+   "ref": "no. 4250 (sunnah.com); Book 37, Hadith 151",
+   "url": "https://sunnah.com/ibnmajah:4250",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 42:25 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ash-Shura 42:25",
+   "url": "https://quran.com/42/25"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «للهُ أفرحُ بتوبةِ عبدِه حين…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2747a (sunnah.com); Book 50, Hadith 9",
+   "url": "https://sunnah.com/muslim:2747a",
+   "note": "Arabic matched in part in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)); the app's wording differs. English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "Ibn al-Qayyim's words",
+   "book": "Ibn al-Qayyim, Madarij al-Salikin",
+   "ref": "1/274",
+   "url": "https://qaf.ai/passages/176ea58f-f50e-5683-b57a-8cd0e075ef46",
+   "note": "Found on Qaf in the book named by the app."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 13:28 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Ra'd 13:28",
+   "url": "https://quran.com/13/28"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6406 (sunnah.com); Book 80, Hadith 101",
+   "url": "https://sunnah.com/bukhari:6406",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 27,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6682 (sunnah.com); Book 83, Hadith 59",
+   "url": "https://sunnah.com/bukhari:6682",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 28,
+   "verifies": "Hadith «مَثَلُ الذي يذكرُ ربَّه والذي…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6407 (sunnah.com); Book 80, Hadith 102",
+   "url": "https://sunnah.com/bukhari:6407",
+   "note": "Arabic matched in part in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)); the app's wording differs. English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 29,
+   "verifies": "Ibn Taymiyya's words",
+   "book": "Ibn Taymiyya, as quoted by Ibn al-Qayyim",
+   "ref": "al-Wabil al-Sayyib",
+   "url": "https://qaf.ai/passages/bcbdfdfb-553a-5931-838f-0dd2e35bf827",
+   "note": "Found on Qaf in Ibn al-Qayyim, who quotes his teacher."
+  }
+ ]
+}

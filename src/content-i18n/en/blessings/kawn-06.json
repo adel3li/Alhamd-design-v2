@@ -1,0 +1,1062 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/kawn-06",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_246": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Grapes",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Grapes",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Clusters hanging from the vine, sweet and fresh, or raisins kept for the winter.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We brought forth for you thereby gardens of palm trees and grapevines in which for you are abundant fruits and from which you eat.” He singled out palm trees and grapevines for mention because of how great their benefit is. Reflect that a single cluster carries dozens of grapes, all from one water and one soil.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for fruits and their variety. O Allah, grant us gratitude for them.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what fruit reminds you of a season or a memory you love?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the taste of a cold grape on a hot day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine vines that bear no fruit… stretching branches with no clusters.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Summers without their fruit… and tables missing a little sweetness.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and We brought forth for you thereby gardens of palm trees and grapevines, in which for you are abundant fruits.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for grapes and their sweetness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We brought forth for you thereby gardens of palm trees and grapevines in which for you are abundant fruits and from which you eat.",
+    "ref": "Al-Muminoon 23:19",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The Exalted singled out these two kinds, although He brings forth other trees from it, because of their excellence and their benefits.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     2
+    ]
+   }
+  },
+  "blessing_247": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Pomegranates",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Pomegranates",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Red seeds packed with precision inside a single rind, a fruit Allah mentioned in describing Paradise.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah describes two gardens: “In both of them are fruit and palm trees and pomegranates.” He singled out palm trees and pomegranates for mention, although they are among the fruits, because of their excellence. Reflect on a single pomegranate: hundreds of seeds packed in precise order, in chambers divided by fine membranes, as if made by a skilled hand.",
+    "translation": "AI",
+    "cite": [
+     3
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the precision of Your creation. O Allah, grant us the fruits of Paradise.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what small thing amazed you with the precision of its making when you reflected on it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine an open pomegranate, its seeds shining like rubies.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine fruit without order… no precision, and no beauty inside it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Eating without reflecting… and nothing in your food to amaze you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: in both of them are fruit and palm trees and pomegranates; Allah mentioned the pomegranate among the delights of Paradise.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for pomegranates and the precision of their making.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "In both of them are fruit and palm trees and pomegranates.",
+    "ref": "Ar-Rahmaan 55:68",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Of all kinds of fruit, and especially the palm and the pomegranate, which have the benefits they have.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_248": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Figs",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Figs",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A soft, sweet fruit that Allah swore by in His Book, eaten fresh and dried.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Surat at-Tin opens with His words: “By the fig and the olive”. An oath by two trees close to people's lives. And Allah swears only by something that holds a sign and a benefit. Reflect that what you eat so simply may be among the things Allah swore by, so eat it with reverence and gratitude.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the fig and the olive. O Allah, bless us in our food.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what simple food do you want to eat today with greater gratitude?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember the taste of a fresh fig.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine if Allah swore only by great and distant things… and nothing close to your table carried this honour.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "And a fruit you eat every summer without knowing its worth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: by the fig and the olive; Allah swore by this tree for the abundance of its benefits.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for figs and their blessing.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "By the fig and the olive",
+    "ref": "At-Tin 95:1",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He swore by these two trees because of the abundant benefits of their trees and their fruit.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     6
+    ]
+   }
+  },
+  "blessing_249": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Ears of Grain",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ears of grain",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A single grain is planted and becomes a full ear, preserving people's food for years.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Joseph, peace be upon him, said: “You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat.” Wisdom in farming and saving, by which Allah saved a whole land. Reflect that the ear itself is a container that preserves the grain, and that Allah taught man how to benefit from it.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for sowing and harvest. O Allah, bless us in our food.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what are you saving today for a time when you may need it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a field of golden ears of grain swaying in the wind.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine crops that could not be stored… spoiling after the harvest, with nothing left for the years of drought.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hunger coming after plenty… because no one saved.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Joseph taught his people to leave what they harvested in its ears, and by that Allah preserved a nation from hunger.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for ears of grain and the wisdom of saving.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[Joseph] said, \"You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat.",
+    "ref": "Yusuf 12:47",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"The example of a believer is that of a fresh tender plant; from whatever direction the wind comes, it bends it, but when the wind becomes quiet, it becomes straight again. Similarly, a believer is afflicted with calamities (but he remains patient till Allah removes his difficulties.) And an impious wicked person is like a pine tree which keeps hard and straight till Allah cuts (breaks) it down when He wishes.\" (See Hadith No. 558, Vol. 9.)",
+    "source": "Sahih al-Bukhari 5644",
+    "translation": "Muhsin Khan",
+    "cite": [
+     8
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And ears of grain are the greatest and best of foods.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     9
+    ]
+   }
+  },
+  "blessing_250": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Orchards",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Orchards",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Gardens on the right and on the left, with fruit, shade and water in them: a blessing that invites you to eat and give thanks.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says of Saba': “There was for [the tribe of] Saba' in their dwelling place a sign: two [fields of] gardens on the right and on the left. [They were told], \"Eat from the provisions of your Lord and be grateful to Him. A good land [have you], and a forgiving Lord.\"” Then the verses after it tell how they turned away, and their gardens were changed. Reflect that the orchard in your hands, small or large, is preserved by gratitude.",
+    "translation": "AI",
+    "cite": [
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have provided us. O Allah, make us among the grateful, and do not change Your blessings upon us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what blessing are you afraid of losing, and how will you preserve it with gratitude?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine an orchard thick with trees, and the sound of water running through it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine the orchard was yours and then it was gone… dry trees, and fruit that never returned.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Regret over a blessing that was not thanked for… and a land changed after its greenery.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Saba' had two gardens, and they were told: eat from the provision of your Lord and be grateful to Him; a good land and a forgiving Lord.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for orchards, and I seek refuge in Him from ingratitude for blessings.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "There was for [the tribe of] Saba' in their dwelling place a sign: two [fields of] gardens on the right and on the left. [They were told], \"Eat from the provisions of your Lord and be grateful to Him. A good land [have you], and a forgiving Lord.\"",
+    "ref": "Saba 34:15",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "What Allah willed [has occurred]; there is no power except in Allah",
+    "ref": "Al-Kahf 18:39",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     11
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The sign here is the blessings Allah poured on them and the punishments He turned away from them, which required of them that they worship Allah and thank Him.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     12
+    ]
+   }
+  },
+  "blessing_251": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Pastures",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Pastures",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Green land where livestock graze, so milk, meat and wool reach you from it without your planting it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And who brings out the pasture And [then] makes it black stubble.” He brings out the grass green and fresh, then it becomes dry and dark. A complete cycle in which people and animals graze. Reflect that every glass of milk you drink began with a blade of grass that Allah brought out of the earth.",
+    "translation": "AI",
+    "cite": [
+     13
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the pasture and what comes from it. O Allah, bless us in our provision.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what blessing reaches you through a long chain you cannot see?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a flock grazing in a wide green meadow.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine land where no grass grows… hungry livestock, and shepherds at a loss.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Milk drying up, meat growing scarce… and the whole chain of provision cut at its start.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and who brings out the pasture and then makes it black stubble; He brings it out green, then it becomes dry, all by His decree.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who brings out the pasture.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And who brings out the pasture And [then] makes it black stubble.",
+    "ref": "Al-A'laa 87:4–5",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     13
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Allah did not send any prophet but shepherded sheep.\" His companions asked him, \"Did you do the same?\" The Prophet (ﷺ) replied, \"Yes, I used to shepherd the sheep of the people of Mecca for some Qirats.\"",
+    "source": "Sahih al-Bukhari 2262",
+    "translation": "Muhsin Khan",
+    "cite": [
+     14
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "He sent down water from the sky and grew by it all kinds of plants and abundant grass, in which people, animals and every living thing graze.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     15
+    ]
+   }
+  },
+  "blessing_252": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of a Vast Universe",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "A vast universe",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A sky stretching beyond any limit you can see, and countless stars, reminding you of the greatness of the One who built it.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And the heaven We constructed with strength, and indeed, We are [its] expander.” A building made with strength, and a vastness without end. The more you reflect on the universe, the smaller your worries feel before the greatness of its Creator. Reflect that the One who made the sky vast makes provision and mercy vast for His servants.",
+    "translation": "AI",
+    "cite": [
+     16
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the greatness of Your creation. O Allah, be generous to us with Your mercy.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what worry grows smaller when you remember the greatness of the universe and its Creator?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and raise your gaze to the night sky, and imagine what lies beyond the last star you can see.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a small, cramped universe… a nearby ceiling, and limits you can touch.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Nothing to amaze you, no horizon wide enough for your imagination… and nothing to remind you that your Lord is greater.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and the heaven We constructed with strength, and indeed, We are its expander.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who built the sky and made it vast.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the heaven We constructed with strength, and indeed, We are [its] expander.",
+    "ref": "Adh-Dhaariyat 51:47",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "So glory be to the One whose generosity has embraced all creatures.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     17
+    ]
+   }
+  },
+  "blessing_253": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Living Creatures",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Living creatures",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Creatures that move on their bellies, on two legs and on four, all from one water, and all within Allah's provision.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Allah has created every [living] creature from water. And of them are those that move on their bellies, and of them are those that walk on two legs, and of them are those that walk on four. Allah creates what He wills.” One substance, and countless forms. Reflect that mercy towards animals is part of thanking Allah for this creation.",
+    "translation": "AI",
+    "cite": [
+     18
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the creatures You have spread over the earth. O Allah, grant us mercy towards all Your creation.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how can you show mercy to an animal near you this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a small animal you saw today, a cat or a sparrow.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine an earth empty of all but people… no animal to keep you company, and no beast to carry loads.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Silence in the fields, and emptiness in nature… an incomplete world.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: Allah has created every living creature from water; of them are those that move on their bellies, those that walk on two legs, and those that walk on four.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the variety of His creation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Allah has created every [living] creature from water. And of them are those that move on their bellies, and of them are those that walk on two legs, and of them are those that walk on four. Allah creates what He wills. Indeed, Allah is over all things competent.",
+    "ref": "An-Noor 24:45",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     18
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Sahl ibn al-Hanzaliyyah: The Messenger of Allah (ﷺ) came upon an emaciated camel and said: Fear Allah regarding these dumb animals. Ride them when they are in good condition and feed them when they are in good condition.",
+    "source": "Sunan Abi Dawud 2548",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     19
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "The substance is one, but the forms differ in many ways.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     20
+    ]
+   }
+  },
+  "blessing_254": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Groundwater",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Groundwater",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Water that Allah stores inside the earth; you dig for it and find it when the rivers dry up and the rains are absent.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And We have sent down rain from the sky in a measured amount and settled it in the earth. And indeed, We are Able to take it away.” Water in a measure that neither drowns nor leaves thirsty, then kept inside the earth. Reflect that the verse ends with a sobering reminder: the One able to settle it is able to take it away, so preserving it is gratitude.",
+    "translation": "AI",
+    "cite": [
+     21
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the water You have settled for us. O Allah, do not take it away, and grant us gratitude for it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: how do you conserve water in your home in thanks for this blessing?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a deep well from which cold water is drawn up.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine all the rain running off into the sea… nothing kept in the earth, and no well to dig.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Thirst every summer, and cities dying between one rain and the next.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and We have sent down rain from the sky in a measured amount and settled it in the earth, and indeed, We are able to take it away.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who settled water in the earth for us.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And We have sent down rain from the sky in a measured amount and settled it in the earth. And indeed, We are Able to take it away.",
+    "ref": "Al-Muminoon 23:18",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     21
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And He settled it too, stored in the treasuries of the earth, so that it did not sink away beyond reach.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     22
+    ]
+   }
+  },
+  "blessing_255": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Fertile Land",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Fertile land",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Good land that receives the rain and brings out its plants by its Lord's permission, like a good heart that receives guidance.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “And the good land - its vegetation emerges by permission of its Lord; but that which is bad - nothing emerges except sparsely, with difficulty. Thus do We diversify the signs for a people who are grateful.” Good land is an image of a good heart. Reflect that the rain is the same, and it is the land that differs, so make your heart good land.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for good land. O Allah, make our hearts good, so they grow good.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what makes your heart good land in which good bears fruit?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine a fertile green field after the rainy season.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine bad land that brings out nothing but a meagre yield… however much rain falls on it, it bears no fruit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Effort wasted, water gone… and no fruit.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: the good land, its vegetation emerges by permission of its Lord; but that which is bad, nothing emerges except sparsely.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for good land, and for every good heart.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And the good land - its vegetation emerges by permission of its Lord; but that which is bad - nothing emerges except sparsely, with difficulty. Thus do We diversify the signs for a people who are grateful.",
+    "ref": "Al-A'raaf 7:58",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Good in its soil and substance, when rain falls on it.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     24
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 23:19 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Muminoon 23:19",
+   "url": "https://quran.com/23/19"
+  },
+  {
+   "n": 2,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 23:19",
+   "url": "https://quran.com/23:19/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 3,
+   "verifies": "Qur'an 55:68 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Rahmaan 55:68",
+   "url": "https://quran.com/55/68"
+  },
+  {
+   "n": 4,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 55:68",
+   "url": "https://quran.com/55:68/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 5,
+   "verifies": "Qur'an 95:1 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Tin 95:1",
+   "url": "https://quran.com/95/1"
+  },
+  {
+   "n": 6,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 95:1",
+   "url": "https://quran.com/95:1/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 12:47 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:47",
+   "url": "https://quran.com/12/47"
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «مَثَلُ الْمُؤْمِنِ كَمَثَلِ الْخَامَةِ مِنَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5644 (sunnah.com); Book 75, Hadith 4",
+   "url": "https://sunnah.com/bukhari:5644",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:47",
+   "url": "https://quran.com/12:47/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 34:15 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Saba 34:15",
+   "url": "https://quran.com/34/15"
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 18:39",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Kahf 18:39",
+   "url": "https://quran.com/18/39",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 12,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 34:15",
+   "url": "https://quran.com/34:15/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 13,
+   "verifies": "Qur'an 87:4–5 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'laa 87:4–5",
+   "url": "https://quran.com/87/4-5"
+  },
+  {
+   "n": 14,
+   "verifies": "Hadith «مَا بَعَثَ اللَّهُ نَبِيًّا إِلاَّ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 2262 (sunnah.com); Book 37, Hadith 3",
+   "url": "https://sunnah.com/bukhari:2262",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 15,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 87:4",
+   "url": "https://quran.com/87:4/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 51:47 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Adh-Dhaariyat 51:47",
+   "url": "https://quran.com/51/47"
+  },
+  {
+   "n": 17,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 51:47",
+   "url": "https://quran.com/51:47/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 18,
+   "verifies": "Qur'an 24:45 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Noor 24:45",
+   "url": "https://quran.com/24/45"
+  },
+  {
+   "n": 19,
+   "verifies": "Hadith «اتَّقُوا اللَّهَ فِي هَذِهِ الْبَهَائِمِ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 2548 (sunnah.com); Book 15, Hadith 72",
+   "url": "https://sunnah.com/abudawud:2548",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 20,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 24:45",
+   "url": "https://quran.com/24:45/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 21,
+   "verifies": "Qur'an 23:18 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Muminoon 23:18",
+   "url": "https://quran.com/23/18"
+  },
+  {
+   "n": 22,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 23:18",
+   "url": "https://quran.com/23:18/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 7:58 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:58",
+   "url": "https://quran.com/7/58"
+  },
+  {
+   "n": 24,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 7:58",
+   "url": "https://quran.com/7:58/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

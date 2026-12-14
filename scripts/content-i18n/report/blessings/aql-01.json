@@ -1,0 +1,20 @@
+[
+ {
+  "id": "blessing_019",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3502), with «our minds» added; AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_019",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "The app's wording was not found in the Ihya'; only a similar saying of al-Ghazali."
+ },
+ {
+  "id": "blessing_021",
+  "field": "quran",
+  "issue": "reference",
+  "note": "cites 55:1, quotes 55:1-4"
+ }
+]

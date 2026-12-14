@@ -1,0 +1,1025 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/aql-03",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_364": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Lifelong Learning",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Lifelong learning",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To keep learning however old you grow, so your mind stays alive, and you gain more understanding every day.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says to His Prophet: “and say, \"My Lord, increase me in knowledge.\"” He commanded him to ask for more knowledge, for knowledge is good, and more good is to be sought. And whoever takes a path seeking knowledge, Allah makes easy for him by it a path to Paradise. Reflect that seeking knowledge is worship that no age limits.",
+    "translation": "AI",
+    "cite": [
+     1
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for knowledge. O Allah, increase us in beneficial knowledge and righteous deeds.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what knowledge do you want to start learning now?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember something you learned this week.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your learning stopping at a certain age… nothing new, no understanding, no growth.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A mind that withers… and days that repeat with nothing added.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and say, My Lord, increase me in knowledge; Allah did not command His Prophet to ask for more of anything except knowledge.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for everything I have learned.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So high [above all] is Allah, the Sovereign, the Truth. And, [O Muhammad], do not hasten with [recitation of] the Qur'an before its revelation is completed to you, and say, \"My Lord, increase me in knowledge.\"",
+    "ref": "Taa-Haa 20:114",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "he who treads the path in search of knowledge, Allah would make that path easy, leading to Paradise for him",
+    "source": "Sahih Muslim 2699a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     2
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "My Lord, increase me in knowledge.\"",
+    "ref": "Taa-Haa 20:114",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah the Exalted commanded him to ask Him for more knowledge, for knowledge is good, and more good is to be sought. It is from Allah, and the way to it is effort, eagerness for knowledge, asking Allah, seeking His help, and needing Him at all times.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     3
+    ]
+   }
+  },
+  "blessing_365": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Shrewdness",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Shrewdness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To understand what lies behind words, and learn from experience, so you are not deceived twice.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.” Wisdom is beneficial knowledge and righteous action, and putting things in their places. And the believer is not stung from the same hole twice. Reflect that every experience you have been through is a lesson that makes you more shrewd.",
+    "translation": "AI",
+    "cite": [
+     4
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for what You have given us. O Allah, give us wisdom, and make us among the people of understanding.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what lesson did you learn from a hard experience, whose mistake you will not repeat?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a situation where you noticed something before it happened.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine being deceived every time… not learning from your mistake, and not understanding what is intended for you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Losses that repeat… and trust that is exploited.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: He gives wisdom to whom He wills, and whoever has been given wisdom has been given much good.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for wisdom and shrewdness.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "He gives wisdom to whom He wills, and whoever has been given wisdom has certainly been given much good. And none will remember except those of understanding.",
+    "ref": "Al-Baqara 2:269",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     4
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"A believer is not stung twice (by something) out of one and the same hole.\"",
+    "source": "Sahih al-Bukhari 6133",
+    "translation": "Muhsin Khan",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "It is beneficial knowledge, righteous action, and knowing the secrets and wisdoms of the laws.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     6
+    ]
+   }
+  },
+  "blessing_366": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Dialogue",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Dialogue",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A calm conversation in which you exchange views, so you understand the other and they understand you, and you grow closer.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.” Even in disagreement, Allah commanded what is best. And whoever leaves arguing even when he is right has a house on the outskirts of Paradise. Reflect that good dialogue is not winning, but understanding and being understood.",
+    "translation": "AI",
+    "cite": [
+     7
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the good word. O Allah, bring our hearts together, and grant us good dialogue.",
+    "translation": "AI",
+    "note": "Echoes a prophetic dua (Sunan Abi Dawud 969); AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who do you need a calm conversation with? And how will you begin it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a calm conversation that ended in understanding and affection.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no dialogue between people… every disagreement ending in shouting or cutting off.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hearts drifting apart… and misunderstanding that is never mended.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the good word.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Invite to the way of your Lord with wisdom and good instruction, and argue with them in a way that is best. Indeed, your Lord is most knowing of who has strayed from His way, and He is most knowing of who is [rightly] guided.",
+    "ref": "An-Nahl 16:125",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated AbuUmamah: The Prophet (ﷺ) said: I guarantee a house in the surroundings of Paradise for a man who avoids quarrelling even if he were in the right, a house in the middle of Paradise for a man who avoids lying even if he were joking, and a house in the upper part of Paradise for a man who made his character good.",
+    "source": "Sunan Abi Dawud 4800",
+    "translation": "Ahmad Hasan",
+    "cite": [
+     8
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And part of wisdom is calling with knowledge, not ignorance; beginning with the most important then the next; with what is closest to minds and understanding, and most fully accepted; and with gentleness and softness.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     9
+    ]
+   }
+  },
+  "blessing_367": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Insight",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Insight",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A light in the heart by which you see truth as truth and falsehood as falsehood, and walk your path with certainty.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Say, \"This is my way; I invite to Allah with insight, I and those who follow me.” Insight is knowledge and certainty without doubt. It is a light in the heart as sight is a light in the eye. Reflect that insight is sought through knowledge and God-consciousness, and that it is greater than sight.",
+    "translation": "AI",
+    "cite": [
+     10
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for guidance. O Allah, show us the truth as truth, and grant us following it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: in what matter do you need insight right now?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the calm of knowing your path.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living in constant confusion… not telling truth from falsehood, not knowing where you are going.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Hesitant steps… and a heart that does not settle.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: say, this is my way; I invite to Allah with insight, I and those who follow me.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has put me upon insight.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, \"This is my way; I invite to Allah with insight, I and those who follow me. And exalted is Allah; and I am not of those who associate others with Him.\"",
+    "ref": "Yusuf 12:108",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Upon knowledge and certainty, without doubt, hesitation or uncertainty.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     11
+    ]
+   }
+  },
+  "blessing_368": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Planning",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Planning",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To think about your tomorrow, prepare for it, and save from your times of ease for your times of hardship.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Joseph, peace be upon him, said: \"You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat. He planned for the years of drought in the years of plenty. And the Prophet ﷺ said to one who asked him: tie it and rely on Allah. Reflect that planning does not contradict reliance on Allah, but is part of it.",
+    "translation": "AI",
+    "cite": [
+     12
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for good management. O Allah, suffice us in what concerns us, and bless us in our planning.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you need to prepare for in the coming months?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and bring to mind the feeling of calm when you are ready for what is coming.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living day by day… no preparation, no saving, no thought for tomorrow.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Surprises that shake you… and crises that find you unprepared.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: you will plant for seven years consecutively, and what you harvest leave in its spikes.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for good management.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[Joseph] said, \"You will plant for seven years consecutively; and what you harvest leave in its spikes, except a little from which you will eat.",
+    "ref": "Yusuf 12:47",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Anas bin Malik narrated that a man said: \"O Messenger of Allah! Shall I tie it and rely(upon Allah), or leave it loose and rely(upon Allah)?\" He said: \"Tie it and rely(upon Allah).\" Other chains report similar narrations.",
+    "source": "Jami' at-Tirmidhi 2517",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And what they prepare by way of management in the years of plenty, for the years of drought.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     14
+    ]
+   }
+  },
+  "blessing_369": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Discovery",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Discovery",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To travel and look, and discover what you did not know, so you grow in wonder at Allah's creation.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Say, [O Muhammad], \"Travel through the land and observe how He began creation.” A call to travel, look and discover. Every new discovery reveals to you something of the Creator's greatness you did not know. Reflect that the curiosity that drives you to knowledge is a blessing that leads you to Allah.",
+    "translation": "AI",
+    "cite": [
+     15
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the wonders of Your creation. O Allah, increase us through them in knowing You and nearness to You.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you wish to discover or visit?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember a place you visited for the first time that amazed you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine staying in one place all your life… seeing nothing new, not knowing what lies beyond the horizon.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Suppressed curiosity… and a world you do not know.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: say, travel through the land and observe how He began creation.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for the wonders of His creation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Say, [O Muhammad], \"Travel through the land and observe how He began creation. Then Allah will produce the final creation. Indeed Allah, over all things, is competent.\"",
+    "ref": "Al-Ankaboot 29:20",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     15
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "For you will find nations of humans and animals that keep coming into being bit by bit, and you will find plants and trees, how they come about time after time, and you will find clouds, winds and the like continually renewing.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     16
+    ]
+   }
+  },
+  "blessing_370": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Teaching Others",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Teaching",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To pass on what you know to others, so they learn and act, and your reward lasts as long as your knowledge lasts.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: \"Be pious scholars of the Lord because of what you have taught of the Scripture and because of what you have studied.\" The scholar of the Lord is one who teaches people and nurtures them. And the best of you is the one who learns the Qur'an and teaches it. Reflect that what you teach others becomes firm in you, and its reward remains after you.",
+    "translation": "AI",
+    "cite": [
+     17
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for knowledge. O Allah, make us among those who learn and teach, and make our knowledge an ongoing charity.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what can you teach someone else this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember someone you taught something, and saw its effect on them.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine knowing and being unable to teach… knowledge locked in your chest, dying with you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Knowledge without effect… and generations starting where you started.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: but rather be pious scholars of the Lord because of what you have taught of the Scripture and because of what you have studied.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has made me of benefit to others.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "It is not for a human [prophet] that Allah should give him the Scripture and authority and prophethood and then he would say to the people, \"Be servants to me rather than Allah,\" but [instead, he would say], \"Be pious scholars of the Lord because of what you have taught of the Scripture and because of what you have studied.\"",
+    "ref": "Aal-i-Imraan 3:79",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     17
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated `Uthman: The Prophet (ﷺ) said, \"The best among you (Muslims) are those who learn the Qur'an and teach it.\"",
+    "source": "Sahih al-Bukhari 5027",
+    "translation": "Muhsin Khan",
+    "cite": [
+     18
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Scholars of the Lord, meaning: learned, wise, forbearing scholars who teach people and nurture them.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     19
+    ]
+   }
+  },
+  "blessing_371": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Constructive Criticism",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Constructive criticism",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A sincere brother who gently points out your mistake, so you fix it before it grows.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.” Advising one another to truth is a condition for being saved from loss. And religion is sincere advice. Reflect that whoever advises you gently loves you, and that accepting advice is strength, not weakness.",
+    "translation": "AI",
+    "cite": [
+     20
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for those who give sincere advice. O Allah, make us among those who accept advice, and advise in the best way.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what advice have you received that you need to act on?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and remember sincere advice that changed something in you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine no one advising you… you make mistakes and do not know, and the mistake grows and no one points it out.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Faults piling up… and those around you flattering you.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: and advised each other to truth and advised each other to patience; giving advice is a quality of those who are saved.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for those who advise me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+    "ref": "Al-Asr 103:3",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     20
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "It is narrated on the authority of Tamim ad-Dari that the Prophet (ﷺ) said: \"The Religion is sincerity.\" We said, \"To whom?\" He said \"To Allah, to His Book, To His Messenger, and to the leaders of the Muslims and their masses.\"",
+    "source": "Sahih Muslim 55a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     21
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "And advising one another to the truth, which is faith and righteous action; that is, they urge it upon one another, encourage it, and make it desirable.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     22
+    ]
+   }
+  },
+  "blessing_372": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Pondering the Qur'an",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Pondering",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To pause at a verse and reflect on it, so it opens to you a meaning you had not seen before.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah says: “[This is] a blessed Book which We have revealed to you, [O Muhammad], that they might reflect upon its verses and that those of understanding would be reminded.” The wisdom of sending it down is that it be pondered. And the Prophet ﷺ used to recite slowly; when he passed a verse of glorification he glorified Allah, and when he passed a request he asked. Reflect that these moments you spend here are a kind of pondering.",
+    "translation": "AI",
+    "cite": [
+     23
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for the Qur'an. O Allah, make it the spring of our hearts, and grant us pondering it.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which verse do you want to ponder this week?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and recite inwardly, slowly, a verse you love, word by word.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine reading the Qur'an without understanding… words passing by, and the heart not moved.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Recitation without effect… and a great Book whose treasures you never reach.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: a blessed Book which We have revealed to you, that they might reflect upon its verses.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah for a Book I ponder.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "[This is] a blessed Book which We have revealed to you, [O Muhammad], that they might reflect upon its verses and that those of understanding would be reminded.",
+    "ref": "Saad 38:29",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     23
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "recited leisurely. And when he recited the verses which referred to the Glory of Allah, he glorified (by saying Subhan Allah-Glory to my Lord the Great), and when he recited the verses which tell (how the Lord) is to be begged, he (the Holy Prophet) would then beg (from Him), and when he recited the verses dealing with protection from the Lord, he sought (His) protection",
+    "source": "Sahih Muslim 772",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "For by pondering it, reflecting on its meanings and returning to them again and again, its blessing and good are attained.",
+    "attribution": "al-Sa'di, Taysir al-Karim al-Rahman",
+    "paraphrase": false,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     25
+    ]
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 20:114 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Taa-Haa 20:114",
+   "url": "https://quran.com/20/114"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith «وَمَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2699a (sunnah.com); Book 48, Hadith 48",
+   "url": "https://sunnah.com/muslim:2699a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 3,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 20:114",
+   "url": "https://quran.com/20:114/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 4,
+   "verifies": "Qur'an 2:269 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:269",
+   "url": "https://quran.com/2/269"
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith «لاَ يُلْدَغُ الْمُؤْمِنُ مِنْ جُحْرٍ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 6133 (sunnah.com); Book 78, Hadith 160",
+   "url": "https://sunnah.com/bukhari:6133",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 6,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 2:269",
+   "url": "https://quran.com/2:269/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 16:125 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "An-Nahl 16:125",
+   "url": "https://quran.com/16/125"
+  },
+  {
+   "n": 8,
+   "verifies": "Hadith «أَنَا زَعِيمٌ بِبَيْتٍ فِي رَبَضِ…»",
+   "book": "Sunan Abi Dawud",
+   "ref": "no. 4800 (sunnah.com); Book 43, Hadith 28",
+   "url": "https://sunnah.com/abudawud:4800",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Ahmad Hasan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 9,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 16:125",
+   "url": "https://quran.com/16:125/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 10,
+   "verifies": "Qur'an 12:108 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:108",
+   "url": "https://quran.com/12/108"
+  },
+  {
+   "n": 11,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:108",
+   "url": "https://quran.com/12:108/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 12:47 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Yusuf 12:47",
+   "url": "https://quran.com/12/47"
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith «يَا رَسُولَ اللَّهِ أَعْقِلُهَا وَأَتَوَكَّلُ…»",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2517 (sunnah.com); Book 37, Hadith 103",
+   "url": "https://sunnah.com/tirmidhi:2517",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English as published on sunnah.com, copied from the mirror; the translator is not named in the data and must be confirmed."
+  },
+  {
+   "n": 14,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 12:47",
+   "url": "https://quran.com/12:47/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 29:20 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Ankaboot 29:20",
+   "url": "https://quran.com/29/20"
+  },
+  {
+   "n": 16,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 29:20",
+   "url": "https://quran.com/29:20/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 17,
+   "verifies": "Qur'an 3:79 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:79",
+   "url": "https://quran.com/3/79"
+  },
+  {
+   "n": 18,
+   "verifies": "Hadith «خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 5027 (sunnah.com); Book 66, Hadith 49",
+   "url": "https://sunnah.com/bukhari:5027",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 19,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 3:79",
+   "url": "https://quran.com/3:79/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 20,
+   "verifies": "Qur'an 103:3 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Asr 103:3",
+   "url": "https://quran.com/103/3"
+  },
+  {
+   "n": 21,
+   "verifies": "Hadith «الدِّينُ النَّصِيحَةُ قُلْنَا لِمَنْ قَالَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 55a (sunnah.com); Book 1, Hadith 103",
+   "url": "https://sunnah.com/muslim:55a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 22,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 103:3",
+   "url": "https://quran.com/103:3/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  },
+  {
+   "n": 23,
+   "verifies": "Qur'an 38:29 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Saad 38:29",
+   "url": "https://quran.com/38/29"
+  },
+  {
+   "n": 24,
+   "verifies": "Hadith «يَقْرَأُ مُتَرَسِّلاً إِذَا مَرَّ بِآيَةٍ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 772 (sunnah.com); Book 6, Hadith 242",
+   "url": "https://sunnah.com/muslim:772",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 25,
+   "verifies": "al-Sa'di's words",
+   "book": "Tafsir al-Sa'di (Taysir al-Karim al-Rahman)",
+   "ref": "on 38:29",
+   "url": "https://quran.com/38:29/tafsirs/ar-tafseer-al-saddi",
+   "note": "Arabic found word for word in the tafsir text (spa5k/tafsir_api copy). A published English translation of this tafsir exists but was not available here."
+  }
+ ]
+}

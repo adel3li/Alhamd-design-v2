@@ -1,0 +1,1197 @@
+{
+ "schemaVersion": 1,
+ "section": "blessings/din-01",
+ "lang": "en",
+ "status": "draft",
+ "reviewedBy": "",
+ "reviewDate": null,
+ "translatedAt": "2026-12-01",
+ "blessings": {
+  "blessing_004": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Prophet Muhammad ﷺ",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The Prophet ﷺ",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Without him ﷺ you would not know how to pray… or how to live… or how to die.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said “confer [great] favor”. In the language of the Arabs, a favor of this kind is the greatest gift, one that can never be repaid. His mission was not a blessing for one generation only, but for every believer until the Day of Judgement. Every prostration you make, every word of remembrance you say, every good manner you practise reached you from one man whose face was wounded and who was harmed for Allah’s sake so that this light could reach you, while he prayed: “O Allah! Forgive my nation, for they have no knowledge.”",
+    "translation": "AI",
+    "cite": [
+     1,
+     2
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim, and reward him on our behalf with the best reward You have given any prophet for his nation.",
+    "translation": "AI",
+    "note": "The first half is the prophetic salat Ibrahimiyya, shortened; the second half is our own. AI translation of an adapted dua; check against a published translation."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one Sunnah in your day that reached you from him ﷺ… how does it feel to imagine it travelling to you across the centuries?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and send blessings on the Prophet ﷺ once, with a present heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine history without his mission ﷺ… the age of ignorance left as it was, and people worshipping a stone that cannot hear.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You would not know how to make wudu… or what to say when morning comes… and there would be no Sunnah to walk by in matters small and great.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… he ﷺ delivered the message in full, and left you on a clear white path whose night is like its day.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who blessed us with Muhammad ﷺ… O Allah, send prayers, peace and blessings upon him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Certainly did Allah confer [great] favor upon the believers when He sent among them a Messenger from themselves, reciting to them His verses and purifying them and teaching them the Book and wisdom",
+    "ref": "Aal-i-Imraan 3:164",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     1
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Anas: The Prophet (ﷺ) said \"None of you will have faith till he loves me more than his father, his children and all mankind.\"",
+    "source": "Sahih al-Bukhari 15",
+    "translation": "Muhsin Khan",
+    "cite": [
+     3
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Every good that has reached this nation, in its religion and its worldly life, reached it only through him ﷺ and through the blessing of his message.",
+    "attribution": "Ibn al-Qayyim, Zad al-Ma‘ad (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     4
+    ]
+   }
+  },
+  "blessing_008": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Steadfastness in Faith",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Steadfastness",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "To reach the evening a believer and wake a believer in an age of trials… that alone is an honour.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "The supplication the Prophet ﷺ made most often, though he was protected from sin, was: “O Changer of the Hearts! Strengthen my heart upon Your Religion.” If this was what he asked for ﷺ, what of our hearts, in an age when trials reach a person in his bed through a screen in his palm? Every morning you wake a Muslim, and every prayer you still stand for, is firmness given by Allah. Had you been left to yourself for a single hour, it would have collapsed.",
+    "translation": "AI",
+    "cite": [
+     5
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "“Our Lord, let not our hearts deviate after You have guided us and grant us from Yourself mercy. Indeed, You are the Bestower.”",
+    "translation": "AI",
+    "cite": [
+     6
+    ]
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what keeps you firm when you are weak? And where does your help come from?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and place your hand on your heart for a moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your faith beginning to melt away… each day you grow slacker in obedience, and some sin feels lighter.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Until one day you wake and prayer feels heavy, the Qur’an lies untouched, and the heart feels no pain over any of it.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… today you pray, you remember Allah, and you fear for your faith. That fear itself is a sign that your heart is alive.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who has kept us firm. O Turner of hearts, keep our hearts firm upon Your religion.",
+     "translation": "AI",
+     "note": "Adapted (plural) from the prophetic dua «يا مقلب القلوب ثبت قلبي على دينك»; AI translation of an adapted dua."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "Allah keeps firm those who believe, with the firm word, in worldly life and in the Hereafter.",
+    "ref": "Ibrahim 14:27",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     7
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "'Anas narrated: \"The Messenger of Allah (s.a.w) would often say: Ya Muqallibal-qulub, thabbit qalbi 'ala dinik('O Changer of the Hearts! Strengthen my heart upon Your Religion.)' So I said: 'O Prophet of Allah! We believe in you and what you have come with, but do you fear for us?' He said: 'Yes. Indeed the hearts are between two Fingers of Allah's Fingers, He changes them as He wills.'\"",
+    "source": "Jami' at-Tirmidhi 2140",
+    "translation": "sunnah.com (translator to confirm)",
+    "cite": [
+     5
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Hearts are between two of the fingers of the Most Merciful, and He turns them as He wills. Whoever Allah keeps firm is kept firm by His grace, not by the strength of his own heart.",
+    "attribution": "Ibn Rajab, Jami‘ al-‘Ulum wa al-Hikam (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     8
+    ]
+   }
+  },
+  "blessing_010": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Being Covered",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Being covered",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Allah knows things about you that, if the closest person to you knew them, would change the way they look at you… and still He covered you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "People love you for what they see of you… and Allah covers you while knowing what they do not. The love you find in people’s eyes is not because you are perfect, but because Allah has covered you. Whoever knows this blessing feels too shy to challenge the One who covers him by sinning, and too shy to expose someone else while he himself is immersed in Allah’s covering.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, cover our faults and calm our fears, and guard us from in front of us and from behind us.",
+    "translation": "AI",
+    "note": "Adapted (plural, shortened) from a prophetic morning and evening dua (Sunan Abi Dawud 5074; also Sunan Ibn Majah 3871); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what does it mean to you that Allah knows everything about you… and still covers you and provides for you?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… this moment is between you and Allah alone.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine every mistake you ever hid became known… read by your family, your friends and everyone you meet.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You could not look anyone in the eye… the dignity you built over years, gone in a moment.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… Allah has known all of this about you from the start, and knowing it… He covered you, and made your name beautiful among people.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, the One who covers, who loves to cover… O Allah, cover us above the earth, beneath the earth, and on the Day we are brought before You.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "O children of Adam, We have bestowed upon you clothing to conceal your private parts and as adornment. But the clothing of righteousness - that is best.",
+    "ref": "Al-A'raaf 7:26",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     9
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported Allah's Apostle (ﷺ) as saying: The servant (whose fault) Allah conceals in this world, Allah would also conceal (his faults) on the Day of Resurrection.",
+    "source": "Sahih Muslim 2590a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     10
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "If you could see one another’s secrets, you would not even bury one another. People only live alongside each other because Allah covers them.",
+    "attribution": "Reported from the early generations (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_011": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Fitrah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The fitrah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Inside you is a compass Allah placed before you learned a single letter… it always points to Him.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Notice that however much a person denies with his tongue, his fitrah gives him away in hardship: when the waves surround someone at sea, he calls on no one but Allah. This inner compass is a blessing that comes before all learning. Allah placed it in you on the day He asked \"Am I not your Lord?\" They said, \"Yes, we have testified.\" Every calm you find in obedience is the voice of the fitrah saying: this is home.",
+    "translation": "AI",
+    "cite": [
+     11
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, as You created our hearts knowing You, protect them from everything that would erase that, and bring them to life with Your light.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did you feel your heart return to Allah by itself, without thinking?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Take a breath… and listen to your inner self for a little while.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a heart that never longs for Allah… it hears His name and does not stir, and hears the Qur’an like any other sound.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "In its moments of greatest fear, it finds no one inside to call out to… a complete emptiness where longing should be.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… your longing for Allah when life is tight, your rest when you prostrate: this fitrah is alive in you, and working.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who made my heart know Him by nature, and did not make me one whose fitrah was erased.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So direct your face toward the religion, inclining to truth. [Adhere to] the fitrah of Allah upon which He has created [all] people. No change should there be in the creation of Allah.",
+    "ref": "Ar-Room 30:30",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     12
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Every child is born with a true faith (i.e. to worship none but Allah Alone)",
+    "source": "Sahih al-Bukhari 1358",
+    "translation": "Muhsin Khan",
+    "cite": [
+     13
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "In the heart there is an inborn knowledge of its Creator. When a person is alone with himself in hardship, his fitrah cries out to Allah before he has time to think.",
+    "attribution": "Ibn Taymiyya, Dar’ Ta‘arud al-‘Aql wa al-Naql (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     14
+    ]
+   }
+  },
+  "blessing_012": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Ramadan",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Ramadan",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A whole month in which the gates are opened and the devils are chained… a guest who comes to take you by the hand.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Reflect that some people fasted last Ramadan with you and now lie beneath the earth, wishing for a single rak‘ah. Every Ramadan you reach is an extension of opportunity from Allah, and a new offer: complete forgiveness, a night better than a thousand months, and the gate of al-Rayyan calling those who fast. Whoever reaches it has been given great capital… what matters is what he does with it.",
+    "translation": "AI"
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, bless us in what remains of our lives, let us reach the seasons of good while we are at our best, and “accept [this] from us. Indeed You are the Hearing, the Knowing.”",
+    "translation": "AI",
+    "cite": [
+     15
+    ],
+    "note": "Ends with Abraham and Ishmael's words from Qur'an 2:127 in Saheeh International; the rest is AI translation of our own wording."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: one memory from Ramadan you hope Allah will make a witness for you on the Day of Resurrection.",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and bring to mind the last Ramadan you lived.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine Ramadan would never come again… it is over in your life, and you will never again hear its cannon or its tarawih.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "No Night of Decree to reach… no season of forgiveness to wipe out the past… and the whole year has become the same.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… how many Ramadans has Allah let you reach? And how many of your loved ones fasted with you one year and did not live to see the next?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who let us reach Ramadan… O Allah, let us reach the next Ramadan while we are doing our best deeds.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The month of Ramadhan [is that] in which was revealed the Qur'an, a guidance for the people and clear proofs of guidance and criterion.",
+    "ref": "Al-Baqara 2:185",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     16
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Whoever observes fasts during the month of Ramadan out of sincere faith, and hoping to attain Allah's rewards, then all his past sins will be forgiven.\"",
+    "source": "Sahih al-Bukhari 38",
+    "translation": "Muhsin Khan",
+    "cite": [
+     17
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "How could a servant not be given glad tidings of a time in which the gates of Paradise are opened and the gates of the Fire are closed? Only the truly deprived are deprived of its good.",
+    "attribution": "Ibn Rajab, Lata’if al-Ma‘arif (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     18
+    ]
+   }
+  },
+  "blessing_040": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Promised Paradise",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Paradise",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A promise waiting for you at the end of the road… a home with what no eye has seen and no ear has heard.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Reflect that the promise of Paradise itself, even before entering it, is a blessing you live by today: it gives meaning to your patience, value to your tears, and an end to the oppressor’s wrong. “And no soul knows what has been hidden for them”: Allah hid it even from the imagination, because your imagination cannot hold it. And the verse says “of comfort for eyes”, and comfort for the eyes is the utmost a soul can rest in. So every praise you write in this app, and every blessing you feel… is a step on a road whose end is being told: enter it in peace and safety.",
+    "translation": "AI",
+    "cite": [
+     19
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, we ask You for Paradise and for every word or deed that brings us closer to it, and we seek refuge in You from the Fire and from every word or deed that brings us closer to it.",
+    "translation": "AI",
+    "note": "Adapted (plural) from a prophetic dua (Sunan Ibn Majah 3846); AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: what do you long for most in Paradise? And why?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Be calm… and let your heart rise a little above today’s worries.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine a life with no promise of Paradise… you tire, you are patient, you are wronged… and then nothing. Everything ends at the grave.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "The patience of the patient bears no fruit… the tears of the oppressed go unaccounted for… and every prostration and every fasting hunger disappears into the void.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then come back… the appointment stands: a home whose delights Allah has hidden even from the imagination, where loved ones meet again, and above all of that: looking upon His Noble Face.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who promised us Paradise… O Allah, we ask You for Paradise and for every word and deed that brings us closer to it.",
+     "translation": "AI",
+     "note": "The dua is adapted (plural) from a prophetic dua (Sunan Ibn Majah); AI translation of an adapted dua."
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And no soul knows what has been hidden for them of comfort for eyes as reward for what they used to do.",
+    "ref": "As-Sajda 32:17",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     19
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"Allah said, \"I have prepared for My Pious slaves things which have never been seen by an eye, or heard by an ear, or imagined by a human being.\" If you wish, you can recite this Verse from the Holy Qur'an:--\"No soul knows what is kept hidden for them, of joy as a reward for what they used to do.\" (32.17)",
+    "source": "Sahih al-Bukhari 3244",
+    "translation": "Muhsin Khan",
+    "cite": [
+     20
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Whoever knows what he is seeking finds what he gives up for it easy. The merchandise of Allah is precious, and the merchandise of Allah is Paradise.",
+    "attribution": "Ibn al-Qayyim, in meaning, from his words on Paradise (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "cite": [
+     21
+    ]
+   }
+  },
+  "blessing_041": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Guidance",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Guidance",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Guidance does not come from your intelligence or your searching. It is a light Allah cast into your heart; had He willed, He would have left you stumbling in darkness.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “So whoever Allah wants to guide - He expands his breast to [contain] Islam”. Guidance is an opening of the chest, not just information in the mind. How many know the truth and their chests were never opened, and how many simple people had their hearts opened and believed. Guidance was never in your hands; it is a gift that calls for a lifetime of thanks, and that one fears could be taken away.",
+    "translation": "AI",
+    "cite": [
+     22
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for guiding me. O Turner of hearts, keep my heart firm upon Your religion, and do not let my heart deviate after You have guided me.",
+    "translation": "AI",
+    "note": "Combines a prophetic dua with words adapted from Qur'an 3:8; AI translation of an adapted dua."
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did you feel Allah guided you to something you could never have reached on your own?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe gently… and remember that your heart is in Allah’s hands, and He turns it as He wills.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine your chest had been closed to faith… you see the truth and do not see it, and when you are invited to it, your chest tightens.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "A whole life of confusion… not knowing where you came from, where you are going, or why you live.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then reflect: your chest is open to Islam, you find sweetness in prostration and companionship in the Qur’an. Who opened it?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say from your heart: Praise be to Allah, who opened my chest to Islam; I would never have been guided had Allah not guided me.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "So whoever Allah wants to guide - He expands his breast to [contain] Islam; and whoever He wants to misguide - He makes his breast tight and constricted as though he were climbing into the sky. Thus does Allah place defilement upon those who do not believe.",
+    "ref": "Al-An'aam 6:125",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     22
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "O My servants, all of you are astray except for those I have guided, so seek guidance of Me and I shall guide you",
+    "source": "Sahih Muslim 2577a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     23
+    ]
+   },
+   "duaaSourced": {
+    "kind": "quran",
+    "text": "Praise to Allah, who has guided us to this; and we would never have been guided if Allah had not guided us.",
+    "ref": "Al-A'raaf 7:43",
+    "partOfVerse": true,
+    "translation": "Saheeh International",
+    "cite": [
+     24
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A servant’s share of good is in proportion to how well he knows the names of his Lord and how firmly his heart holds to guidance; for hearts are between two of the fingers of the Most Merciful, and He turns them as He wills.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_042": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of the Sunnah",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "The Sunnah",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "That the Prophet’s ﷺ guidance reached you preserved after so many centuries, so that you know how to pray, make dua and live… a blessing that cost you nothing.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “And whatever the Messenger has given you - take; and what he has forbidden you - refrain from.” The Sunnah is not an addition to the religion; it is its explanation. Allah preserved it by bringing forward men who spent their lives telling its authentic from its weak, until it reached you pure. Others long for a single trace of their prophet, and you have an ocean of it in your hands.",
+    "translation": "AI",
+    "cite": [
+     25
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for placing us on the Sunnah of Your Prophet. O Allah, grant us to follow him outwardly and inwardly, and gather us among his company.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: which Sunnah of his ﷺ changed something in your day when you practised it?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Bring your heart here… and remember that you have a clear path in front of you, drawn for you by the best of creation.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine his Sunnah had been lost, as the laws of those before us were lost… you believe in Allah but do not know how He is to be worshipped.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You would not know the form of the prayer, the remembrances of your day, or how to face your worries… a religion without a path.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then look: you open the books of hadith and find the details of his life ﷺ preserved for you, as if you could see him.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who preserved for us the Sunnah of His Prophet, and made us of his nation.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "And what Allah restored to His Messenger from the people of the towns - it is for Allah and for the Messenger and for [his] near relatives and orphans and the [stranded] traveler - so that it will not be a perpetual distribution among the rich from among you. And whatever the Messenger has given you - take; and what he has forbidden you - refrain from. And fear Allah; indeed, Allah is severe in penalty.",
+    "ref": "Al-Hashr 59:7",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     25
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Narrated Abu Huraira: Allah's Messenger (ﷺ) said, \"All my followers will enter Paradise except those who refuse.\" They said, \"O Allah's Messenger (ﷺ)! Who will refuse?\" He said, \"Whoever obeys me will enter Paradise, and whoever disobeys me is the one who refuses (to enter it).\"",
+    "source": "Sahih al-Bukhari 7280",
+    "translation": "Muhsin Khan",
+    "cite": [
+     26
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Allah’s preservation of His Prophet’s Sunnah is part of His preservation of His religion: nothing distorted reaches the nation without someone being raised up to expose it and refute it.",
+    "attribution": "Drawn from the words of the scholars (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_043": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Mosques",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Mosques",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "A house open to you, which you enter whenever the world feels tight and find tranquillity. It asks for no price and no appointment.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day”. Keeping mosques alive is a sign of faith. A mosque is not stones; it is an oasis of safety in the desert of busyness, gathering you with your brothers upon one word every day. Reflect on its worth when you think of a land with no mosque from which the call is raised.",
+    "translation": "AI",
+    "cite": [
+     27
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for giving us houses to take refuge in. O Allah, make our hearts attached to Your mosques, and grant us the sweetness of sitting in them.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: when did you enter the mosque weighed down and leave it light?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Breathe… and imagine yourself standing at the door of one of Allah’s houses.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine there were no mosque on earth to take refuge in… where would you prostrate? Where would you find a congregation that reminds you of Allah?",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You carry your worry alone, with no place to pour out your tears before your Lord, and no adhan to wake your heart.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then remember: a few steps from you is a house of Allah, where His name is raised. You enter it poor and leave it rich.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who gave us houses on earth in which we remember Him.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The mosques of Allah are only to be maintained by those who believe in Allah and the Last Day and establish prayer and give zakah and do not fear except Allah, for it is expected that those will be of the [rightly] guided.",
+    "ref": "At-Tawba 9:18",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     27
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Abu Huraira reported that the Messenger of Allah (ﷺ) said: The parts of land dearest to Allah are its mosques, and the parts most hateful to Allah are markets.",
+    "source": "Sahih Muslim 671",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     28
+    ]
+   },
+   "duaaSourced": {
+    "kind": "hadith",
+    "text": "Abu Usaid reported that the Messenger of Allah (ﷺ) said: When any one of you enters the mosque, he should say:\" O Allah! open for me the doors of Thy mercy\" ; and when he steps out he should say: 'O Allah! I beg of Thee Thy Grace.\" (Imam Muslim said: I heard Yahya saying: I transcribed this hadith from the compilation of Sulaiman b. Bilal.)",
+    "source": "Sahih Muslim 713a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     29
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "Mosques are the most beloved places to Allah, and whoever’s heart is attached to them will be in Allah’s shade on the Day when there is no shade but His.",
+    "attribution": "An allusion to an agreed-upon hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  },
+  "blessing_044": {
+   "title": {
+    "kind": "ours",
+    "text": "The Blessing of Brotherhood in Faith",
+    "translation": "AI"
+   },
+   "shortTitle": {
+    "kind": "ours",
+    "text": "Brotherhood in faith",
+    "translation": "AI"
+   },
+   "openingLine": {
+    "kind": "ours",
+    "text": "Brothers your mother did not bear and you did not choose. Allah brought you together in His love; they rejoice when you rejoice and carry your burdens with you.",
+    "translation": "AI"
+   },
+   "tadabbur": {
+    "kind": "ours",
+    "text": "Allah said: “The believers are but brothers”. He made faith a bond like the bond of blood. And this brotherhood cannot be bought with money: “If you had spent all that is in the earth, you could not have brought their hearts together; but Allah brought them together.” To have someone who loves you for Allah and prays for you in your absence is a blessing whose worth only the lonely know.",
+    "translation": "AI",
+    "cite": [
+     30,
+     31
+    ]
+   },
+   "duaa": {
+    "kind": "ours",
+    "text": "O Allah, all praise is Yours for granting us brothers in Your religion. O Allah, gather us in obedience to You, and keep love for Your sake alive between us.",
+    "translation": "AI"
+   },
+   "journalPrompt": {
+    "kind": "ours",
+    "text": "Write: who is the brother who brought you closer to Allah? And have you thanked Allah for him?",
+    "translation": "AI"
+   },
+   "istisharSteps": [
+    {
+     "kind": "ours",
+     "text": "Bring your heart here… and picture the faces of those you love for Allah’s sake.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Imagine living as a lone believer… no brother to remind you when you forget, and no hand to strengthen you when you are weak.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "You rejoice and find no one to share it, you are tested and find no one to pray for you… a loneliness in faith without a companion.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "Then look around you: brothers bound to you by the word of tawhid, whom you love not for any benefit but for Allah.",
+     "translation": "AI"
+    },
+    {
+     "kind": "ours",
+     "text": "So say: Praise be to Allah, who joined our hearts together and made us brothers in His religion.",
+     "translation": "AI"
+    }
+   ],
+   "quran": {
+    "kind": "quran",
+    "text": "The believers are but brothers, so make settlement between your brothers. And fear Allah that you may receive mercy.",
+    "ref": "Al-Hujuraat 49:10",
+    "partOfVerse": false,
+    "translation": "Saheeh International",
+    "cite": [
+     30
+    ]
+   },
+   "hadith": {
+    "kind": "hadith",
+    "text": "Nu'man b. Bashir reported Allah's Messenger (ﷺ) as saying: The similitude of believers in regard to mutual love, affection, fellow-feeling is that of one body; when any limb of it aches, the whole body aches, because of sleeplessness and fever.",
+    "source": "Sahih Muslim 2586a",
+    "translation": "Abdul Hamid Siddiqui",
+    "cite": [
+     32
+    ]
+   },
+   "scholarQuote": {
+    "kind": "scholar",
+    "text": "A believer to a believer is like a building whose parts support one another, and love for Allah’s sake is among the firmest handholds of faith.",
+    "attribution": "Drawn from explanations of the hadith (paraphrase)",
+    "paraphrase": true,
+    "translation": "AI",
+    "label": "AI translation. Not yet reviewed by a scholar.",
+    "note": "Not attributed to a named scholar, so there is no source to check."
+   }
+  }
+ },
+ "sources": [
+  {
+   "n": 1,
+   "verifies": "Qur'an 3:164 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:164",
+   "url": "https://quran.com/3/164"
+  },
+  {
+   "n": 2,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 3477 (sunnah.com); Book 60, Hadith 144",
+   "url": "https://sunnah.com/bukhari:3477",
+   "note": "English: Muhsin Khan, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 3,
+   "verifies": "Hadith «لا يؤمنُ أحدُكم حتى أكونَ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 15 (sunnah.com); Book 2, Hadith 8",
+   "url": "https://sunnah.com/bukhari:15",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 4,
+   "verifies": "Ibn al-Qayyim's words",
+   "book": "Ibn al-Qayyim, Zad al-Ma'ad",
+   "ref": "1/364",
+   "url": "https://qaf.ai/passages/bcda41c7-2d15-5ee6-b7fb-eb887356d7a8",
+   "note": "Found on Qaf in the book named by the app."
+  },
+  {
+   "n": 5,
+   "verifies": "Hadith wording quoted in our text",
+   "book": "Jami' at-Tirmidhi",
+   "ref": "no. 2140 (sunnah.com); Book 32, Hadith 8",
+   "url": "https://sunnah.com/tirmidhi:2140",
+   "note": "English as published on sunnah.com; translator to confirm, copied from AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)."
+  },
+  {
+   "n": 6,
+   "verifies": "Qur'an 3:8 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Aal-i-Imraan 3:8",
+   "url": "https://quran.com/3/8"
+  },
+  {
+   "n": 7,
+   "verifies": "Qur'an 14:27",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ibrahim 14:27",
+   "url": "https://quran.com/14/27",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 8,
+   "verifies": "Ibn Rajab's meaning (first part)",
+   "book": "Ibn Rajab, Jami' al-'Ulum wa al-Hikam, as quoted by al-Ethiopi",
+   "ref": "al-Bahr al-Muhit al-Thajjaj 41/358",
+   "url": "https://qaf.ai/passages/a9b17788-bbab-5622-bb58-684d9c2249d4",
+   "note": "Ibn Rajab's discussion of «القلوب بين إصبعين من أصابع الرحمن» is found on Qaf. The closing line «فمن ثبته الله فبفضله لا بقوة قلبه» is the app's own summary."
+  },
+  {
+   "n": 9,
+   "verifies": "Qur'an 7:26",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:26",
+   "url": "https://quran.com/7/26",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 10,
+   "verifies": "Hadith «لا يسترُ اللهُ على عبدٍ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2590a (sunnah.com); Book 45, Hadith 92",
+   "url": "https://sunnah.com/muslim:2590a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 11,
+   "verifies": "Qur'an 7:172 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:172",
+   "url": "https://quran.com/7/172"
+  },
+  {
+   "n": 12,
+   "verifies": "Qur'an 30:30",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Ar-Room 30:30",
+   "url": "https://quran.com/30/30",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 13,
+   "verifies": "Hadith «ما من مولودٍ إلا يولَدُ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 1358 (sunnah.com); Book 23, Hadith 111",
+   "url": "https://sunnah.com/bukhari:1358",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 14,
+   "verifies": "Ibn Taymiyya's meaning",
+   "book": "Ibn Taymiyya, Dar' Ta'arud al-'Aql wa al-Naql, as quoted in al-Mawsu'a al-'Aqadiyya",
+   "ref": "2/24",
+   "url": "https://qaf.ai/passages/386d4d1e-5658-5708-9f89-b12ce76ee59a",
+   "note": "The meaning (knowledge of the Creator is innate; people turn to Him in distress) is found on Qaf."
+  },
+  {
+   "n": 15,
+   "verifies": "Qur'an 2:127 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:127",
+   "url": "https://quran.com/2/127"
+  },
+  {
+   "n": 16,
+   "verifies": "Qur'an 2:185",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Baqara 2:185",
+   "url": "https://quran.com/2/185",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 17,
+   "verifies": "Hadith «من صام رمضانَ إيمانًا واحتسابًا…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 38 (sunnah.com); Book 2, Hadith 31",
+   "url": "https://sunnah.com/bukhari:38",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 18,
+   "verifies": "Ibn Rajab's words",
+   "book": "Ibn Rajab, Lata'if al-Ma'arif",
+   "ref": "Quoted passage",
+   "url": "https://qaf.ai/passages/d2b0c9c1-a40f-5e3b-ab8c-ffa252e32625",
+   "note": "Found on Qaf. The words «يحرم خيره محروم» come from the hadith."
+  },
+  {
+   "n": 19,
+   "verifies": "Qur'an 32:17 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "As-Sajda 32:17",
+   "url": "https://quran.com/32/17"
+  },
+  {
+   "n": 20,
+   "verifies": "Hadith «قال اللهُ: أعددتُ لعبادي الصالحين…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 3244 (sunnah.com); Book 59, Hadith 55",
+   "url": "https://sunnah.com/bukhari:3244",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 21,
+   "verifies": "The second part",
+   "book": "Related passage (al-Muqaddim)",
+   "ref": "Silsilat 'Uluw al-Himma 1/15",
+   "url": "https://qaf.ai/passages/25518d4d-8d74-5c3c-9cad-0b9ac79a4247",
+   "note": "«سلعة الله غالية… سلعة الله الجنة» is a hadith (Tirmidhi). «من عرف ما يطلب هان عليه ما يبذل» was not found on Qaf."
+  },
+  {
+   "n": 22,
+   "verifies": "Qur'an 6:125 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-An'aam 6:125",
+   "url": "https://quran.com/6/125"
+  },
+  {
+   "n": 23,
+   "verifies": "Hadith «يَا عِبَادِي كُلُّكُمْ ضَالٌّ إِلاَّ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2577a (sunnah.com); Book 45, Hadith 70",
+   "url": "https://sunnah.com/muslim:2577a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 24,
+   "verifies": "Qur'an 7:43",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-A'raaf 7:43",
+   "url": "https://quran.com/7/43",
+   "note": "Arabic checked word for word against the Tanzil Qur'an text."
+  },
+  {
+   "n": 25,
+   "verifies": "Qur'an 59:7 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hashr 59:7",
+   "url": "https://quran.com/59/7"
+  },
+  {
+   "n": 26,
+   "verifies": "Hadith «كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ، إِلاَّ…»",
+   "book": "Sahih al-Bukhari",
+   "ref": "no. 7280 (sunnah.com); Book 96, Hadith 12",
+   "url": "https://sunnah.com/bukhari:7280",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Muhsin Khan, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 27,
+   "verifies": "Qur'an 9:18 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "At-Tawba 9:18",
+   "url": "https://quran.com/9/18"
+  },
+  {
+   "n": 28,
+   "verifies": "Hadith «أَحَبُّ الْبِلاَدِ إِلَى اللَّهِ مَسَاجِدُهَا…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 671 (sunnah.com); Book 5, Hadith 361",
+   "url": "https://sunnah.com/muslim:671",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 29,
+   "verifies": "Hadith «اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 713a (sunnah.com); Book 6, Hadith 82",
+   "url": "https://sunnah.com/muslim:713a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  },
+  {
+   "n": 30,
+   "verifies": "Qur'an 49:10 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Hujuraat 49:10",
+   "url": "https://quran.com/49/10"
+  },
+  {
+   "n": 31,
+   "verifies": "Qur'an 8:63 (quoted in our text)",
+   "book": "Saheeh International; Arabic from the Tanzil text",
+   "ref": "Al-Anfaal 8:63",
+   "url": "https://quran.com/8/63"
+  },
+  {
+   "n": 32,
+   "verifies": "Hadith «مَثَلُ الْمُؤْمِنِينَ فِي تَوَادِّهِمْ وَتَرَاحُمِهِمْ…»",
+   "book": "Sahih Muslim",
+   "ref": "no. 2586a (sunnah.com); Book 45, Hadith 84",
+   "url": "https://sunnah.com/muslim:2586a",
+   "note": "Arabic matched word for word in the sunnah.com text (AhmedBaset/hadith-json v1.2.0 (a copy of sunnah.com)). English: Abdul Hamid Siddiqui, as published on sunnah.com, copied from the mirror; to be checked against sunnah.com."
+  }
+ ]
+}

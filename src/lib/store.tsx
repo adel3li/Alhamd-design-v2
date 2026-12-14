@@ -24,6 +24,7 @@ import {
   devResetEntireJourney,
   JOURNEY_UPDATED_EVENT
 } from './journeyStore';
+import i18n from 'i18next';
 
 export interface JourneyStation {
   id: string;
@@ -703,7 +704,7 @@ export const StoreProvider: React.FC<{ children: ReactNode }> = ({ children }) =
           if (typeof data.settings.fontSize === 'number') setFontSizeState(data.settings.fontSize);
           if (data.settings.notificationTime) setNotificationTimeState(data.settings.notificationTime);
         }
-        return { success: true, message: 'تم استرجاع بياناتك بنجاح.' };
+        return { success: true, message: i18n.t('backup.restored') };
       } else if (data.state || data.userBlessings) {
         // Legacy v1 format migration
         const oldState = data.state || {};
@@ -744,11 +745,11 @@ export const StoreProvider: React.FC<{ children: ReactNode }> = ({ children }) =
           setUserBlessings(mappedBlessings);
         }
 
-        return { success: true, message: 'تم استرجاع النسخة الاحتياطية وترقيتها بنجاح.' };
+        return { success: true, message: i18n.t('backup.restoredUpgraded') };
       }
-      return { success: false, message: 'ملف النسخة الاحتياطية غير متوافق.' };
+      return { success: false, message: i18n.t('backup.incompatible') };
     } catch {
-      return { success: false, message: 'تعذر قراءة ملف النسخة الاحتياطية.' };
+      return { success: false, message: i18n.t('backup.unreadable') };
     }
   }, []);
 

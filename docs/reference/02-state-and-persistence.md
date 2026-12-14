@@ -141,6 +141,7 @@ Every key the current code reads or writes. The two naming styles (`alhamd_snake
 | `alhamd_welcome_date` | store | local `YYYY-MM-DD` on which the welcome reflection was finished |
 | `alhamd:tourComplete` | store | `'true'` |
 | `alhamd:analytics_consent` | store, analytics | `'true'` / `'false'` |
+| `alhamd_language` | `src/i18n/index.ts` | `'ar'` / `'en'`. Missing means Arabic. Written by the Language setting and the onboarding toggle; not part of the backup (see `13-localization.md`) |
 | `alhamd_theme_v2` | store | `'dark'` / `'light'` |
 | `alhamd_theme` | store | removed on every start (old key) |
 | `alhamd_high_contrast` | store | `'true'` / `'false'` |

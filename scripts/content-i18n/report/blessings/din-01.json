@@ -1,0 +1,50 @@
+[
+ {
+  "id": "blessing_004",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "The first half is the prophetic salat Ibrahimiyya, shortened; the second half is our own. AI translation of an adapted dua; check against a published translation."
+ },
+ {
+  "id": "blessing_008",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "Adapted (plural) from the prophetic dua «يا مقلب القلوب ثبت قلبي على دينك»; AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_010",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural, shortened) from a prophetic morning and evening dua (Sunan Abi Dawud 5074; also Sunan Ibn Majah 3871); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_012",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Ends with Abraham and Ishmael's words from Qur'an 2:127 in Saheeh International; the rest is AI translation of our own wording."
+ },
+ {
+  "id": "blessing_040",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted (plural) from a prophetic dua (Sunan Ibn Majah 3846); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_040",
+  "field": "step5",
+  "issue": "adapted",
+  "note": "The dua is adapted (plural) from a prophetic dua (Sunan Ibn Majah); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_040",
+  "field": "scholarQuote",
+  "issue": "mismatch",
+  "note": "«من عرف ما يطلب هان عليه ما يبذل» not found on Qaf; «سلعة الله غالية» is from a hadith, not Ibn al-Qayyim."
+ },
+ {
+  "id": "blessing_041",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Combines a prophetic dua with words adapted from Qur'an 3:8; AI translation of an adapted dua."
+ }
+]

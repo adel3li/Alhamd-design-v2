@@ -1,0 +1,26 @@
+[
+ {
+  "id": "blessing_029",
+  "field": "hadith",
+  "issue": "no-english",
+  "note": "Found on Qaf, but not in the sunnah.com copy; no published English to quote."
+ },
+ {
+  "id": "blessing_078",
+  "field": "duaa",
+  "issue": "adapted",
+  "note": "Adapted from a prophetic dua (Jami' at-Tirmidhi 3563); AI translation of an adapted dua."
+ },
+ {
+  "id": "blessing_197",
+  "field": "duaaSourced",
+  "issue": "second-copy",
+  "note": "Jami' at-Tirmidhi 3563: English from fawazahmed0/hadith-api (a second copy of sunnah.com)"
+ },
+ {
+  "id": "blessing_197",
+  "field": "duaaSourced",
+  "issue": "translator",
+  "note": "Jami' at-Tirmidhi 3563: translator to confirm"
+ }
+]
