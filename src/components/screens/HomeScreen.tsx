@@ -103,7 +103,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         <ExhibitPiece
           blessingId={blessing.id}
           theme={theme}
-          className="mx-auto w-full max-w-[520px] h-[min(44vh,400px)] [&>svg]:block"
+          className="w-full h-[min(44vh,400px)] [&>svg]:block"
         />
       </div>
 

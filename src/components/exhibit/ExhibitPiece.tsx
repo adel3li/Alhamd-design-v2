@@ -1,6 +1,6 @@
-import React, { useId } from 'react';
+import React, { useId, useLayoutEffect, useRef } from 'react';
 import { BLESSING_PIECE, PIECES, GONE_PIECES, FALLBACK_PIECE } from './pieces.generated';
-import { buildRoom, ExhibitState, ExhibitTheme } from './room';
+import { buildRoom, frameRoom, ExhibitState, ExhibitTheme } from './room';
 
 interface ExhibitPieceProps {
   blessingId: string;
@@ -45,5 +45,30 @@ export const ExhibitPiece: React.FC<ExhibitPieceProps> = ({ blessingId, theme, s
   )
     .replace(/id="([^"]+)"/g, (_m, id) => `id="${id}-${uid}"`)
     .replace(/url\(#([^)]+)\)/g, (_m, id) => `url(#${id}-${uid})`);
-  return <div className={className} aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
+
+  // Full-width rooms are framed to the box they are shown in, so a desktop or tablet gets the phone's
+  // picture with more wall on the sides instead of a blown-up, cropped plinth. The compact card keeps its fixed crop.
+  const ref = useRef<HTMLDivElement>(null);
+  const frame = compact ? null : band ? 'band' : 'room';
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el || !frame) return;
+    const fit = () => {
+      const svgEl = el.querySelector('svg');
+      const vb = frameRoom(frame, el.clientWidth, el.clientHeight);
+      if (!svgEl || !vb) return;
+      svgEl.setAttribute('viewBox', vb);
+      svgEl.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    };
+    fit();
+    if (typeof ResizeObserver === 'undefined') {
+      window.addEventListener('resize', fit);
+      return () => window.removeEventListener('resize', fit);
+    }
+    const ro = new ResizeObserver(fit);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [frame, svg]);
+
+  return <div ref={ref} className={className} aria-hidden="true" dangerouslySetInnerHTML={{ __html: svg }} />;
 };
