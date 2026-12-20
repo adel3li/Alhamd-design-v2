@@ -2,7 +2,7 @@
 
 # الحمد — Alhamd
 
-**A calm, Arabic-first app for noticing and reflecting on God's blessings — one blessing a day, without pressure or streaks.**
+**A calm, Arabic-first (now also in English) app for noticing and reflecting on God's blessings — one blessing a day, without pressure or streaks.**
 
 [**Website**](https://alhamd.app) · [**Live app**](https://app.alhamd.app) · [Screenshots](#screenshots) · [Tech stack](#tech-stack) · [Architecture](#architecture)
 
@@ -18,7 +18,7 @@
 
 ## Overview
 
-Alhamd (الحمد, "All praise") is a mobile-first, right-to-left web app for daily gratitude in an Islamic context. Each day it presents a single blessing (*ni'mah*) with a Qur'anic verse, a short reflection, and a private journal prompt. Around that core it offers adhkar (Hisn Al-Muslim), a tasbih counter with recitation audio, a Hijri calendar, shareable image cards, and a premium guided journey.
+Alhamd (الحمد, "All praise") is a mobile-first, right-to-left web app for daily gratitude in an Islamic context, in Arabic (right-to-left, the default) or English. Each day it presents a single blessing (*ni'mah*) with a Qur'anic verse, a short reflection, and a private journal prompt, shown as a drawn piece in «المعرض», an exhibit room. Around that core it offers adhkar (Hisn Al-Muslim), a tasbih counter with recitation audio, a Hijri calendar, shareable image cards, and a premium guided journey.
 
 It is built **local-first and privacy-first**: there are no accounts and no server. All user data — journal entries, reflections, progress, and settings — stays in the user's browser.
 
@@ -34,7 +34,9 @@ It is built **local-first and privacy-first**: there are no accounts and no serv
 
 ## Features
 
-- **Daily blessing engine** — picks a blessing for each day by date from a curated set of 100, each with a verse, explanation, and reflection.
+- **Daily blessing engine** — picks a blessing for each day by date from a curated set of 400, each with a verse, explanation, and reflection.
+- **«المعرض» (the exhibit room)** — each of the 400 blessings has its own drawn piece under a spotlight, on Home, through every reflection step and in journey stations. The room dims for «تخيّل الغياب» (imagine its absence) and returns in warm light for «العودة بالحمد».
+- **English version** — every screen in English (left-to-right) via a language setting; Arabic stays the default. English content for the blessings, journey, adhkar and dhikr is a draft shown only on preview builds until reviewed. Qur'an and hadith use published translations, never AI ones.
 - **Reflection flow & private journal** — guided reflection, free-form entries, and category charts (Recharts) of what you've been grateful for.
 - **Hisn Al-Muslim** — 23 authenticated adhkar across 6 categories (morning, evening, after prayer, sleep, home, distress), with per-day repetition counters and favourites.
 - **Tasbih counter + recitation player** — 5 renowned reciters, volume control, calm repeat mode, and a speech-synthesis fallback.
@@ -53,6 +55,8 @@ It is built **local-first and privacy-first**: there are no accounts and no serv
 | Styling | Tailwind CSS v4, design tokens, CSS custom properties for theming |
 | Motion | Motion (Framer Motion) |
 | Charts | Recharts |
+| Localization | i18next, react-i18next |
+| Testing | Playwright (English screen test) |
 | Icons | lucide-react |
 | Fonts | IBM Plex Sans Arabic, Noto Naskh Arabic, Amiri / Amiri Quran, Tajawal |
 | Hosting | Vercel (static) |
@@ -64,6 +68,7 @@ src/
 ├── App.tsx                 # Tab shell, modals, onboarding & tour
 ├── components/
 │   ├── screens/            # Home, Journal, Consistency, Tasbih, Hisn, Settings, …
+│   ├── exhibit/            # «المعرض»: the room and the 400 drawn pieces
 │   ├── journey/            # Premium journey: onboarding, path, station flow, muhasaba, charts
 │   ├── layout/             # Top bar, bottom tab bar, desktop nav
 │   └── common/             # Share cards, particles, charts, glass cards, spotlight tour
@@ -75,6 +80,8 @@ src/
 │   ├── entitlements.ts     # Premium entitlement service (RevenueCat-ready)
 │   └── analytics.ts        # Consent-gated, metadata-only event tracking
 ├── data/                   # Versioned JSON / TS content (blessings, adhkar, journey)
+├── i18n/                   # i18next setup and Arabic / English interface strings
+├── content-i18n/en/        # English content translations (draft until reviewed)
 └── constants/              # Design tokens, strings, categories
 ```
 
@@ -87,9 +94,9 @@ src/
 
 ## By the numbers
 
-- ~13,700 lines of TypeScript/TSX across 52 source files (35+ components)
+- ~17,400 lines of TypeScript/TSX across 100 source files
 - 400 blessings · 23 adhkar · 4 journey stages / 28 stations · 5 reciters
-- Production bundle: 352 KB JS + 14 KB CSS (gzipped)
+- Production app bundle: about 1 MB JS + 16 KB CSS (gzipped), mostly the English content
 
 ## Documentation
 
@@ -104,6 +111,7 @@ bun install
 bun run dev        # http://localhost:3000
 bun run build      # production build to dist/
 bun run lint       # type-check with tsc
+bun run test:e2e   # Playwright: every screen in English
 ```
 
 No environment variables are needed to run the app.
@@ -111,7 +119,8 @@ No environment variables are needed to run the app.
 ## Roadmap
 
 - RevenueCat integration for real in-app purchases
-- Code-splitting to reduce the initial bundle
+- Code-splitting to reduce the initial bundle (lazy-load the English content)
+- Review and approve the English content translations
 - Native packaging (Capacitor) with local push notifications
 
 ## Author
